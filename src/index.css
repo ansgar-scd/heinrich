@@ -1,0 +1,262 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+
+  /* Semantic surfaces (Content Layer — strictly opaque, no blur) */
+  --bg-canvas: #F5F5F7;
+  --bg-card: #FFFFFF;
+  --bg-card-subtle: #EFEFF4;
+  --bg-desktop-frame: #E5E5EA;
+  --border-hairline: rgba(29, 29, 31, 0.10);
+  --border-strong: rgba(29, 29, 31, 0.22);
+
+  /* Semantic text (WCAG AA >= 4.5:1) */
+  --text-primary: #1D1D1F;
+  --text-secondary: #515154;
+  --text-tertiary: #6E6E73;
+
+  /* Signal accent (Play, active filters, chart peaks) */
+  --accent-signal: #FA2D48;
+  --accent-signal-text: #C81E38;
+  --accent-signal-soft: rgba(250, 45, 72, 0.12);
+
+  /* Champagne Gold (ONLY Unwrapping seal, Christmas Special badge, Records) */
+  --accent-gold: #8C6D1F;
+  --accent-gold-soft: rgba(140, 109, 31, 0.13);
+  --accent-gold-border: rgba(140, 109, 31, 0.30);
+
+  /* Functional Layer — Liquid Glass (ONLY Tab Bar, Floating Mini-Player, Bottom Sheets) */
+  --glass-bg: rgba(255, 255, 255, 0.78);
+  --glass-sheet-bg: rgba(255, 255, 255, 0.96);
+  --glass-border: rgba(29, 29, 31, 0.12);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.10), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --backdrop-dim: rgba(0, 0, 0, 0.42);
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, sans-serif;
+  --font-serif: "New York", "Iowan Old Style", Georgia, "Times New Roman", serif;
+
+  /* Spring Motion */
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Safe areas */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-canvas: #0B0B0D;
+    --bg-card: #16161A;
+    --bg-card-subtle: #222228;
+    --bg-desktop-frame: #050507;
+    --border-hairline: rgba(245, 245, 247, 0.10);
+    --border-strong: rgba(245, 245, 247, 0.24);
+
+    --text-primary: #F5F5F7;
+    --text-secondary: #A1A1A6;
+    --text-tertiary: #8E8E93;
+
+    --accent-signal: #FA2D48;
+    --accent-signal-text: #FF4D65;
+    --accent-signal-soft: rgba(250, 45, 72, 0.18);
+
+    --accent-gold: #D4AF6A;
+    --accent-gold-soft: rgba(212, 175, 106, 0.15);
+    --accent-gold-border: rgba(212, 175, 106, 0.34);
+
+    --glass-bg: rgba(26, 26, 30, 0.78);
+    --glass-sheet-bg: rgba(22, 22, 26, 0.96);
+    --glass-border: rgba(245, 245, 247, 0.14);
+    --glass-shadow: 0 10px 36px rgba(0, 0, 0, 0.55), 0 1px 0 rgba(255, 255, 255, 0.06) inset;
+    --backdrop-dim: rgba(0, 0, 0, 0.65);
+  }
+}
+
+/* Accessibility: Increased Contrast */
+@media (prefers-contrast: more) {
+  :root {
+    --border-hairline: rgba(29, 29, 31, 0.32);
+    --text-secondary: #1D1D1F;
+    --glass-bg: #FFFFFF;
+    --glass-sheet-bg: #FFFFFF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --border-hairline: rgba(245, 245, 247, 0.36);
+      --text-secondary: #F5F5F7;
+      --glass-bg: #16161A;
+      --glass-sheet-bg: #16161A;
+    }
+  }
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-desktop-frame);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-size-adjust: 100%;
+  overscroll-behavior-y: none;
+}
+
+/* Mobile-first centered iPhone shell */
+.ios-shell {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  background-color: var(--bg-canvas);
+  overflow-x: clip;
+}
+
+@media (min-width: 460px) {
+  .ios-shell {
+    box-shadow: 0 0 0 1px var(--border-hairline), 0 24px 80px rgba(0, 0, 0, 0.16);
+  }
+}
+
+/* Solid Content Card — strictly NO blur */
+.ios-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: 20px;
+}
+
+/* Functional Layer — Liquid Glass */
+.liquid-glass {
+  background-color: var(--glass-bg);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+.liquid-glass-sheet {
+  background-color: var(--glass-sheet-bg);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  backdrop-filter: blur(28px) saturate(180%);
+  border-top: 1px solid var(--glass-border);
+  box-shadow: 0 -12px 44px rgba(0, 0, 0, 0.22);
+}
+
+/* Solid fallback for Reduce Transparency (HIG Liquid Glass requirement) */
+@media (prefers-reduced-transparency: reduce) {
+  .liquid-glass,
+  .liquid-glass-sheet {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    background-color: var(--bg-card) !important;
+  }
+}
+
+/* Scroll edge fade above floating bottom chrome */
+.scroll-edge-bottom {
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    var(--bg-canvas) 0%,
+    var(--bg-canvas) 22%,
+    transparent 100%
+  );
+}
+
+/* Typography helpers */
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Minimum 44x44 touch target */
+.touch-target {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+/* Focus ring for keyboard accessibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent-signal);
+  outline-offset: 2px;
+}
+
+/* Smooth horizontal scroll without ugly scrollbars */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Spring animations */
+@keyframes sheetSlideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes cardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-sheet-up {
+  animation: sheetSlideUp 0.38s var(--ease-spring) both;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.24s ease-out both;
+}
+
+.animate-card-reveal {
+  animation: cardReveal 0.45s var(--ease-spring) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

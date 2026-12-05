@@ -1,0 +1,59 @@
+name: Weekly TikTok Archive Sync
+
+on:
+  # Primary trigger: Apify Schedule Webhook -> repository_dispatch (umgeht GitHubs 60-Tage-Cron-Sperre)
+  repository_dispatch:
+    types: [apify-tiktok-sync]
+  # Optional manual trigger in GitHub Actions UI
+  workflow_dispatch:
+    inputs:
+      dataset_id:
+        description: 'Optionale Apify Dataset ID (leer = neuester erfolgreicher Run)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: heinrich80er-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run rolling-window Apify sync & enrichment
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          APIFY_DATASET_ID: ${{ github.event.client_payload.resource.defaultDatasetId || github.event.inputs.dataset_id || '' }}
+          APIFY_ACTOR_ID: clockworks~tiktok-data-extractor
+        run: npm run data:sync
+
+      - name: Verify production build before committing
+        run: npm run build
+
+      - name: Commit & push updated archive + covers
+        run: |
+          git config user.name "Heinrich80er Replay Bot"
+          git config user.email "bot@heinrich80er.local"
+          git add src/data/archive.generated.json src/data/recommendations.generated.json public/covers/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(sync): update @heinrich80er archive & covers ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
