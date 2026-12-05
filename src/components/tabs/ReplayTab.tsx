@@ -110,13 +110,20 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
     <div className="space-y-5">
       {/* Header */}
       <header className="flex items-end justify-between gap-3 pt-1">
-        <div>
-          <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-[var(--accent-gold)]">
-            @heinrich80er · Weihnachten ’26
-          </p>
-          <h1 className="text-[31px] font-bold tracking-[-0.025em] text-[var(--text-primary)] leading-tight mt-0.5">
-            Replay ’26
-          </h1>
+        <div className="flex items-center gap-3">
+          <img
+            src="/apple-touch-icon.png"
+            alt="Heinrich 80er Logo"
+            className="w-11 h-11 rounded-[12px] object-cover border border-[var(--border-hairline)] shadow-xs shrink-0"
+          />
+          <div>
+            <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-[var(--accent-gold)]">
+              @heinrich80er · Weihnachten ’26
+            </p>
+            <h1 className="text-[28px] font-bold tracking-[-0.025em] text-[var(--text-primary)] leading-tight mt-0.5">
+              Replay ’26
+            </h1>
+          </div>
         </div>
         <button
           type="button"

@@ -97,25 +97,19 @@ export const UnwrappingFlow: React.FC<UnwrappingFlowProps> = ({
         <div key={step} className="my-auto py-4 animate-card-reveal">
           {step === 0 && (
             <div className="ios-card p-7 text-center flex flex-col items-center">
-              {/* Matte Champagne-Gold Wax/Vinyl Seal */}
+              {/* App Icon / Seal */}
               <div
-                className="w-20 h-20 rounded-full flex items-center justify-center mb-6 border"
+                className="w-24 h-24 rounded-[24px] p-1 mb-6 border shadow-sm"
                 style={{
                   backgroundColor: 'var(--accent-gold-soft)',
                   borderColor: 'var(--accent-gold-border)',
                 }}
               >
-                <div
-                  className="w-12 h-12 rounded-full border flex items-center justify-center"
-                  style={{ borderColor: 'var(--accent-gold)' }}
-                >
-                  <span
-                    className="text-[15px] font-bold tracking-tight tabular-nums"
-                    style={{ color: 'var(--accent-gold)' }}
-                  >
-                    ’26
-                  </span>
-                </div>
+                <img
+                  src="/apple-touch-icon.png"
+                  alt="Heinrich 80er App-Logo"
+                  className="w-full h-full rounded-[20px] object-cover"
+                />
               </div>
 
               <span

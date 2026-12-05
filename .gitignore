@@ -4,6 +4,7 @@ dist/
 .env.local
 apple-design-skill/
 apple-design-skill.zip
+favicon.zip
 *.log
 .DS_Store
 Thumbs.db
