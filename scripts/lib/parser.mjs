@@ -271,18 +271,26 @@ export function parseTikTokPost(raw, fallbackSongLine = null) {
   const videoId = extractVideoId(raw);
   const text = (raw.text || '').replace(/[\u2060\u200B\uFEFF]/g, '');
 
-  // 1. Parse emoji footer (handles both multi-line and single-line "🎵 Artist 📀 Title 📅 Year")
-  const artistMatch = text.match(/🎵\s*([^\n📀📅]+)/);
-  const titleMatch = text.match(/📀\s*([^\n🎵📅]+)/);
-  const yearMatch = text.match(/📅\s*([^\n🎵📀#]+)/);
+  // 1. Parse emoji footer — always prefer the LAST occurrence (bottom footer),
+  // because some posts also have intro metadata lines like "📀 Neuaufnahme: ..." or "🎵 80er Ikonen – ..."
+  const allArtists = [...text.matchAll(/🎵\s*([^\n📀📅]+)/g)].map((m) => m[1].trim());
+  const allTitles = [...text.matchAll(/📀\s*([^\n🎵📅]+)/g)].map((m) => m[1].trim());
+  const allYears = [...text.matchAll(/📅\s*([^\n🎵📀#]+)/g)].map((m) => m[1].trim());
 
-  let artist = artistMatch ? artistMatch[1].trim() : '';
-  let title = titleMatch ? titleMatch[1].trim() : '';
-  let rawYear = yearMatch ? yearMatch[1].trim() : '';
+  let artist = allArtists.length ? allArtists[allArtists.length - 1] : '';
+  let title = allTitles.length ? allTitles[allTitles.length - 1] : '';
+  let rawYear = allYears.length ? allYears[allYears.length - 1] : '';
 
-  // Ignore "📀 Album: ..." lines — those are album names, not the song title
-  if (/^(?:Album|Original-?Album|LP|Soundtrack|Maxi|Originalsingle)\s*:/i.test(title)) {
+  // Reject non-song-title metadata lines or full sentences
+  if (
+    /^(?:Album|Original-?Album|LP|Soundtrack|Maxi|Originalsingle|Neuaufnahme|Später auf|Veröffentlichung|Single)\s*:/i.test(
+      title
+    )
+  ) {
     title = '';
+  }
+  if (artist.length > 55 || /^80er\s*Ikonen\b/i.test(artist) || artist.includes(':')) {
+    artist = '';
   }
 
   // 2. Fallback: look for "Artist – „Title“" or "Artist - „Title“" in body

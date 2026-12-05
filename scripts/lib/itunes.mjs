@@ -60,7 +60,11 @@ function scoreCandidate(artistName, trackName, collectionName, hasPreview, normA
   const ct = normalizeCanonical(trackName || '');
   const col = normalizeCanonical(collectionName || '');
 
-  if (/karaoke|tribute|in the style of|made famous|ringtone|lullaby|piano version|8-bit/i.test(`${artistName} ${trackName} ${collectionName}`)) {
+  const metaStr = `${artistName} ${trackName} ${collectionName}`;
+  if (
+    /karaoke|in the style of|made famous|ringtone|lullaby|piano version|8-bit/i.test(metaStr) ||
+    (/\btribute\b/i.test(metaStr) && !/\btribute\b/i.test(normTitle))
+  ) {
     return -100;
   }
 
@@ -91,7 +95,7 @@ function scoreCandidate(artistName, trackName, collectionName, hasPreview, normA
 
 async function searchItunes(artist, title, normArtist, normTitle) {
   if (Date.now() < itunesCooldownUntil) return null;
-  const cleanQ = `${artist} ${title}`.replace(/\s+/g, ' ').trim();
+  const cleanQ = `${artist} ${title.replace(/\([^)]*\)/g, '')}`.replace(/\s+/g, ' ').trim();
   const url = `https://itunes.apple.com/search?term=${encodeURIComponent(cleanQ)}&media=music&entity=song&country=DE&limit=6`;
   try {
     const res = await fetch(url, {

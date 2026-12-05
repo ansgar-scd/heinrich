@@ -24,9 +24,10 @@ function scoreMatch(
 ): number {
   const combined = `${artistName} ${trackName} ${collectionName}`;
   if (
-    /karaoke|tribute|in the style of|made famous|sound-a-like|ringtone|lullaby|piano version|8-bit/i.test(
+    /karaoke|in the style of|made famous|sound-a-like|ringtone|lullaby|piano version|8-bit/i.test(
       combined
-    )
+    ) ||
+    (/\btribute\b/i.test(combined) && !/\btribute\b/i.test(normTitle))
   ) {
     return -100;
   }
@@ -62,7 +63,8 @@ async function resolveFromItunes(
   normArtist: string,
   normTitle: string
 ): Promise<string | null> {
-  const q = `${artist} ${title}`.replace(/\s+/g, ' ').trim();
+  const cleanTitle = title.replace(/\([^)]*\)/g, '').trim();
+  const q = `${artist} ${cleanTitle || title}`.replace(/\s+/g, ' ').trim();
   for (const country of ['DE', 'US']) {
     try {
       const url = `https://itunes.apple.com/search?term=${encodeURIComponent(
