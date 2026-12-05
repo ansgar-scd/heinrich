@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T13:19:33.558Z",
+  "generatedAt": "2026-12-05T14:49:05.678Z",
   "summary": {
     "totalPosts": 440,
-    "uniqueSongs": 422,
+    "uniqueSongs": 413,
     "activeDays": 112,
     "firstPostAt": "2026-08-15T00:48:54.000Z",
     "lastPostAt": "2026-12-05T10:10:58.000Z",
@@ -27,8 +27,8 @@
     "topYearByCount": {
       "year": 1984,
       "count": 75,
-      "avgEngagement": 0.08006,
-      "avgViews": 12327,
+      "avgEngagement": 0.07862,
+      "avgViews": 12607,
       "topVideoId": "7686171935293590817",
       "videoIds": [
         "7686171935293590817",
@@ -46,24 +46,24 @@
       ]
     },
     "topYearByEcho": {
-      "year": 1984,
-      "count": 75,
-      "avgEngagement": 0.08006,
-      "avgViews": 12327,
-      "topVideoId": "7686171935293590817",
+      "year": 1981,
+      "count": 31,
+      "avgEngagement": 0.0796,
+      "avgViews": 9586,
+      "topVideoId": "7690898513093332256",
       "videoIds": [
-        "7686171935293590817",
-        "7690544293148200225",
-        "7692144644297198881",
-        "7695806213858020640",
-        "7701750636517412128",
-        "7708342932180421921",
-        "7679821441948224801",
-        "7681443604971244832",
-        "7687675287055682848",
-        "7707329543119441184",
-        "7702024623004699937",
-        "7702161770907045153"
+        "7690898513093332256",
+        "7686371237983030561",
+        "7685705661249834273",
+        "7683151021865979169",
+        "7706639222781775137",
+        "7674556311790423329",
+        "7685331172297018657",
+        "7708429859499822368",
+        "7695440239468252449",
+        "7683960511821647137",
+        "7679887064191683873",
+        "7674059085624528161"
       ]
     },
     "topSharedVideoId": "7686171935293590817"
@@ -92,9 +92,9 @@
     },
     {
       "year": 1981,
-      "count": 32,
-      "avgEngagement": 0.07981,
-      "avgViews": 9465,
+      "count": 31,
+      "avgEngagement": 0.0796,
+      "avgViews": 9586,
       "topVideoId": "7690898513093332256",
       "videoIds": [
         "7690898513093332256",
@@ -113,9 +113,9 @@
     },
     {
       "year": 1982,
-      "count": 51,
-      "avgEngagement": 0.07197,
-      "avgViews": 7987,
+      "count": 50,
+      "avgEngagement": 0.07161,
+      "avgViews": 8088,
       "topVideoId": "7687428588043390240",
       "videoIds": [
         "7687428588043390240",
@@ -134,9 +134,9 @@
     },
     {
       "year": 1983,
-      "count": 55,
-      "avgEngagement": 0.07246,
-      "avgViews": 15040,
+      "count": 54,
+      "avgEngagement": 0.07205,
+      "avgViews": 15251,
       "topVideoId": "7681293798982372641",
       "videoIds": [
         "7681293798982372641",
@@ -156,8 +156,8 @@
     {
       "year": 1984,
       "count": 75,
-      "avgEngagement": 0.08006,
-      "avgViews": 12327,
+      "avgEngagement": 0.07862,
+      "avgViews": 12607,
       "topVideoId": "7686171935293590817",
       "videoIds": [
         "7686171935293590817",
@@ -176,9 +176,9 @@
     },
     {
       "year": 1985,
-      "count": 54,
-      "avgEngagement": 0.07363,
-      "avgViews": 11534,
+      "count": 52,
+      "avgEngagement": 0.07453,
+      "avgViews": 11957,
       "topVideoId": "7684154247608372513",
       "videoIds": [
         "7684154247608372513",
@@ -197,9 +197,9 @@
     },
     {
       "year": 1986,
-      "count": 48,
-      "avgEngagement": 0.07618,
-      "avgViews": 9075,
+      "count": 46,
+      "avgEngagement": 0.07505,
+      "avgViews": 9387,
       "topVideoId": "7702907932144618785",
       "videoIds": [
         "7702907932144618785",
@@ -218,9 +218,9 @@
     },
     {
       "year": 1987,
-      "count": 50,
-      "avgEngagement": 0.07411,
-      "avgViews": 8338,
+      "count": 49,
+      "avgEngagement": 0.074,
+      "avgViews": 8490,
       "topVideoId": "7680457649586031905",
       "videoIds": [
         "7680457649586031905",
@@ -260,9 +260,9 @@
     },
     {
       "year": 1989,
-      "count": 18,
-      "avgEngagement": 0.07302,
-      "avgViews": 13917,
+      "count": 17,
+      "avgEngagement": 0.07333,
+      "avgViews": 14587,
       "topVideoId": "7680558899010850080",
       "videoIds": [
         "7680558899010850080",
@@ -306,16 +306,16 @@
       "viewsMultiplier": 60.53
     },
     {
-      "groupId": "rematch_supertramp_album_famous_last_words_",
-      "artist": "Supertramp",
-      "title": "Album: …Famous Last Words… (1982)",
-      "coverPath": "/covers/supertramp-album-famous-last-words.webp",
+      "groupId": "rematch_marillion_lavender",
+      "artist": "Marillion",
+      "title": "Lavender",
+      "coverPath": "/covers/marillion-lavender.webp",
       "previewUrl": null,
       "videoIds": [
-        "7701801255030590753",
-        "7704383037445885217"
+        "7681719055299939616",
+        "7715760330256764199"
       ],
-      "viewsMultiplier": 0.08
+      "viewsMultiplier": 0.02
     },
     {
       "groupId": "rematch_wang_chung_dance_hall_days",
@@ -330,16 +330,28 @@
       "viewsMultiplier": 12.31
     },
     {
-      "groupId": "rematch_alphaville_album_forever_young",
-      "artist": "Alphaville",
-      "title": "Album: Forever Young (1984)",
-      "coverPath": "/covers/alphaville-album-forever-young.webp",
+      "groupId": "rematch_toto_i_ll_be_over_you",
+      "artist": "Toto",
+      "title": "I’ll Be Over You",
+      "coverPath": "/covers/toto-i-ll-be-over-you.webp",
       "previewUrl": null,
       "videoIds": [
-        "7702024623004699937",
-        "7710340454155291937"
+        "7700278303680122144",
+        "7715509823030316321"
       ],
-      "viewsMultiplier": 0.14
+      "viewsMultiplier": 0.1
+    },
+    {
+      "groupId": "rematch_guns_n_roses_sweet_child_o_mine",
+      "artist": "Guns N’ Roses",
+      "title": "Sweet Child O’ Mine",
+      "coverPath": "/covers/guns-n-roses-sweet-child-o-mine.webp",
+      "previewUrl": null,
+      "videoIds": [
+        "7684592314060180768",
+        "7711420455479004448"
+      ],
+      "viewsMultiplier": 0.12
     },
     {
       "groupId": "rematch_human_league_human",
@@ -354,6 +366,18 @@
       "viewsMultiplier": 5.14
     },
     {
+      "groupId": "rematch_a_ha_take_on_me",
+      "artist": "a-ha",
+      "title": "Take On Me",
+      "coverPath": "/covers/a-ha-take-on-me.webp",
+      "previewUrl": null,
+      "videoIds": [
+        "7699571577981095201",
+        "7710990258665491745"
+      ],
+      "viewsMultiplier": 0.21
+    },
+    {
       "groupId": "rematch_imagination_just_an_illusion",
       "artist": "Imagination",
       "title": "Just an Illusion",
@@ -364,6 +388,42 @@
         "7681749052207238432"
       ],
       "viewsMultiplier": 4.65
+    },
+    {
+      "groupId": "rematch_phil_collins_against_all_odds",
+      "artist": "Phil Collins",
+      "title": "Against All Odds",
+      "coverPath": "/covers/phil-collins-against-all-odds.webp",
+      "previewUrl": null,
+      "videoIds": [
+        "7674189527421930784",
+        "7707337948185759009"
+      ],
+      "viewsMultiplier": 4.17
+    },
+    {
+      "groupId": "rematch_kano_another_life",
+      "artist": "Kano",
+      "title": "Another Life",
+      "coverPath": "/covers/kano-another-life.webp",
+      "previewUrl": null,
+      "videoIds": [
+        "7685047931279248672",
+        "7707736313260231968"
+      ],
+      "viewsMultiplier": 0.26
+    },
+    {
+      "groupId": "rematch_george_michael_careless_whisper",
+      "artist": "George Michael",
+      "title": "Careless Whisper",
+      "coverPath": "/covers/george-michael-careless-whisper.webp",
+      "previewUrl": null,
+      "videoIds": [
+        "7674183458201160993",
+        "7712520290726579495"
+      ],
+      "viewsMultiplier": 3.7
     },
     {
       "groupId": "rematch_kool_the_gang_cherish",
@@ -390,11 +450,11 @@
       "viewsMultiplier": 3.14
     },
     {
-      "groupId": "rematch_frankie_goes_to_hollywood_album_welcome_to_the_pleasuredome",
+      "groupId": "rematch_frankie_goes_to_hollywood_power_of_love",
       "artist": "Frankie Goes to Hollywood",
-      "title": "Album: Welcome to the Pleasuredome (1984)",
-      "coverPath": "/covers/frankie-goes-to-hollywood-album-welcome-to-the-pleasuredome.webp",
-      "previewUrl": null,
+      "title": "The Power of Love",
+      "coverPath": "/covers/frankie-goes-to-hollywood-power-of-love.webp",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/82/b8/7382b8c0-f365-9afa-d8bd-4eed1bab475d/mzaf_7330179195552424.plus.aac.p.m4a",
       "videoIds": [
         "7701479820370251040",
         "7710688485488725281"
@@ -412,6 +472,18 @@
         "7679783355809795361"
       ],
       "viewsMultiplier": 1.9
+    },
+    {
+      "groupId": "rematch_queen_who_wants_to_live_forever",
+      "artist": "Queen",
+      "title": "Who Wants to Live Forever",
+      "coverPath": "/covers/queen-who-wants-to-live-forever.webp",
+      "previewUrl": null,
+      "videoIds": [
+        "7679124459592191264",
+        "7711771688198753575"
+      ],
+      "viewsMultiplier": 0.53
     },
     {
       "groupId": "rematch_my_mine_hypnotic_tango",
@@ -438,6 +510,18 @@
       "viewsMultiplier": 1.86
     },
     {
+      "groupId": "rematch_guru_josh_infinity",
+      "artist": "Guru Josh",
+      "title": "Infinity",
+      "coverPath": "/covers/guru-josh-infinity.webp",
+      "previewUrl": null,
+      "videoIds": [
+        "7684203849074232608",
+        "7713233024669846823"
+      ],
+      "viewsMultiplier": 0.55
+    },
+    {
       "groupId": "rematch_david_bowie_absolute_beginners",
       "artist": "David Bowie",
       "title": "Absolute Beginners",
@@ -448,6 +532,18 @@
         "7695387615436016928"
       ],
       "viewsMultiplier": 1.66
+    },
+    {
+      "groupId": "rematch_herbie_hancock_rockit",
+      "artist": "Herbie Hancock",
+      "title": "Rockit",
+      "coverPath": "/covers/herbie-hancock-rockit.webp",
+      "previewUrl": null,
+      "videoIds": [
+        "7675831433092517152",
+        "7709955349020691745"
+      ],
+      "viewsMultiplier": 0.63
     },
     {
       "groupId": "rematch_depeche_mode_somebody",
@@ -498,16 +594,28 @@
       "viewsMultiplier": 0.74
     },
     {
-      "groupId": "rematch_scotch_album_evolution",
-      "artist": "Scotch",
-      "title": "Album: Evolution (1985)",
-      "coverPath": "/covers/scotch-album-evolution.webp",
+      "groupId": "rematch_foreigner_waiting_for_a_girl_like_you",
+      "artist": "Foreigner",
+      "title": "Waiting for a Girl Like You",
+      "coverPath": "/covers/foreigner-waiting-for-a-girl-like-you.webp",
       "previewUrl": null,
       "videoIds": [
-        "7702579884375248161",
-        "7707329543119441184"
+        "7674349365422607649",
+        "7714389477468245287"
       ],
-      "viewsMultiplier": 1.27
+      "viewsMultiplier": 0.77
+    },
+    {
+      "groupId": "rematch_duran_duran_save_a_prayer",
+      "artist": "Duran Duran",
+      "title": "Save a Prayer",
+      "coverPath": "/covers/duran-duran-save-a-prayer.webp",
+      "previewUrl": null,
+      "videoIds": [
+        "7678757240416832801",
+        "7712907436750834977"
+      ],
+      "viewsMultiplier": 0.99
     }
   ],
   "regularArtists": [
@@ -523,26 +631,9 @@
         "7678605054080732449"
       ],
       "covers": [
-        "/covers/omd-album-crush.webp",
+        "/covers/omd-secret.webp",
         "/covers/omd-souvenir.webp",
         "/covers/omd-maid-of-orleans.webp"
-      ]
-    },
-    {
-      "artist": "George Michael",
-      "count": 5,
-      "totalViews": 46686,
-      "videoIds": [
-        "7689153149499641121",
-        "7682496772354166049",
-        "7712520290726579495",
-        "7709954001302850848",
-        "7674183458201160993"
-      ],
-      "covers": [
-        "/covers/george-michael-one-more-try.webp",
-        "/covers/george-michael-a-different-corner.webp",
-        "/covers/george-michael-careless-whisper.webp"
       ]
     },
     {
@@ -594,6 +685,22 @@
       ]
     },
     {
+      "artist": "George Michael",
+      "count": 4,
+      "totalViews": 46201,
+      "videoIds": [
+        "7689153149499641121",
+        "7682496772354166049",
+        "7712520290726579495",
+        "7709954001302850848"
+      ],
+      "covers": [
+        "/covers/george-michael-one-more-try.webp",
+        "/covers/george-michael-a-different-corner.webp",
+        "/covers/george-michael-careless-whisper.webp"
+      ]
+    },
+    {
       "artist": "The Human League",
       "count": 4,
       "totalViews": 41600,
@@ -607,54 +714,6 @@
         "/covers/human-league-human.webp",
         "/covers/human-league-being-boiled.webp",
         "/covers/human-league-don-t-you-want-me.webp"
-      ]
-    },
-    {
-      "artist": "a-ha",
-      "count": 4,
-      "totalViews": 27731,
-      "videoIds": [
-        "7705131646378331425",
-        "7674899259342310688",
-        "7699571577981095201",
-        "7710990258665491745"
-      ],
-      "covers": [
-        "/covers/a-ha-album-hunting-high-low.webp",
-        "/covers/a-ha-hunting-high-low.webp",
-        "/covers/a-ha-take-on-me.webp"
-      ]
-    },
-    {
-      "artist": "Phil Collins",
-      "count": 4,
-      "totalViews": 24272,
-      "videoIds": [
-        "7689909375053483296",
-        "7674059085624528161",
-        "7707337948185759009",
-        "7674189527421930784"
-      ],
-      "covers": [
-        "/covers/phil-collins-do-you-remember.webp",
-        "/covers/phil-collins-in-the-air-tonight.webp",
-        "/covers/phil-collins-against-all-odds.webp"
-      ]
-    },
-    {
-      "artist": "Foreigner",
-      "count": 4,
-      "totalViews": 23081,
-      "videoIds": [
-        "7679887064191683873",
-        "7674349365422607649",
-        "7714389477468245287",
-        "7674280971318906145"
-      ],
-      "covers": [
-        "/covers/foreigner-urgent.webp",
-        "/covers/foreigner-waiting-for-a-girl-like-you.webp",
-        "/covers/foreigner-i-want-to-know-what-love-is.webp"
       ]
     },
     {
@@ -674,19 +733,18 @@
       ]
     },
     {
-      "artist": "Toto",
-      "count": 4,
-      "totalViews": 13859,
+      "artist": "Scotch",
+      "count": 3,
+      "totalViews": 276700,
       "videoIds": [
-        "7700278303680122144",
-        "7689982062425558305",
-        "7675425007698300193",
-        "7715509823030316321"
+        "7686171935293590817",
+        "7707329543119441184",
+        "7702579884375248161"
       ],
       "covers": [
-        "/covers/toto-i-ll-be-over-you.webp",
-        "/covers/toto-rosanna.webp",
-        "/covers/toto-i-won-t-hold-you-back.webp"
+        "/covers/scotch-disco-band.webp",
+        "/covers/scotch-delirio-mind.webp",
+        "/covers/scotch-take-me-up.webp"
       ]
     },
     {
@@ -701,7 +759,7 @@
       "covers": [
         "/covers/simply-red-if-you-don-t-know-me-by-now.webp",
         "/covers/simply-red-holding-back-the-years.webp",
-        "/covers/simply-red-album-a-new-flame.webp"
+        "/covers/simply-red-it-s-only-love.webp"
       ]
     },
     {
@@ -730,22 +788,53 @@
       ],
       "covers": [
         "/covers/kool-the-gang-cherish.webp",
-        "/covers/kool-the-gang-fresh.webp"
+        "/covers/kool-the-gang-fresh.webp",
+        "/covers/kool-the-gang-get-down-on-it.webp"
       ]
     },
     {
-      "artist": "Duran Duran",
+      "artist": "Alphaville",
       "count": 3,
-      "totalViews": 48765,
+      "totalViews": 51828,
       "videoIds": [
-        "7692144644297198881",
-        "7678757240416832801",
-        "7712907436750834977"
+        "7681443604971244832",
+        "7702024623004699937",
+        "7710340454155291937"
       ],
       "covers": [
-        "/covers/duran-duran-wild-boys.webp",
-        "/covers/duran-duran-save-a-prayer.webp",
-        "/covers/duran-duran-album-rio.webp"
+        "/covers/alphaville-forever-young.webp",
+        "/covers/alphaville-sounds-like-a-melody.webp",
+        "/covers/alphaville-a-victory-of-love.webp"
+      ]
+    },
+    {
+      "artist": "Supertramp",
+      "count": 3,
+      "totalViews": 35788,
+      "videoIds": [
+        "7701801255030590753",
+        "7681001992273022241",
+        "7704383037445885217"
+      ],
+      "covers": [
+        "/covers/supertramp-its-raining-again.webp",
+        "/covers/supertramp-take-the-long-way-home.webp",
+        "/covers/supertramp-dont-leave-me-now.webp"
+      ]
+    },
+    {
+      "artist": "a-ha",
+      "count": 3,
+      "totalViews": 26807,
+      "videoIds": [
+        "7705131646378331425",
+        "7674899259342310688",
+        "7699571577981095201"
+      ],
+      "covers": [
+        "/covers/a-ha-sun-always-shines-on-tv.webp",
+        "/covers/a-ha-hunting-high-low.webp",
+        "/covers/a-ha-take-on-me.webp"
       ]
     },
     {
@@ -764,6 +853,21 @@
       ]
     },
     {
+      "artist": "Phil Collins",
+      "count": 3,
+      "totalViews": 23718,
+      "videoIds": [
+        "7689909375053483296",
+        "7674059085624528161",
+        "7707337948185759009"
+      ],
+      "covers": [
+        "/covers/phil-collins-do-you-remember.webp",
+        "/covers/phil-collins-in-the-air-tonight.webp",
+        "/covers/phil-collins-against-all-odds.webp"
+      ]
+    },
+    {
       "artist": "Level 42",
       "count": 3,
       "totalViews": 20637,
@@ -775,21 +879,22 @@
       "covers": [
         "/covers/level-42-something-about-you.webp",
         "/covers/level-42-lessons-in-love.webp",
-        "/covers/level-42-album-running-in-the-family.webp"
+        "/covers/level-42-running-in-the-family.webp"
       ]
     },
     {
-      "artist": "Marillion",
+      "artist": "Foreigner",
       "count": 3,
-      "totalViews": 19499,
+      "totalViews": 17353,
       "videoIds": [
-        "7680814851211463969",
-        "7681719055299939616",
-        "7715760330256764199"
+        "7679887064191683873",
+        "7674349365422607649",
+        "7674280971318906145"
       ],
       "covers": [
-        "/covers/marillion-kayleigh.webp",
-        "/covers/marillion-lavender.webp"
+        "/covers/foreigner-urgent.webp",
+        "/covers/foreigner-waiting-for-a-girl-like-you.webp",
+        "/covers/foreigner-i-want-to-know-what-love-is.webp"
       ]
     },
     {
@@ -802,7 +907,7 @@
         "7675047341946113312"
       ],
       "covers": [
-        "/covers/madonna-album-true-blue.webp",
+        "/covers/madonna-live-to-tell.webp",
         "/covers/madonna-crazy-for-you.webp",
         "/covers/madonna-borderline.webp"
       ]
@@ -818,7 +923,7 @@
       ],
       "covers": [
         "/covers/alison-moyet-all-cried-out.webp",
-        "/covers/alison-moyet-album-alf.webp",
+        "/covers/alison-moyet-invisible.webp",
         "/covers/alison-moyet-for-you-only.webp"
       ]
     },
@@ -832,7 +937,7 @@
         "7674055009801211169"
       ],
       "covers": [
-        "/covers/simple-minds-album-once-upon-a-time.webp",
+        "/covers/simple-minds-alive-kicking.webp",
         "/covers/simple-minds-don-t-you.webp",
         "/covers/simple-minds-belfast-child.webp"
       ]
@@ -850,6 +955,21 @@
         "/covers/u2-or-without-you.webp",
         "/covers/u2-i-still-haven-t-found-what-i-m-looking-for.webp",
         "/covers/u2-sunday-bloody-sunday.webp"
+      ]
+    },
+    {
+      "artist": "Toto",
+      "count": 3,
+      "totalViews": 13124,
+      "videoIds": [
+        "7700278303680122144",
+        "7689982062425558305",
+        "7675425007698300193"
+      ],
+      "covers": [
+        "/covers/toto-i-ll-be-over-you.webp",
+        "/covers/toto-rosanna.webp",
+        "/covers/toto-i-won-t-hold-you-back.webp"
       ]
     },
     {
@@ -877,6 +997,7 @@
         "7675097539120581921"
       ],
       "covers": [
+        "/covers/s-o-s-band-finest.webp",
         "/covers/s-o-s-band-just-the-way-you-like-it.webp",
         "/covers/s-o-s-band-just-be-good-to-me.webp"
       ]
@@ -892,7 +1013,7 @@
       ],
       "covers": [
         "/covers/scorpions-wind-of-change.webp",
-        "/covers/scorpions-album-love-at-first-sting.webp",
+        "/covers/scorpions-rock-you-like-a-hurricane.webp",
         "/covers/scorpions-still-loving-you.webp"
       ]
     },
@@ -908,7 +1029,7 @@
       "covers": [
         "/covers/kate-bush-running-up-that-hill.webp",
         "/covers/kate-bush-wuthering-heights.webp",
-        "/covers/kate-bush-album-the-sensual-world.webp"
+        "/covers/kate-bush-this-woman-s-work.webp"
       ]
     },
     {
@@ -927,21 +1048,6 @@
       ]
     },
     {
-      "artist": "Queen",
-      "count": 3,
-      "totalViews": 9514,
-      "videoIds": [
-        "7679124459592191264",
-        "7711771688198753575",
-        "7715129101966740775"
-      ],
-      "covers": [
-        "/covers/queen-who-wants-to-live-forever.webp",
-        "/covers/queen-album-a-kind-of-magic.webp",
-        "/covers/queen-thank-god-it-s-christmas.webp"
-      ]
-    },
-    {
       "artist": "Ultravox",
       "count": 3,
       "totalViews": 9096,
@@ -952,6 +1058,7 @@
       ],
       "covers": [
         "/covers/ultravox-dancing-tears-in-my-eyes.webp",
+        "/covers/ultravox-hymn.webp",
         "/covers/ultravox-vienna.webp"
       ]
     },
@@ -1004,48 +1111,48 @@
   "genres": [
     {
       "name": "Pop & Soundtrack",
-      "count": 92,
+      "count": 90,
       "percentage": 21.8
     },
     {
       "name": "Rock & Powerballade",
-      "count": 91,
-      "percentage": 21.6
+      "count": 86,
+      "percentage": 20.8
     },
     {
       "name": "Synthpop & New Wave",
-      "count": 85,
-      "percentage": 20.1
+      "count": 84,
+      "percentage": 20.3
     },
     {
       "name": "Soul, Funk & Boogie",
       "count": 71,
-      "percentage": 16.8
+      "percentage": 17.2
     },
     {
       "name": "NDW & Deutsch",
       "count": 30,
-      "percentage": 7.1
+      "percentage": 7.3
     },
     {
       "name": "Italo Disco",
       "count": 25,
-      "percentage": 5.9
+      "percentage": 6.1
     },
     {
       "name": "Old School Hip-Hop",
-      "count": 13,
-      "percentage": 3.1
+      "count": 12,
+      "percentage": 2.9
     },
     {
       "name": "Dark Wave",
       "count": 9,
-      "percentage": 2.1
+      "percentage": 2.2
     },
     {
       "name": "Weihnachten",
       "count": 6,
-      "percentage": 1.4
+      "percentage": 1.5
     }
   ],
   "creatorDna": {
@@ -1226,9 +1333,9 @@
   },
   "christmasVideoIds": [
     "7713361971139136801",
+    "7701479820370251040",
     "7714741611565010215",
     "7712865883055476001",
-    "7713152655194885409",
     "7712149539800599847",
     "7715129101966740775"
   ],
@@ -1236,8 +1343,8 @@
     {
       "videoId": "7715760330256764199",
       "artist": "Marillion",
-      "title": "Album: Misplaced Childhood (1985)",
-      "canonicalKey": "marillion::album misplaced childhood",
+      "title": "Lavender",
+      "canonicalKey": "marillion::lavender",
       "releaseYear": 1985,
       "rawYear": "1985",
       "subGenre": "Rock & Powerballade",
@@ -1263,18 +1370,18 @@
         "commentRate": 0.0061,
         "engagementRate": 0.05488
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/marillion-lavender.webp",
+      "dominantColor": "#284838",
       "previewUrl": null,
-      "itunesTrackUrl": null,
-      "rematchGroupId": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/3346339",
+      "rematchGroupId": "rematch_marillion_lavender",
       "needsEnrichment": false
     },
     {
       "videoId": "7715509823030316321",
       "artist": "Toto",
-      "title": "Album: Fahrenheit (1986)",
-      "canonicalKey": "toto::album fahrenheit",
+      "title": "I’ll Be Over You",
+      "canonicalKey": "toto::i ll be over you",
       "releaseYear": 1986,
       "rawYear": "1986",
       "subGenre": "Rock & Powerballade",
@@ -1300,18 +1407,18 @@
         "commentRate": 0.00544,
         "engagementRate": 0.09116
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/toto-i-ll-be-over-you.webp",
+      "dominantColor": "#686868",
       "previewUrl": null,
-      "itunesTrackUrl": null,
-      "rematchGroupId": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/79543182",
+      "rematchGroupId": "rematch_toto_i_ll_be_over_you",
       "needsEnrichment": false
     },
     {
       "videoId": "7715503280314420513",
       "artist": "The Pogues feat. Kirsty MacColl",
-      "title": "Album: If I Should Fall from Grace with God (1988)",
-      "canonicalKey": "pogues kirsty maccoll::album if i should fall from grace god",
+      "title": "Fairytale of New York",
+      "canonicalKey": "pogues kirsty maccoll::fairytale of new york",
       "releaseYear": 1987,
       "rawYear": "1987",
       "subGenre": "Rock & Powerballade",
@@ -1337,18 +1444,18 @@
         "commentRate": 0,
         "engagementRate": 0.06917
       },
-      "coverPath": "/covers/pogues-kirsty-maccoll-album-if-i-should-fall-from-grace-god.webp",
-      "dominantColor": "#8898a8",
+      "coverPath": "/covers/pogues-kirsty-maccoll-fairytale-of-new-york.webp",
+      "dominantColor": "#e8e8e8",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/65036863",
+      "itunesTrackUrl": "https://www.deezer.com/track/4094370",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7715498704228125991",
       "artist": "Kate Bush",
-      "title": "Album: The Sensual World (1989)",
-      "canonicalKey": "kate bush::album the sensual world",
+      "title": "This Woman’s Work",
+      "canonicalKey": "kate bush::this woman s work",
       "releaseYear": 1988,
       "rawYear": "1988 / 1989",
       "subGenre": "Synthpop & New Wave",
@@ -1374,10 +1481,10 @@
         "commentRate": 0.00242,
         "engagementRate": 0.09662
       },
-      "coverPath": "/covers/kate-bush-album-the-sensual-world.webp",
+      "coverPath": "/covers/kate-bush-this-woman-s-work.webp",
       "dominantColor": "#181818",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/2173954577",
+      "itunesTrackUrl": "https://www.deezer.com/track/2173954667",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
@@ -1458,8 +1565,8 @@
     {
       "videoId": "7714389477468245287",
       "artist": "Foreigner",
-      "title": "Album: 4 (1981)",
-      "canonicalKey": "foreigner::album 4",
+      "title": "Waiting for a Girl Like You",
+      "canonicalKey": "foreigner::waiting for a girl like you",
       "releaseYear": 1981,
       "rawYear": "1981",
       "subGenre": "Rock & Powerballade",
@@ -1485,18 +1592,18 @@
         "commentRate": 0.00297,
         "engagementRate": 0.08624
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/foreigner-waiting-for-a-girl-like-you.webp",
+      "dominantColor": "#d8c8c8",
       "previewUrl": null,
-      "itunesTrackUrl": null,
-      "rematchGroupId": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/977947",
+      "rematchGroupId": "rematch_foreigner_waiting_for_a_girl_like_you",
       "needsEnrichment": false
     },
     {
       "videoId": "7714014068960447777",
       "artist": "Bomb the Bass",
-      "title": "Album: Into the Dragon (1988)",
-      "canonicalKey": "bomb the bass::album into the dragon",
+      "title": "Beat Dis",
+      "canonicalKey": "bomb the bass::beat dis",
       "releaseYear": 1987,
       "rawYear": "1987 / Charterfolg 1988",
       "subGenre": "Old School Hip-Hop",
@@ -1522,18 +1629,18 @@
         "commentRate": 0.005,
         "engagementRate": 0.08523
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/bomb-the-bass-beat-dis.webp",
+      "dominantColor": "#7898c8",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/72220138",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7714012347915980071",
       "artist": "Lauren Wood",
-      "title": "Album: Cat Trick (1981)",
-      "canonicalKey": "lauren wood::album cat trick",
+      "title": "Fallen",
+      "canonicalKey": "lauren wood::fallen",
       "releaseYear": 1981,
       "rawYear": "1981 / Pretty Woman 1990",
       "subGenre": "Soul, Funk & Boogie",
@@ -1559,18 +1666,18 @@
         "commentRate": 0.00442,
         "engagementRate": 0.08689
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/lauren-wood-fallen.webp",
+      "dominantColor": "#282828",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/3579583",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7713562243916385575",
       "artist": "The Dream Academy",
-      "title": "Album: The Dream Academy (1985)",
-      "canonicalKey": "dream academy::album the dream academy",
+      "title": "Life in a Northern Town",
+      "canonicalKey": "dream academy::life in a northern town",
       "releaseYear": 1985,
       "rawYear": "1985",
       "subGenre": "Rock & Powerballade",
@@ -1596,10 +1703,10 @@
         "commentRate": 0.0011,
         "engagementRate": 0.03669
       },
-      "coverPath": "/covers/dream-academy-album-the-dream-academy.webp",
-      "dominantColor": "#b8a8a8",
+      "coverPath": "/covers/dream-academy-life-in-a-northern-town.webp",
+      "dominantColor": "#f8f8e8",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/98457108",
+      "itunesTrackUrl": "https://www.deezer.com/track/3820055",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
@@ -1680,8 +1787,8 @@
     {
       "videoId": "7713233024669846823",
       "artist": "Guru Josh",
-      "title": "Album: Infinity (1990)",
-      "canonicalKey": "guru josh::album infinity",
+      "title": "Infinity",
+      "canonicalKey": "guru josh::infinity",
       "releaseYear": 1989,
       "rawYear": "1989",
       "subGenre": "Pop & Soundtrack",
@@ -1707,23 +1814,23 @@
         "commentRate": 0.00158,
         "engagementRate": 0.06767
       },
-      "coverPath": "/covers/guru-josh-album-infinity.webp",
+      "coverPath": "/covers/guru-josh-infinity.webp",
       "dominantColor": "#482868",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/558836",
-      "rematchGroupId": null,
+      "rematchGroupId": "rematch_guru_josh_infinity",
       "needsEnrichment": false
     },
     {
       "videoId": "7713152655194885409",
       "artist": "Roxette",
-      "title": "Originalsingle: Christmas for the Broken Hearted (1987)",
-      "canonicalKey": "roxette::originalsingle christmas for the broken hearted",
+      "title": "It Must Have Been Love",
+      "canonicalKey": "roxette::it must have been love",
       "releaseYear": 1987,
       "rawYear": "1987 / 1990",
-      "subGenre": "Weihnachten",
+      "subGenre": "Rock & Powerballade",
       "mood": null,
-      "isChristmas": true,
+      "isChristmas": false,
       "story": "1988 / 1990 – Roxette\n\n📀 Originalsingle: Christmas for the Broken Hearted (1987)\n🎬 Soundtrack: Pretty Woman (1990)\n✍️ Komposition & Text: Per Gessle\n🎚️ Produktion: Clarence Öfwerman\n🎤 Gesang: Marie Fredriksson\n🎸 Gitarre: Per Gessle\n💿 Label: EMI\n🎶 Stil: Pop-Ballade, Soft Rock\n\n🏆 Internationale Chartplatzierungen\n\n🇺🇸 USA Billboard Hot 100: Platz 1\n🇨🇭 Schweiz: Platz 1\n🇳🇴 Norwegen: Platz 1\n🇦🇺 Australien: Platz 1\n🇬🇧 Großbritannien: Platz 3\n🇦🇹 Österreich: Platz 3\n🇩🇪 Deutschland: Platz 4\n🇸🇪 Schweden: Platz 4 (Original 1987)\n\nManchmal wird ein Lied erst Jahre nach seiner Entstehung zu einem Welthit.\n\nUnd manchmal braucht es dafür nur eine kleine Textänderung und einen Hollywoodfilm.\n\nRoxette – „It Must Have Been Love“.\n\nEine der schönsten und zugleich traurigsten Liebesballaden der späten Achtziger.\n\nDoch ihre Geschichte beginnt nicht in Hollywood, sondern ausgerechnet in der Weihnachtszeit!\n\nEin Weihnachtslied für gebrochene Herzen\n\n1987 bat die deutsche Plattenfirma EMI den schwedischen Musiker Per Gessle, einen Weihnachtssong zu schreiben.\n\nRoxette waren damals außerhalb Schwedens noch weitgehend unbekannt.\n\nPer setzte sich ans Klavier und schrieb eine melancholische Ballade über eine Liebe, die einmal wunderschön war, inzwischen aber zu Ende gegangen ist.\n\nMarie Fredriksson verlieh dem Lied mit ihrer außergewöhnlichen Stimme eine unglaubliche emotionale Tiefe.\n\nUnter dem Titel „It Must Have Been Love (Christmas for the Broken Hearted)“ erschien die Single im Dezember 1987.\n\nIn Schweden wurde sie ein Erfolg und erreichte Platz 4.\n\nInternational blieb der große Durchbruch zunächst aus.\n\nHollywood verändert alles\n\n1989 erhielt Roxette eine überraschende Anfrage aus Amerika.\n\nDie Produzenten einer neuen romantischen Filmkomödie mit Julia Roberts und Richard Gere suchten einen passenden Song.\n\nDer Film hieß „Pretty Woman“.\n\nPer Gessle sollte eigentlich ein neues Lied schreiben.\n\nDoch Roxette waren nach ihren Erfolgen mit „The Look“ und „Listen to Your Heart“ ständig unterwegs.\n\nFür eine neue Aufnahme fehlte schlicht die Zeit.\n\nAlso erinnerte sich Per an den alten Weihnachtssong.\n\nEine kleine Änderung mit riesiger Wirkung\n\nUnd jetzt kommt die wunderbare Anekdote!\n\nFür die Filmversion wurde aus dem Weihnachtstag im Text einfach ein Wintertag.\n\nDie weihnachtliche Anspielung verschwand, eine neue Gitarrenmelodie wurde ergänzt und Marie sang die geänderte Textzeile erneut ein.\n\nMehr brauchte es nicht.\n\nRegisseur Garry Marshall war begeistert.\n\nBesonders bemerkenswert: In einer entscheidenden Filmszene verzichtete er für rund 55 Sekunden auf Dialoge.\n\nNur Maries Stimme und die Musik erzählen von Vivians Schmerz, als sie Edward verlassen will.\n\nEin Lied wird zum Welthit\n\n1990 eroberte „It Must Have Been Love“ die internationalen Charts.\n\nIn den USA stand Roxette zwei Wochen auf Platz 1.\n\nAuch in Australien, Norwegen und der Schweiz erreichte der Song die Spitze.\n\nUnd plötzlich wurde aus einem schwedischen Weihnachtslied einer der berühmtesten Filmsongs überhaupt.\n\nEine Stimme, die unvergessen bleibt\n\nAm 9. Dezember 2019 starb Marie Fredriksson im Alter von nur 61 Jahren.\n\nIhre Stimme aber begleitet uns weiter.\n\nPer Gessle sagte später, dass dieser Song keine gewaltige Produktion benötigte.\n\nSeine ganze Kraft lag in Maries Gesang.\n\nVielleicht ist genau das sein Geheimnis.\n\nWir hören keine gewöhnliche Liebeserklärung, sondern die Erinnerung an etwas Wunderschönes, das verloren gegangen ist.\n\nEin Lied über Liebe, Abschied und die Erkenntnis, dass manche Gefühle bleiben, auch wenn zwei Menschen längst getrennte Wege gehen.\n\n1987 begann diese Geschichte als Weihnachtslied.\n\n1990 wurde sie durch „Pretty Woman“ unsterblich.\n\nUnd bis heute genügt Maries Stimme, um uns tief im Herzen zu berühren. ❤️🎶",
       "openingSentence": "1988 / 1990 – Roxette 📀 Originalsingle: Christmas for the Broken Hearted (1987) 🎬 Soundtrack: Pretty Woman (1990) ✍️ Komposition & Text: Per Gessle 🎚️ Produktion: Clarence Öfwerman 🎤 Gesang: Marie Fredriksson 🎸 Gitarre: Per Gessle 💿 Label: EMI 🎶 Stil: Pop-Ballade, Soft Rock 🏆 Internationale Chartplatzierungen 🇺🇸 USA Billboard Hot 100: Platz 1 🇨🇭 Schweiz: Platz 1 🇳🇴 Norwegen: Platz 1 🇦🇺 Australien: Platz 1 🇬🇧 Großbritannien: Platz 3 🇦🇹 Österreich: Platz 3 🇩🇪 Deutschland: Platz 4 🇸🇪 Schweden: Platz 4 (Original 1987) Manchmal wird ein Lied erst Jahre nach seiner Entstehung zu einem Welthit.",
       "hashtags": [
@@ -1744,18 +1851,18 @@
         "commentRate": 0.00077,
         "engagementRate": 0.0967
       },
-      "coverPath": "/covers/roxette-originalsingle-christmas-for-the-broken-hearted.webp",
-      "dominantColor": "#181828",
+      "coverPath": "/covers/roxette-it-must-have-been-love.webp",
+      "dominantColor": "#f8f8f8",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/97085036",
+      "itunesTrackUrl": "https://www.deezer.com/track/126423995",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7712997948673527079",
       "artist": "Spagna",
-      "title": "Album: Dedicated to the Moon (1987)",
-      "canonicalKey": "spagna::album dedicated to the moon",
+      "title": "Easy Lady",
+      "canonicalKey": "spagna::easy lady",
       "releaseYear": 1986,
       "rawYear": "1986",
       "subGenre": "Italo Disco",
@@ -1781,18 +1888,18 @@
         "commentRate": 0.00306,
         "engagementRate": 0.07354
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/spagna-easy-lady.webp",
+      "dominantColor": "#080808",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/565822",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7712907436750834977",
       "artist": "Duran Duran",
-      "title": "Album: Rio (1982)",
-      "canonicalKey": "duran duran::album rio",
+      "title": "Save a Prayer",
+      "canonicalKey": "duran duran::save a prayer",
       "releaseYear": 1982,
       "rawYear": "1982",
       "subGenre": "Rock & Powerballade",
@@ -1818,11 +1925,11 @@
         "commentRate": 0.00206,
         "engagementRate": 0.08982
       },
-      "coverPath": "/covers/duran-duran-album-rio.webp",
+      "coverPath": "/covers/duran-duran-save-a-prayer.webp",
       "dominantColor": "#781828",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/4127462",
-      "rematchGroupId": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/4127469",
+      "rematchGroupId": "rematch_duran_duran_save_a_prayer",
       "needsEnrichment": false
     },
     {
@@ -1865,8 +1972,8 @@
     {
       "videoId": "7712520290726579495",
       "artist": "George Michael",
-      "title": "Album: Make It Big – Wham! (1984)",
-      "canonicalKey": "george michael::album make it big wham",
+      "title": "Careless Whisper",
+      "canonicalKey": "george michael::careless whisper",
       "releaseYear": 1984,
       "rawYear": "1984",
       "subGenre": "Soul, Funk & Boogie",
@@ -1891,11 +1998,11 @@
         "commentRate": 0.00557,
         "engagementRate": 0.11024
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/george-michael-careless-whisper.webp",
+      "dominantColor": "#f8f8f8",
       "previewUrl": null,
-      "itunesTrackUrl": null,
-      "rematchGroupId": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/14525086",
+      "rematchGroupId": "rematch_george_michael_careless_whisper",
       "needsEnrichment": false
     },
     {
@@ -1973,8 +2080,8 @@
     {
       "videoId": "7711771688198753575",
       "artist": "Queen",
-      "title": "Album: A Kind of Magic (1986)",
-      "canonicalKey": "queen::album a kind of magic",
+      "title": "Who Wants to Live Forever",
+      "canonicalKey": "queen::who wants to live forever",
       "releaseYear": 1986,
       "rawYear": "1986",
       "subGenre": "Rock & Powerballade",
@@ -2000,18 +2107,18 @@
         "commentRate": 0.00951,
         "engagementRate": 0.11311
       },
-      "coverPath": "/covers/queen-album-a-kind-of-magic.webp",
+      "coverPath": "/covers/queen-who-wants-to-live-forever.webp",
       "dominantColor": "#082848",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/4092326581",
-      "rematchGroupId": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/4092326671",
+      "rematchGroupId": "rematch_queen_who_wants_to_live_forever",
       "needsEnrichment": false
     },
     {
       "videoId": "7711428965470178592",
       "artist": "When in Rome",
-      "title": "Album: When in Rome (1988)",
-      "canonicalKey": "when in rome::album when in rome",
+      "title": "The Promise",
+      "canonicalKey": "when in rome::promise",
       "releaseYear": 1988,
       "rawYear": "1988",
       "subGenre": "Synthpop & New Wave",
@@ -2037,7 +2144,7 @@
         "commentRate": 0.00256,
         "engagementRate": 0.07028
       },
-      "coverPath": "/covers/when-in-rome-album-when-in-rome.webp",
+      "coverPath": "/covers/when-in-rome-promise.webp",
       "dominantColor": "#080808",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/3218408",
@@ -2047,8 +2154,8 @@
     {
       "videoId": "7711420455479004448",
       "artist": "Guns N’ Roses",
-      "title": "Album: Appetite for Destruction (1987)",
-      "canonicalKey": "guns n roses::album appetite for destruction",
+      "title": "Sweet Child O’ Mine",
+      "canonicalKey": "guns n roses::sweet child o mine",
       "releaseYear": 1987,
       "rawYear": "1987 / 1988",
       "subGenre": "Rock & Powerballade",
@@ -2074,18 +2181,18 @@
         "commentRate": 0.00227,
         "engagementRate": 0.07946
       },
-      "coverPath": "/covers/guns-n-roses-album-appetite-for-destruction.webp",
-      "dominantColor": "#080808",
+      "coverPath": "/covers/guns-n-roses-sweet-child-o-mine.webp",
+      "dominantColor": "#383838",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/518457282",
-      "rematchGroupId": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/1091041512",
+      "rematchGroupId": "rematch_guns_n_roses_sweet_child_o_mine",
       "needsEnrichment": false
     },
     {
       "videoId": "7711416743675039009",
       "artist": "Terence Trent D’Arby",
-      "title": "Album: Introducing the Hardline According to Terence Trent D’Arby (1987)",
-      "canonicalKey": "terence trent darby::album introducing the hardline according to terence trent d arby",
+      "title": "Wishing Well",
+      "canonicalKey": "terence trent darby::wishing well",
       "releaseYear": 1987,
       "rawYear": "1987",
       "subGenre": "Soul, Funk & Boogie",
@@ -2111,10 +2218,10 @@
         "commentRate": 0.00527,
         "engagementRate": 0.0933
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/terence-trent-darby-wishing-well.webp",
+      "dominantColor": "#181808",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/3475095331",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
@@ -2158,8 +2265,8 @@
     {
       "videoId": "7710990258665491745",
       "artist": "a-ha",
-      "title": "Originalalbum: Hunting High and Low (1985)",
-      "canonicalKey": "a ha::originalalbum hunting high low",
+      "title": "Take On Me",
+      "canonicalKey": "a ha::take on me",
       "releaseYear": 1985,
       "rawYear": "Original 1985 / Neuinterpretation 2017",
       "subGenre": "Synthpop & New Wave",
@@ -2185,18 +2292,18 @@
         "commentRate": 0.00216,
         "engagementRate": 0.04545
       },
-      "coverPath": "/covers/a-ha-originalalbum-hunting-high-low.webp",
+      "coverPath": "/covers/a-ha-take-on-me.webp",
       "dominantColor": "#181818",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/664110",
-      "rematchGroupId": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/664107",
+      "rematchGroupId": "rematch_a_ha_take_on_me",
       "needsEnrichment": false
     },
     {
       "videoId": "7710744988904115488",
       "artist": "Dionne Warwick & Friends",
-      "title": "Album: Friends (1985)",
-      "canonicalKey": "dionne warwick & friends::album friends",
+      "title": "That’s What Friends Are For",
+      "canonicalKey": "dionne warwick & friends::that s what friends are for",
       "releaseYear": 1985,
       "rawYear": "1985",
       "subGenre": "Soul, Funk & Boogie",
@@ -2222,23 +2329,23 @@
         "commentRate": 0.00233,
         "engagementRate": 0.05018
       },
-      "coverPath": "/covers/dionne-warwick-friends-album-friends.webp",
-      "dominantColor": "#f8f8f8",
+      "coverPath": "/covers/dionne-warwick-friends-that-s-what-friends-are-for.webp",
+      "dominantColor": "#e8c8a8",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/1093595",
+      "itunesTrackUrl": "https://www.deezer.com/track/1080922",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7710688485488725281",
       "artist": "Frankie Goes to Hollywood",
-      "title": "Album: Welcome to the Pleasuredome (1984)",
-      "canonicalKey": "frankie goes to hollywood::album welcome to the pleasuredome",
+      "title": "The Power of Love",
+      "canonicalKey": "frankie goes to hollywood::power of love",
       "releaseYear": 1984,
       "rawYear": "1984",
-      "subGenre": "Synthpop & New Wave",
+      "subGenre": "Weihnachten",
       "mood": null,
-      "isChristmas": false,
+      "isChristmas": true,
       "story": "❄️ HEINRICH WINTER SPECIAL ❄️\n\n1984 – Frankie Goes to Hollywood\n\n📀 Album: Welcome to the Pleasuredome (1984)\n✍️ Komposition & Text: Holly Johnson, Peter Gill, Mark O’Toole & Brian Nash\n🎚️ Produktion: Trevor Horn\n🎤 Gesang: Holly Johnson\n💿 Label: ZTT / Island\n🎶 Stil: Synth-Pop, Pop-Ballade, New Wave\n🎬 Musikvideo: Godley & Creme\n\n🏆 Internationale Chartplatzierungen\n\n🇬🇧 Großbritannien: Platz 1\n🇩🇪 Deutschland: Platz 4\n🇨🇭 Schweiz: Platz 2\n🇦🇹 Österreich: Platz 8\n\n❄️ Dezember 1984 – Großbritannien\n\n8. Dezember: Platz 1\n9. Dezember: Platz 3\n\nEs war Dezember 1984. Die Weihnachtsbeleuchtung erhellte die Straßen, in den Schaufenstern standen geschmückte Tannenbäume und aus den Radios erklang eine Stimme voller Sehnsucht.\n\nFrankie Goes to Hollywood – „The Power of Love“.\n\nEin Lied von überwältigender Schönheit, das für viele Menschen untrennbar mit der Weihnachtszeit verbunden ist.\n\nDoch das Überraschende daran: Es war überhaupt nicht als Weihnachtslied gedacht!\n\nVon „Relax“ zur großen Ballade\n\n1984 waren Frankie Goes to Hollywood die wohl aufregendste britische Popband des Jahres.\n\nMit „Relax“ hatten sie einen Skandal und einen riesigen Hit ausgelöst. „Two Tribes“ wurde mit seiner politischen Botschaft zum nächsten Nummer-eins-Erfolg.\n\nUnd dann geschah etwas völlig Unerwartetes.\n\nStatt eines weiteren provokanten Dancehits veröffentlichten die fünf Musiker eine gefühlvolle, beinahe hymnische Ballade.\n\nProduzent Trevor Horn schuf einen monumentalen Klang mit sanften Keyboards, orchestralen Elementen und einer außergewöhnlichen Intensität.\n\nHolly Johnson sang plötzlich nicht mehr provozierend, sondern voller Verletzlichkeit.\n\nEin Liebeslied wird zum Weihnachtsklassiker\n\nHier beginnt die eigentliche Geschichte.\n\nIm Text geht es um Liebe als eine Kraft, die Angst überwinden und Menschen beschützen kann.\n\nDoch Weihnachten wird darin überhaupt nicht erwähnt.\n\nDie Verbindung zum Fest entstand vor allem durch das Musikvideo.\n\nDie Regisseure Kevin Godley und Lol Creme entschieden sich für eine Darstellung der Weihnachtsgeschichte.\n\nMaria, Josef, das Jesuskind und die Heiligen Drei Könige bestimmten die Bilder.\n\nVon der Band selbst war kaum etwas zu sehen.\n\nHolly Johnson war darüber später keineswegs begeistert. Er hatte ein Liebeslied geschrieben und plötzlich wurde es überall als Weihnachtslied wahrgenommen.\n\nEine unglaubliche Chart-Anekdote!\n\nAm 8. Dezember 1984 stand „The Power of Love“ auf Platz 1 der britischen Singlecharts.\n\nEs war bereits die dritte Nummer-eins-Single der Band hintereinander!\n\nDoch der Triumph dauerte nur eine Woche.\n\nDann übernahm Band Aid mit „Do They Know It’s Christmas?“ die Spitze.\n\nAusgerechnet ein Weihnachtslied verdrängte also den Song, der selbst gerade zu einem Weihnachtsklassiker wurde.\n\nDie Kraft einer außergewöhnlichen Stimme\n\nWas dieses Lied so besonders macht, ist Holly Johnsons Gesang.\n\nEr beginnt fast zerbrechlich und steigert sich zu einer unglaublichen emotionalen Intensität.\n\nEs geht um Geborgenheit, Vertrauen und den Wunsch, einen geliebten Menschen vor allem Bösen zu bewahren.\n\nUnd obwohl der Song 1984 entstand, klingt seine Botschaft heute genauso aktuell.\n\nVielleicht denken wir beim Hören an jemanden, den wir lieben. Vielleicht an einen Menschen, der nicht mehr bei uns ist.\n\nOder an jene Weihnachtszeit unserer Jugend, als das Leben noch voller Möglichkeiten erschien.\n\n„The Power of Love“ ist kein traditionelles Weihnachtslied.\n\nAber es erinnert uns an etwas, das gerade in dieser Jahreszeit besonders wichtig ist:\n\nDass Liebe stärker sein kann als Angst, Einsamkeit und Dunkelheit.\n\nUnd manchmal genügt eine Melodie, um uns genau daran zu erinnern. ❤️❄️🎶",
       "openingSentence": "❄️ HEINRICH WINTER SPECIAL ❄️ 1984 – Frankie Goes to Hollywood 📀 Album: Welcome to the Pleasuredome (1984) ✍️ Komposition & Text: Holly Johnson, Peter Gill, Mark O’Toole & Brian Nash 🎚️ Produktion: Trevor Horn 🎤 Gesang: Holly Johnson 💿 Label: ZTT / Island 🎶 Stil: Synth-Pop, Pop-Ballade, New Wave 🎬 Musikvideo: Godley & Creme 🏆 Internationale Chartplatzierungen 🇬🇧 Großbritannien: Platz 1 🇩🇪 Deutschland: Platz 4 🇨🇭 Schweiz: Platz 2 🇦🇹 Österreich: Platz 8 ❄️ Dezember 1984 – Großbritannien 8.",
       "hashtags": [
@@ -2259,18 +2366,18 @@
         "commentRate": 0.00441,
         "engagementRate": 0.09127
       },
-      "coverPath": "/covers/frankie-goes-to-hollywood-album-welcome-to-the-pleasuredome.webp",
-      "dominantColor": "#f8f8f8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/479843762",
-      "rematchGroupId": "rematch_frankie_goes_to_hollywood_album_welcome_to_the_pleasuredome",
+      "coverPath": "/covers/frankie-goes-to-hollywood-power-of-love.webp",
+      "dominantColor": "#b81808",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/82/b8/7382b8c0-f365-9afa-d8bd-4eed1bab475d/mzaf_7330179195552424.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/the-power-of-love/1367992369?i=1367997622&uo=4",
+      "rematchGroupId": "rematch_frankie_goes_to_hollywood_power_of_love",
       "needsEnrichment": false
     },
     {
       "videoId": "7710663958956477729",
       "artist": "Kool & The Gang",
-      "title": "Album: Something Special (1981)",
-      "canonicalKey": "kool & the gang::album something special",
+      "title": "Get Down on It",
+      "canonicalKey": "kool & the gang::get down on it",
       "releaseYear": 1981,
       "rawYear": "1981",
       "subGenre": "Soul, Funk & Boogie",
@@ -2296,18 +2403,18 @@
         "commentRate": 0.00347,
         "engagementRate": 0.09988
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/kool-the-gang-get-down-on-it.webp",
+      "dominantColor": "#c8c8c8",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/541620512",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7710656529971694880",
       "artist": "Peter Gabriel",
-      "title": "Album: So (1986)",
-      "canonicalKey": "peter gabriel::album so",
+      "title": "In Your Eyes",
+      "canonicalKey": "peter gabriel::in your eyes",
       "releaseYear": 1986,
       "rawYear": "1986",
       "subGenre": "Rock & Powerballade",
@@ -2333,18 +2440,18 @@
         "commentRate": 0.00278,
         "engagementRate": 0.07978
       },
-      "coverPath": "/covers/peter-gabriel-album-so.webp",
+      "coverPath": "/covers/peter-gabriel-in-your-eyes.webp",
       "dominantColor": "#181818",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/540503442",
+      "itunesTrackUrl": "https://www.deezer.com/track/540503512",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7710340454155291937",
       "artist": "Alphaville",
-      "title": "Album: Forever Young (1984)",
-      "canonicalKey": "alphaville::album forever young",
+      "title": "A Victory of Love",
+      "canonicalKey": "alphaville::a victory of love",
       "releaseYear": 1984,
       "rawYear": "1984",
       "subGenre": "Synthpop & New Wave",
@@ -2370,18 +2477,18 @@
         "commentRate": 0.00217,
         "engagementRate": 0.05948
       },
-      "coverPath": "/covers/alphaville-album-forever-young.webp",
-      "dominantColor": "#f8f8f8",
+      "coverPath": "/covers/alphaville-a-victory-of-love.webp",
+      "dominantColor": "#080808",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/698274",
-      "rematchGroupId": "rematch_alphaville_album_forever_young",
+      "itunesTrackUrl": "https://www.deezer.com/track/2976149441",
+      "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7710313557421804832",
       "artist": "Barbra Streisand",
-      "title": "Album: Guilty (1980)",
-      "canonicalKey": "barbra streisand::album guilty",
+      "title": "Woman in Love",
+      "canonicalKey": "barbra streisand::woman in love",
       "releaseYear": 1980,
       "rawYear": "1980",
       "subGenre": "Rock & Powerballade",
@@ -2407,18 +2514,18 @@
         "commentRate": 0.00201,
         "engagementRate": 0.08936
       },
-      "coverPath": "/covers/barbra-streisand-album-guilty.webp",
+      "coverPath": "/covers/barbra-streisand-woman-in-love.webp",
       "dominantColor": "#080808",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/625919",
+      "itunesTrackUrl": "https://www.deezer.com/track/625398",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7710312753084288289",
       "artist": "Randy Crawford",
-      "title": "Album: Secret Combination (1981)",
-      "canonicalKey": "randy crawford::album secret combination",
+      "title": "You Might Need Somebody",
+      "canonicalKey": "randy crawford::you might need somebody",
       "releaseYear": 1981,
       "rawYear": "1981",
       "subGenre": "Soul, Funk & Boogie",
@@ -2444,18 +2551,18 @@
         "commentRate": 0.00201,
         "engagementRate": 0.07136
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/randy-crawford-you-might-need-somebody.webp",
+      "dominantColor": "#382828",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/12334465",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7710297831847791905",
       "artist": "Simply Red",
-      "title": "Album: A New Flame (1989)",
-      "canonicalKey": "simply red::album a new flame",
+      "title": "It’s Only Love",
+      "canonicalKey": "simply red::it s only love",
       "releaseYear": 1989,
       "rawYear": "1989",
       "subGenre": "Soul, Funk & Boogie",
@@ -2481,18 +2588,18 @@
         "commentRate": 0.00919,
         "engagementRate": 0.09602
       },
-      "coverPath": "/covers/simply-red-album-a-new-flame.webp",
+      "coverPath": "/covers/simply-red-it-s-only-love.webp",
       "dominantColor": "#f8f8f8",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/75814708",
+      "itunesTrackUrl": "https://www.deezer.com/track/75814710",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7710295427597225248",
       "artist": "Culture Club",
-      "title": "Album: Kissing to Be Clever (US-Ausgabe, 1983)",
-      "canonicalKey": "culture club::album kissing to be clever",
+      "title": "Time Clock of the Heart",
+      "canonicalKey": "culture club::time clock of the heart",
       "releaseYear": 1982,
       "rawYear": "1982",
       "subGenre": "Soul, Funk & Boogie",
@@ -2518,18 +2625,18 @@
         "commentRate": 0.00841,
         "engagementRate": 0.13366
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/culture-club-time-clock-of-the-heart.webp",
+      "dominantColor": "#f8b8a8",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/3152789",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7710217660939717920",
       "artist": "Sandra",
-      "title": "Album: The Long Play (1985)",
-      "canonicalKey": "sandra::album the long play",
+      "title": "(I’ll Never Be) Maria Magdalena",
+      "canonicalKey": "sandra::maria magdalena",
       "releaseYear": 1985,
       "rawYear": "1985",
       "subGenre": "NDW & Deutsch",
@@ -2555,18 +2662,18 @@
         "commentRate": 0.00593,
         "engagementRate": 0.09644
       },
-      "coverPath": "/covers/sandra-album-the-long-play.webp",
-      "dominantColor": "#282818",
+      "coverPath": "/covers/sandra-maria-magdalena.webp",
+      "dominantColor": "#7808f8",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/3283109",
+      "itunesTrackUrl": "https://www.deezer.com/track/61614151",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7709955349020691745",
       "artist": "Herbie Hancock",
-      "title": "Album: Future Shock (1983)",
-      "canonicalKey": "herbie hancock::album future shock",
+      "title": "Rockit",
+      "canonicalKey": "herbie hancock::rockit",
       "releaseYear": 1983,
       "rawYear": "1983",
       "subGenre": "Old School Hip-Hop",
@@ -2592,18 +2699,18 @@
         "commentRate": 0.0051,
         "engagementRate": 0.07844
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/herbie-hancock-rockit.webp",
+      "dominantColor": "#080808",
       "previewUrl": null,
-      "itunesTrackUrl": null,
-      "rematchGroupId": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/830265",
+      "rematchGroupId": "rematch_herbie_hancock_rockit",
       "needsEnrichment": false
     },
     {
       "videoId": "7709954001302850848",
       "artist": "George Michael",
-      "title": "Album: Listen Without Prejudice Vol. 1 (1990)",
-      "canonicalKey": "george michael::album listen without prejudice vol 1",
+      "title": "Praying for Time",
+      "canonicalKey": "george michael::praying for time",
       "releaseYear": 1990,
       "rawYear": "Single: August 1990",
       "subGenre": "Pop & Soundtrack",
@@ -2629,18 +2736,18 @@
         "commentRate": 0.00275,
         "engagementRate": 0.05495
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/george-michael-praying-for-time.webp",
+      "dominantColor": "#989898",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/414745972",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7709771823155612960",
       "artist": "Timmy T",
-      "title": "Album: Time After Time (1990)",
-      "canonicalKey": "timmy t::album time after time",
+      "title": "One More Try",
+      "canonicalKey": "timmy t::one more try",
       "releaseYear": 1990,
       "rawYear": "Single: Oktober 1990, Welthit 1991",
       "subGenre": "Pop & Soundtrack",
@@ -2665,18 +2772,18 @@
         "commentRate": 0.00338,
         "engagementRate": 0.06344
       },
-      "coverPath": "/covers/timmy-t-album-time-after-time.webp",
-      "dominantColor": "#080808",
+      "coverPath": "/covers/timmy-t-one-more-try.webp",
+      "dominantColor": "#180808",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/608756",
+      "itunesTrackUrl": "https://www.deezer.com/track/125235508",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7709578520212540704",
       "artist": "The Gap Band",
-      "title": "Album: The Gap Band II (1979)",
-      "canonicalKey": "gap band::album the gap band ii",
+      "title": "Oops Up Side Your Head",
+      "canonicalKey": "gap band::oops up side your head",
       "releaseYear": 1979,
       "rawYear": "Veröffentlichung: 1979, europäischer Charterfolg 1980",
       "subGenre": "Soul, Funk & Boogie",
@@ -2702,18 +2809,18 @@
         "commentRate": 0.00544,
         "engagementRate": 0.11765
       },
-      "coverPath": "/covers/gap-band-album-the-gap-band-ii.webp",
-      "dominantColor": "#1888b8",
+      "coverPath": "/covers/gap-band-oops-up-side-your-head.webp",
+      "dominantColor": "#181818",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/610868362",
+      "itunesTrackUrl": "https://www.deezer.com/track/1763109147",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7709572998084316448",
       "artist": "Stevie B",
-      "title": "Album: Love & Emotion (1990)",
-      "canonicalKey": "stevie b::album love & emotion",
+      "title": "Because I Love You The Postman Song",
+      "canonicalKey": "stevie b::because i love you the postman song",
       "releaseYear": 1990,
       "rawYear": "Single: September 1990",
       "subGenre": "Soul, Funk & Boogie",
@@ -2739,18 +2846,18 @@
         "commentRate": 0.00202,
         "engagementRate": 0.07287
       },
-      "coverPath": "/covers/stevie-b-album-love-emotion.webp",
-      "dominantColor": "#282848",
+      "coverPath": "/covers/stevie-b-because-i-love-you-the-postman-song.webp",
+      "dominantColor": "#280818",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/133941424",
+      "itunesTrackUrl": "https://www.deezer.com/track/2463519225",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7709568791180512545",
       "artist": "Billy Idol",
-      "title": "Album: Rebel Yell (1983)",
-      "canonicalKey": "billy idol::album rebel yell",
+      "title": "Eyes Without a Face",
+      "canonicalKey": "billy idol::eyes without a face",
       "releaseYear": 1984,
       "rawYear": "Single: 1984",
       "subGenre": "Rock & Powerballade",
@@ -2775,18 +2882,18 @@
         "commentRate": 0.00569,
         "engagementRate": 0.0981
       },
-      "coverPath": "/covers/billy-idol-album-rebel-yell.webp",
-      "dominantColor": "#181818",
+      "coverPath": "/covers/billy-idol-eyes-without-a-face.webp",
+      "dominantColor": "#080808",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/353398301",
+      "itunesTrackUrl": "https://www.deezer.com/track/2983695851",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7709401633091882272",
       "artist": "Pet Shop Boys",
-      "title": "Album: Please (1986)",
-      "canonicalKey": "pet shop boys::album please",
+      "title": "West End Girls",
+      "canonicalKey": "pet shop boys::west end girls",
       "releaseYear": 1984,
       "rawYear": "Originalsingle: April 1984",
       "subGenre": "Synthpop & New Wave",
@@ -2812,10 +2919,10 @@
         "commentRate": 0.00279,
         "engagementRate": 0.11169
       },
-      "coverPath": "/covers/pet-shop-boys-album-please.webp",
+      "coverPath": "/covers/pet-shop-boys-west-end-girls.webp",
       "dominantColor": "#f8f8f8",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/3122973",
+      "itunesTrackUrl": "https://www.deezer.com/track/462775272",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
@@ -2859,8 +2966,8 @@
     {
       "videoId": "7709031402322382112",
       "artist": "Roger",
-      "title": "Album: Unlimited! (1987)",
-      "canonicalKey": "roger::album unlimited",
+      "title": "I Want to Be Your Man",
+      "canonicalKey": "roger::i want to be your man",
       "releaseYear": 1987,
       "rawYear": "1987",
       "subGenre": "Soul, Funk & Boogie",
@@ -2886,18 +2993,18 @@
         "commentRate": 0.00209,
         "engagementRate": 0.06335
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/roger-i-want-to-be-your-man.webp",
+      "dominantColor": "#282828",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/4288324",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7708866323614289184",
       "artist": "Freeez",
-      "title": "Album: Gonna Get You (1983)",
-      "canonicalKey": "freeez::album gonna get you",
+      "title": "I.O.U.",
+      "canonicalKey": "freeez::i o u",
       "releaseYear": 1983,
       "rawYear": "Single: Juni 1983",
       "subGenre": "Old School Hip-Hop",
@@ -2923,18 +3030,18 @@
         "commentRate": 0.00424,
         "engagementRate": 0.09043
       },
-      "coverPath": "/covers/freeez-album-gonna-get-you.webp",
-      "dominantColor": "#382828",
+      "coverPath": "/covers/freeez-i-o-u.webp",
+      "dominantColor": "#882828",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/2757496081",
+      "itunesTrackUrl": "https://www.deezer.com/track/936925",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7708812047244332320",
       "artist": "Ultravox",
-      "title": "Album: Quartet (1982)",
-      "canonicalKey": "ultravox::album quartet",
+      "title": "Hymn",
+      "canonicalKey": "ultravox::hymn",
       "releaseYear": 1982,
       "rawYear": "Single: 19. November 1982",
       "subGenre": "Synthpop & New Wave",
@@ -2960,18 +3067,18 @@
         "commentRate": 0.00188,
         "engagementRate": 0.0577
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/ultravox-hymn.webp",
+      "dominantColor": "#080808",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/1787617457",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7708810167227288865",
       "artist": "Two of Us",
-      "title": "Album: Twice as Nice (1985)",
-      "canonicalKey": "two of us::album twice as nice",
+      "title": "Blue Night Shadow",
+      "canonicalKey": "two of us::blue night shadow",
       "releaseYear": 1985,
       "rawYear": "Single: April 1985",
       "subGenre": "Synthpop & New Wave",
@@ -2997,18 +3104,18 @@
         "commentRate": 0.00413,
         "engagementRate": 0.04821
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/two-of-us-blue-night-shadow.webp",
+      "dominantColor": "#080808",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/1064864632",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7708788144367291680",
       "artist": "Animotion",
-      "title": "Album: Strange Behavior (1986)",
-      "canonicalKey": "animotion::album strange behavior",
+      "title": "I Engineer",
+      "canonicalKey": "animotion::i engineer",
       "releaseYear": 1986,
       "rawYear": "Single: Februar 1986",
       "subGenre": "Synthpop & New Wave",
@@ -3034,18 +3141,18 @@
         "commentRate": 0.0027,
         "engagementRate": 0.05795
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/animotion-i-engineer.webp",
+      "dominantColor": "#e8d8d8",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/1758952397",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7708429859499822368",
       "artist": "Jon & Vangelis",
-      "title": "Album: The Friends of Mr. Cairo (spätere Ausgabe)",
-      "canonicalKey": "jon & vangelis::album the friends of mr cairo",
+      "title": "I’ll Find My Way Home",
+      "canonicalKey": "jon & vangelis::i ll find my way home",
       "releaseYear": 1981,
       "rawYear": "Single: November 1981",
       "subGenre": "Synthpop & New Wave",
@@ -3071,18 +3178,18 @@
         "commentRate": 0.00459,
         "engagementRate": 0.09784
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/jon-vangelis-i-ll-find-my-way-home.webp",
+      "dominantColor": "#080808",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/1173024",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7708415611461700896",
       "artist": "Fun Fun",
-      "title": "Album: Have Fun! (1984)",
-      "canonicalKey": "fun fun::album have fun",
+      "title": "Happy Station",
+      "canonicalKey": "fun fun::happy station",
       "releaseYear": 1983,
       "rawYear": "Single: 1983, Charterfolg 1983/84",
       "subGenre": "Italo Disco",
@@ -3108,18 +3215,18 @@
         "commentRate": 0.00271,
         "engagementRate": 0.06691
       },
-      "coverPath": "/covers/fun-fun-album-have-fun.webp",
-      "dominantColor": "#f8f8f8",
+      "coverPath": "/covers/fun-fun-happy-station.webp",
+      "dominantColor": "#081828",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/24219471",
+      "itunesTrackUrl": "https://www.deezer.com/track/89575401",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7708409784986242336",
       "artist": "Hubert Kah",
-      "title": "Album: Goldene Zeiten (1984)",
-      "canonicalKey": "hubert kah::album goldene zeiten",
+      "title": "Engel 07",
+      "canonicalKey": "hubert kah::engel 07",
       "releaseYear": 1984,
       "rawYear": "Single: April 1984",
       "subGenre": "NDW & Deutsch",
@@ -3145,18 +3252,18 @@
         "commentRate": 0.00273,
         "engagementRate": 0.07334
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/hubert-kah-engel-07.webp",
+      "dominantColor": "#284898",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/81760060",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7708342932180421921",
       "artist": "Video Kids",
-      "title": "Album: The Invasion of the Spacepeckers (1984)",
-      "canonicalKey": "video kids::album the invasion of the spacepeckers",
+      "title": "Woodpeckers from Space",
+      "canonicalKey": "video kids::woodpeckers from space",
       "releaseYear": 1984,
       "rawYear": "Single: September 1984, Charterfolg 1985",
       "subGenre": "Italo Disco",
@@ -3182,10 +3289,10 @@
         "commentRate": 0.00217,
         "engagementRate": 0.06267
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/video-kids-woodpeckers-from-space.webp",
+      "dominantColor": "#282828",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/3491595001",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
@@ -3264,8 +3371,8 @@
     {
       "videoId": "7708070212444196128",
       "artist": "Martika",
-      "title": "Album: Martika (1988)",
-      "canonicalKey": "martika::album martika",
+      "title": "Toy Soldiers",
+      "canonicalKey": "martika::toy soldiers",
       "releaseYear": 1989,
       "rawYear": "Single: 1989",
       "subGenre": "Pop & Soundtrack",
@@ -3290,18 +3397,18 @@
         "commentRate": 0.00255,
         "engagementRate": 0.09217
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/martika-toy-soldiers.webp",
+      "dominantColor": "#281818",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/899944",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7708051666511187232",
       "artist": "Breathe",
-      "title": "Album: All That Jazz (1987)",
-      "canonicalKey": "breathe::album all that jazz",
+      "title": "Hands to Heaven",
+      "canonicalKey": "breathe::hands to heaven",
       "releaseYear": 1987,
       "rawYear": "Single: 1987, großer Charterfolg 1988",
       "subGenre": "Pop & Soundtrack",
@@ -3326,18 +3433,18 @@
         "commentRate": 0.00185,
         "engagementRate": 0.07237
       },
-      "coverPath": "/covers/breathe-album-all-that-jazz.webp",
-      "dominantColor": "#080808",
+      "coverPath": "/covers/breathe-hands-to-heaven.webp",
+      "dominantColor": "#181808",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/850073",
+      "itunesTrackUrl": "https://www.deezer.com/track/4220963",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7708049538870824224",
       "artist": "David Bowie",
-      "title": "Album: Scary Monsters (And Super Creeps) (1980)",
-      "canonicalKey": "david bowie::album scary monsters",
+      "title": "Ashes to Ashes",
+      "canonicalKey": "david bowie::ashes to ashes",
       "releaseYear": 1980,
       "rawYear": "Single: August 1980",
       "subGenre": "Rock & Powerballade",
@@ -3363,18 +3470,18 @@
         "commentRate": 0.00162,
         "engagementRate": 0.07543
       },
-      "coverPath": "/covers/david-bowie-album-scary-monsters.webp",
-      "dominantColor": "#e8e8d8",
+      "coverPath": "/covers/david-bowie-ashes-to-ashes.webp",
+      "dominantColor": "#081828",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/461045152",
+      "itunesTrackUrl": "https://www.deezer.com/track/3155550",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7708003788874911008",
       "artist": "Soft Cell",
-      "title": "Album: Non-Stop Erotic Cabaret (1981)",
-      "canonicalKey": "soft cell::album non stop erotic cabaret",
+      "title": "Tainted Love",
+      "canonicalKey": "soft cell::tainted love",
       "releaseYear": 1981,
       "rawYear": "Single: Juli 1981",
       "subGenre": "Synthpop & New Wave",
@@ -3400,18 +3507,18 @@
         "commentRate": 0.00594,
         "engagementRate": 0.08047
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/soft-cell-tainted-love.webp",
+      "dominantColor": "#080808",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/1173622",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7707740780789812513",
       "artist": "Break Machine",
-      "title": "Album: Break Machine / Break Dance Party (1984)",
-      "canonicalKey": "break machine::album break machine break dance party",
+      "title": "Street Dance",
+      "canonicalKey": "break machine::street dance",
       "releaseYear": 1983,
       "rawYear": "Single: 1983, internationaler Erfolg 1984",
       "subGenre": "Old School Hip-Hop",
@@ -3437,7 +3544,7 @@
         "commentRate": 0.00331,
         "engagementRate": 0.08465
       },
-      "coverPath": "/covers/break-machine-album-break-machine-break-dance-party.webp",
+      "coverPath": "/covers/break-machine-street-dance.webp",
       "dominantColor": "#181818",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/7155381",
@@ -3447,8 +3554,8 @@
     {
       "videoId": "7707738869386562848",
       "artist": "Mike Oldfield",
-      "title": "Album: Crises (1983)",
-      "canonicalKey": "mike oldfield::album crises",
+      "title": "Foreign Affair",
+      "canonicalKey": "mike oldfield::foreign affair",
       "releaseYear": 1983,
       "rawYear": "Veröffentlichung: 27. Mai 1983",
       "subGenre": "Pop & Soundtrack",
@@ -3474,18 +3581,18 @@
         "commentRate": 0.00397,
         "engagementRate": 0.08995
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/mike-oldfield-foreign-affair.webp",
+      "dominantColor": "#086858",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/70093878",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7707736313260231968",
       "artist": "Kano",
-      "title": "Album: Another Life (1983)",
-      "canonicalKey": "kano::album another life",
+      "title": "Another Life",
+      "canonicalKey": "kano::another life",
       "releaseYear": 1983,
       "rawYear": "Single: 1983",
       "subGenre": "Italo Disco",
@@ -3511,18 +3618,18 @@
         "commentRate": 0.00349,
         "engagementRate": 0.07304
       },
-      "coverPath": "/covers/kano-album-another-life.webp",
+      "coverPath": "/covers/kano-another-life.webp",
       "dominantColor": "#685868",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/4876694",
-      "rematchGroupId": null,
+      "rematchGroupId": "rematch_kano_another_life",
       "needsEnrichment": false
     },
     {
       "videoId": "7707339447838199072",
       "artist": "Biz Markie",
-      "title": "Album: The Biz Never Sleeps (1989)",
-      "canonicalKey": "biz markie::album the biz never sleeps",
+      "title": "(You) Got What I Need",
+      "canonicalKey": "biz markie::got what i need",
       "releaseYear": 1989,
       "rawYear": "Single: September 1989",
       "subGenre": "Old School Hip-Hop",
@@ -3548,18 +3655,18 @@
         "commentRate": 0,
         "engagementRate": 0.02437
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/biz-markie-got-what-i-need.webp",
+      "dominantColor": "#d8d8e8",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/6627454",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7707337948185759009",
       "artist": "Phil Collins",
-      "title": "Album: Against All Odds – Original Soundtrack (1984)",
-      "canonicalKey": "phil collins::album against all odds original soundtrack",
+      "title": "Against All Odds",
+      "canonicalKey": "phil collins::against all odds",
       "releaseYear": 1984,
       "rawYear": "Veröffentlichung: Februar 1984",
       "subGenre": "Rock & Powerballade",
@@ -3584,11 +3691,11 @@
         "commentRate": 0.00433,
         "engagementRate": 0.09303
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/phil-collins-against-all-odds.webp",
+      "dominantColor": "#080808",
       "previewUrl": null,
-      "itunesTrackUrl": null,
-      "rematchGroupId": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/134036230",
+      "rematchGroupId": "rematch_phil_collins_against_all_odds",
       "needsEnrichment": false
     },
     {
@@ -3631,8 +3738,8 @@
     {
       "videoId": "7707329543119441184",
       "artist": "Scotch",
-      "title": "Album: Evolution (1985)",
-      "canonicalKey": "scotch::album evolution",
+      "title": "Delirio Mind",
+      "canonicalKey": "scotch::delirio mind",
       "releaseYear": 1984,
       "rawYear": "Single: 1984, Charterfolg 1985",
       "subGenre": "Italo Disco",
@@ -3658,18 +3765,18 @@
         "commentRate": 0.00483,
         "engagementRate": 0.09277
       },
-      "coverPath": "/covers/scotch-album-evolution.webp",
-      "dominantColor": "#f8f8f8",
+      "coverPath": "/covers/scotch-delirio-mind.webp",
+      "dominantColor": "#c80848",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/1547797612",
-      "rematchGroupId": "rematch_scotch_album_evolution",
+      "itunesTrackUrl": "https://www.deezer.com/track/7930719",
+      "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7706998752707448097",
       "artist": "Boytronic",
-      "title": "Album: The Working Model (1983)",
-      "canonicalKey": "boytronic::album the working model",
+      "title": "You",
+      "canonicalKey": "boytronic::you",
       "releaseYear": 1983,
       "rawYear": "Single: August 1983",
       "subGenre": "Synthpop & New Wave",
@@ -3695,18 +3802,18 @@
         "commentRate": 0.00629,
         "engagementRate": 0.09849
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/boytronic-you.webp",
+      "dominantColor": "#a82848",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/1852779537",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7706994439083805984",
       "artist": "Spliff",
-      "title": "Album: Herzlichen Glückwunsch! (1982)",
-      "canonicalKey": "spliff::album herzlichen gluckwunsch",
+      "title": "Das Blech",
+      "canonicalKey": "spliff::das blech",
       "releaseYear": 1982,
       "rawYear": "Single: Oktober 1982",
       "subGenre": "NDW & Deutsch",
@@ -3732,18 +3839,18 @@
         "commentRate": 0.00067,
         "engagementRate": 0.06494
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/spliff-das-blech.webp",
+      "dominantColor": "#080808",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/582491",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7706639222781775137",
       "artist": "Liaisons Dangereuses",
-      "title": "Album: Liaisons Dangereuses (1981)",
-      "canonicalKey": "liaisons dangereuses::album liaisons dangereuses",
+      "title": "Los Niños del Parque",
+      "canonicalKey": "liaisons dangereuses::los ninos del parque",
       "releaseYear": 1981,
       "rawYear": "Erstveröffentlichung: 1981, weitere Singlefassungen 1982",
       "subGenre": "NDW & Deutsch",
@@ -3769,18 +3876,18 @@
         "commentRate": 0.00581,
         "engagementRate": 0.11645
       },
-      "coverPath": "/covers/liaisons-dangereuses-album-liaisons-dangereuses.webp",
+      "coverPath": "/covers/liaisons-dangereuses-los-ninos-del-parque.webp",
       "dominantColor": "#f8f8f8",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/135203388",
+      "itunesTrackUrl": "https://www.deezer.com/track/3208874",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7706636661681130784",
       "artist": "Fancy",
-      "title": "Album: Contact (1986)",
-      "canonicalKey": "fancy::album contact",
+      "title": "Bolero Hold Me in Your Arms Again",
+      "canonicalKey": "fancy::bolero hold me in your arms again",
       "releaseYear": 1985,
       "rawYear": "Single: Dezember 1985",
       "subGenre": "Italo Disco",
@@ -3806,18 +3913,18 @@
         "commentRate": 0.00236,
         "engagementRate": 0.06704
       },
-      "coverPath": "/covers/fancy-album-contact.webp",
-      "dominantColor": "#a8a8a8",
+      "coverPath": "/covers/fancy-bolero-hold-me-in-your-arms-again.webp",
+      "dominantColor": "#181818",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/2295231",
+      "itunesTrackUrl": "https://www.deezer.com/track/2840048952",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7706635184946384160",
       "artist": "Kiz",
-      "title": "Album: Vom Königssee in ferne Länder (1983)",
-      "canonicalKey": "kiz::album vom konigssee in ferne lander",
+      "title": "Die Sennerin vom Königssee",
+      "canonicalKey": "kiz::die sennerin vom konigssee",
       "releaseYear": 1982,
       "rawYear": "Single: 1982, Charterfolg 1983",
       "subGenre": "NDW & Deutsch",
@@ -3843,18 +3950,18 @@
         "commentRate": 0.00264,
         "engagementRate": 0.06134
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/kiz-die-sennerin-vom-konigssee.webp",
+      "dominantColor": "#f8f8f8",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/3561996851",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7706632217820155169",
       "artist": "Rheingold",
-      "title": "Album: Rheingold (1980)",
-      "canonicalKey": "rheingold::album rheingold",
+      "title": "Dreiklangs-Dimensionen",
+      "canonicalKey": "rheingold::dreiklangs dimensionen",
       "releaseYear": 1981,
       "rawYear": "Singleveröffentlichung: 1981",
       "subGenre": "NDW & Deutsch",
@@ -3880,18 +3987,18 @@
         "commentRate": 0.00539,
         "engagementRate": 0.07761
       },
-      "coverPath": "/covers/rheingold-album-rheingold.webp",
-      "dominantColor": "#f8f8f8",
+      "coverPath": "/covers/rheingold-dreiklangs-dimensionen.webp",
+      "dominantColor": "#181818",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/2790549682",
+      "itunesTrackUrl": "https://www.deezer.com/track/38428741",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7706482530135837984",
       "artist": "John Farnham",
-      "title": "Album: Whispering Jack (1986)",
-      "canonicalKey": "john farnham::album whispering jack",
+      "title": "Youre the Voice",
+      "canonicalKey": "john farnham::youre the voice",
       "releaseYear": 1986,
       "rawYear": "Single: 15. September 1986",
       "subGenre": "Rock & Powerballade",
@@ -3916,18 +4023,18 @@
         "commentRate": 0.00216,
         "engagementRate": 0.07476
       },
-      "coverPath": "/covers/john-farnham-album-whispering-jack.webp",
-      "dominantColor": "#080808",
+      "coverPath": "/covers/john-farnham-youre-the-voice.webp",
+      "dominantColor": "#181818",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/2599024",
+      "itunesTrackUrl": "https://www.deezer.com/track/3959915",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7706213463495920928",
       "artist": "Whitesnake",
-      "title": "Originalalbum: Saints & Sinners (1982)",
-      "canonicalKey": "whitesnake::originalalbum saints & sinners",
+      "title": "Here I Go Again",
+      "canonicalKey": "whitesnake::here i go again",
       "releaseYear": 1982,
       "rawYear": "1982 / Hitversion 1987",
       "subGenre": "Rock & Powerballade",
@@ -3952,18 +4059,18 @@
         "commentRate": 0.00172,
         "engagementRate": 0.07553
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/whitesnake-here-i-go-again.webp",
+      "dominantColor": "#c8b8b8",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/3217757",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7706164873071168801",
       "artist": "Go West",
-      "title": "Album: Go West (1985)",
-      "canonicalKey": "go west::album go west",
+      "title": "We Close Our Eyes",
+      "canonicalKey": "go west::we close our eyes",
       "releaseYear": 1985,
       "rawYear": "Single: Februar 1985",
       "subGenre": "Synthpop & New Wave",
@@ -3988,18 +4095,18 @@
         "commentRate": 0.00286,
         "engagementRate": 0.06293
       },
-      "coverPath": "/covers/go-west-album-go-west.webp",
-      "dominantColor": "#080808",
+      "coverPath": "/covers/go-west-we-close-our-eyes.webp",
+      "dominantColor": "#f8f8f8",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/73508458",
+      "itunesTrackUrl": "https://www.deezer.com/track/1787570877",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7705866562934295840",
       "artist": "Chris Isaak",
-      "title": "Album: Heart Shaped World (1989)",
-      "canonicalKey": "chris isaak::album heart shaped world",
+      "title": "Wicked Game",
+      "canonicalKey": "chris isaak::wicked game",
       "releaseYear": 1989,
       "rawYear": "1989 / Welthit 1990–91",
       "subGenre": "Rock & Powerballade",
@@ -4024,18 +4131,18 @@
         "commentRate": 0.00356,
         "engagementRate": 0.08593
       },
-      "coverPath": "/covers/chris-isaak-album-heart-shaped-world.webp",
-      "dominantColor": "#181818",
+      "coverPath": "/covers/chris-isaak-wicked-game.webp",
+      "dominantColor": "#080808",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/4123807221",
+      "itunesTrackUrl": "https://www.deezer.com/track/788457",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7705556667445873952",
       "artist": "Alison Moyet",
-      "title": "Album: Alf (1984)",
-      "canonicalKey": "alison moyet::album alf",
+      "title": "Invisible",
+      "canonicalKey": "alison moyet::invisible",
       "releaseYear": 1984,
       "rawYear": "Single: 19. November 1984",
       "subGenre": "Synthpop & New Wave",
@@ -4060,18 +4167,18 @@
         "commentRate": 0.00364,
         "engagementRate": 0.07381
       },
-      "coverPath": "/covers/alison-moyet-album-alf.webp",
-      "dominantColor": "#180818",
+      "coverPath": "/covers/alison-moyet-invisible.webp",
+      "dominantColor": "#282828",
       "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/10157759",
+      "itunesTrackUrl": "https://www.deezer.com/track/4300733",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7705405860662578464",
       "artist": "Matthew Wilder",
-      "title": "Album: I Don’t Speak the Language (1983)",
-      "canonicalKey": "matthew wilder::album i don t speak the language",
+      "title": "Break My Stride",
+      "canonicalKey": "matthew wilder::break my stride",
       "releaseYear": 1983,
       "rawYear": "1983",
       "subGenre": "Pop & Soundtrack",
@@ -4096,18 +4203,18 @@
         "commentRate": 0.00145,
         "engagementRate": 0.06928
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
+      "coverPath": "/covers/matthew-wilder-break-my-stride.webp",
+      "dominantColor": "#583828",
       "previewUrl": null,
-      "itunesTrackUrl": null,
+      "itunesTrackUrl": "https://www.deezer.com/track/5503498",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7705404001105366305",
       "artist": "Hubert Kah",
-      "title": "Album: Ich komme (1982)",
-      "canonicalKey": "hubert kah::album ich komme",
+      "title": "Sternenhimmel",
+      "canonicalKey": "hubert kah::sternenhimmel",
       "releaseYear": 1982,
       "rawYear": "Single: 2. September 1982",
       "subGenre": "NDW & Deutsch",
@@ -4133,18 +4240,18 @@
         "commentRate": 0.0049,
         "engagementRate": 0.06275
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": null,
-      "itunesTrackUrl": null,
+      "coverPath": "/covers/hubert-kah-sternenhimmel.webp",
+      "dominantColor": "#184898",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/95/04/77/9504774d-a6d4-358a-1ce2-6a881f2d3622/mzaf_12531787944086958177.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/sternenhimmel-7-version/901876707?i=901876738&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7705338963900370209",
       "artist": "The Whispers",
-      "title": "Album: Just Gets Better with Time (1987)",
-      "canonicalKey": "whispers::album just gets better time",
+      "title": "Rock Steady",
+      "canonicalKey": "whispers::rock steady",
       "releaseYear": 1987,
       "rawYear": "1987",
       "subGenre": "Soul, Funk & Boogie",
@@ -4170,18 +4277,18 @@
         "commentRate": 0.00388,
         "engagementRate": 0.08879
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": null,
-      "itunesTrackUrl": null,
+      "coverPath": "/covers/whispers-rock-steady.webp",
+      "dominantColor": "#282828",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8e/ee/1f/8eee1fe9-57be-4040-937f-8f1d482f7d03/mzaf_4508593299856232850.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/rock-steady/1151651390?i=1151652003&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7705208537240112417",
       "artist": "Van Halen",
-      "title": "Album: 1984 (1984)",
-      "canonicalKey": "van halen::album 1984",
+      "title": "Jump",
+      "canonicalKey": "van halen::jump",
       "releaseYear": 1984,
       "rawYear": "1984",
       "subGenre": "Rock & Powerballade",
@@ -4206,18 +4313,18 @@
         "commentRate": 0.00413,
         "engagementRate": 0.11799
       },
-      "coverPath": "/covers/van-halen-album-1984.webp",
-      "dominantColor": "#b8d8e8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/97098408",
+      "coverPath": "/covers/van-halen-jump.webp",
+      "dominantColor": "#080808",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/fe/a2/3cfea2be-6104-94d0-8c99-25d2bd104e3a/mzaf_7881296634339886194.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/jump/253298638?i=253300195&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7705131646378331425",
       "artist": "a-ha",
-      "title": "Album: Hunting High and Low (1985)",
-      "canonicalKey": "a ha::album hunting high low",
+      "title": "The Sun Always Shines on TV",
+      "canonicalKey": "a ha::sun always shines on tv",
       "releaseYear": 1985,
       "rawYear": "Single: November/Dezember 1985",
       "subGenre": "Synthpop & New Wave",
@@ -4242,18 +4349,18 @@
         "commentRate": 0.00241,
         "engagementRate": 0.08036
       },
-      "coverPath": "/covers/a-ha-album-hunting-high-low.webp",
-      "dominantColor": "#f8f8f8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/6592991",
+      "coverPath": "/covers/a-ha-sun-always-shines-on-tv.webp",
+      "dominantColor": "#a8b8d8",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/ff/4a/dbff4a75-a86b-106a-f537-321b169ef002/mzaf_12059837193364023703.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/the-sun-always-shines-on-tv/383431353?i=383431810&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7704992606630972705",
       "artist": "Simple Minds",
-      "title": "Album: Once Upon a Time (1985)",
-      "canonicalKey": "simple minds::album once upon a time",
+      "title": "Alive and Kicking",
+      "canonicalKey": "simple minds::alive kicking",
       "releaseYear": 1985,
       "rawYear": "Single: September 1985",
       "subGenre": "Rock & Powerballade",
@@ -4278,18 +4385,18 @@
         "commentRate": 0.00391,
         "engagementRate": 0.08801
       },
-      "coverPath": "/covers/simple-minds-album-once-upon-a-time.webp",
-      "dominantColor": "#080808",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/3149588",
+      "coverPath": "/covers/simple-minds-alive-kicking.webp",
+      "dominantColor": "#f8f8f8",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/72/e1/9872e174-7231-612c-e6a7-3a265b8f97f9/mzaf_5843593726207176362.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/alive-and-kicking/1440841956?i=1440842097&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7704731902434938145",
       "artist": "Chris de Burgh",
-      "title": "Album: The Getaway (1982)",
-      "canonicalKey": "chris de burgh::album the getaway",
+      "title": "Borderline",
+      "canonicalKey": "chris de burgh::borderline",
       "releaseYear": 1983,
       "rawYear": "Single: Juli 1983",
       "subGenre": "Pop & Soundtrack",
@@ -4314,18 +4421,18 @@
         "commentRate": 0,
         "engagementRate": 0.03466
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": null,
-      "itunesTrackUrl": null,
+      "coverPath": "/covers/chris-de-burgh-borderline.webp",
+      "dominantColor": "#080808",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/16/66/3c166629-2668-021a-b34e-184cc5f1c0c5/mzaf_14461506016888593553.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/borderline/1435501302?i=1435501491&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7704727798291778848",
       "artist": "Beverley Craven",
-      "title": "Album: Beverley Craven (1990)",
-      "canonicalKey": "beverley craven::album beverley craven",
+      "title": "Promise Me",
+      "canonicalKey": "beverley craven::promise me",
       "releaseYear": 1990,
       "rawYear": "Erste Veröffentlichung: 1990; großer Durchbruch: 1991",
       "subGenre": "Pop & Soundtrack",
@@ -4351,18 +4458,18 @@
         "commentRate": 0.00122,
         "engagementRate": 0.04745
       },
-      "coverPath": "/covers/beverley-craven-album-beverley-craven.webp",
+      "coverPath": "/covers/beverley-craven-promise-me.webp",
       "dominantColor": "#381818",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/8237982",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/4f/19/b14f19a7-70ef-6021-8e91-d1ad366e87cc/mzaf_11870700358770089530.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/promise-me/415282168?i=415282197&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7704610582636367137",
       "artist": "Yazoo",
-      "title": "Album: Upstairs at Eric’s (1982)",
-      "canonicalKey": "yazoo::album upstairs at eric s",
+      "title": "Dont Go",
+      "canonicalKey": "yazoo::dont go",
       "releaseYear": 1982,
       "rawYear": "Single: 5. Juli 1982",
       "subGenre": "Synthpop & New Wave",
@@ -4388,18 +4495,18 @@
         "commentRate": 0.00325,
         "engagementRate": 0.08188
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": null,
-      "itunesTrackUrl": null,
+      "coverPath": "/covers/yazoo-dont-go.webp",
+      "dominantColor": "#e8e8e8",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/b1/f8/48b1f802-b04c-f73a-0e67-872e400ddbcd/mzaf_3375542933091703323.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/dont-go-todd-terrys-freeze-mix/1436833565?i=1436833762&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7704385170987666721",
       "artist": "INXS",
-      "title": "Album: Kick (1987)",
-      "canonicalKey": "inxs::album kick",
+      "title": "Devil Inside",
+      "canonicalKey": "inxs::devil inside",
       "releaseYear": 1988,
       "rawYear": "Single: Februar 1988",
       "subGenre": "Soul, Funk & Boogie",
@@ -4424,18 +4531,18 @@
         "commentRate": 0.0019,
         "engagementRate": 0.05687
       },
-      "coverPath": "/covers/inxs-album-kick.webp",
+      "coverPath": "/covers/inxs-devil-inside.webp",
       "dominantColor": "#f8f8f8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/11282937",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/41/b4/4041b41e-7bfc-6fe9-8633-205521e92ad4/mzaf_5462036449279131321.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/devil-inside-2011-remaster/1440855131?i=1440855403&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7704383037445885217",
       "artist": "Supertramp",
-      "title": "Album: …Famous Last Words… (1982)",
-      "canonicalKey": "supertramp::album …famous last words…",
+      "title": "Dont Leave Me Now",
+      "canonicalKey": "supertramp::dont leave me now",
       "releaseYear": 1983,
       "rawYear": "Singleausgabe in Deutschland: Mai 1983",
       "subGenre": "Rock & Powerballade",
@@ -4461,18 +4568,18 @@
         "commentRate": 0.00237,
         "engagementRate": 0.05687
       },
-      "coverPath": "/covers/supertramp-album-famous-last-words.webp",
-      "dominantColor": "#d8d8d8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/676594",
-      "rematchGroupId": "rematch_supertramp_album_famous_last_words_",
+      "coverPath": "/covers/supertramp-dont-leave-me-now.webp",
+      "dominantColor": "#080808",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/16/ba/7e16ba5a-7127-a172-5509-8010f4367aae/mzaf_5530287181780004162.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/dont-leave-me-now/1434900062?i=1434900528&uo=4",
+      "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7704379479396797729",
       "artist": "Camouflage",
-      "title": "Album: Voices & Images (1988)",
-      "canonicalKey": "camouflage::album voices & images",
+      "title": "The Great Commandment",
+      "canonicalKey": "camouflage::great commandment",
       "releaseYear": 1987,
       "rawYear": "Single: August 1987",
       "subGenre": "Synthpop & New Wave",
@@ -4498,18 +4605,18 @@
         "commentRate": 0.00324,
         "engagementRate": 0.0823
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": null,
-      "itunesTrackUrl": null,
+      "coverPath": "/covers/camouflage-great-commandment.webp",
+      "dominantColor": "#181818",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/fd/69/18fd6925-19ec-87ce-d887-ee940bd5c891/mzaf_17056118251733590206.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/the-great-commandment/1443771454?i=1443771457&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7704376911790738720",
       "artist": "C.C. Catch",
-      "title": "Album: Catch the Catch (1986)",
-      "canonicalKey": "cc catch::album catch the catch",
+      "title": "Cause You Are Young",
+      "canonicalKey": "cc catch::cause you are young",
       "releaseYear": 1986,
       "rawYear": "Single: 20. Januar 1986",
       "subGenre": "Italo Disco",
@@ -4535,18 +4642,18 @@
         "commentRate": 0.00236,
         "engagementRate": 0.08406
       },
-      "coverPath": "/covers/cc-catch-album-catch-the-catch.webp",
-      "dominantColor": "#f8f8f8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/3256957241",
+      "coverPath": "/covers/cc-catch-cause-you-are-young.webp",
+      "dominantColor": "#584838",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/e2/11/ebe21168-ef4d-3f36-d65d-96d9612c9293/mzaf_9998374667390076657.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/cause-you-are-young/1799308901?i=1799308902&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7704008326912298273",
       "artist": "Bad Boys Blue",
-      "title": "Album: Hot Girls, Bad Boys (1985)",
-      "canonicalKey": "bad boys blue::album hot girls bad boys",
+      "title": "Youre a Woman",
+      "canonicalKey": "bad boys blue::youre a woman",
       "releaseYear": 1985,
       "rawYear": "Single: April 1985",
       "subGenre": "Italo Disco",
@@ -4572,18 +4679,18 @@
         "commentRate": 0.00322,
         "engagementRate": 0.08135
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": null,
-      "itunesTrackUrl": null,
+      "coverPath": "/covers/bad-boys-blue-youre-a-woman.webp",
+      "dominantColor": "#181818",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/f3/5c/61f35c0d-516e-b721-0fa7-89f318994d92/mzaf_13782769512743875090.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/youre-a-woman/1740976942?i=1740976948&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7704004624109276448",
       "artist": "Tears for Fears",
-      "title": "Album: Songs from the Big Chair (1985)",
-      "canonicalKey": "tears for fears::album songs from the big chair",
+      "title": "Shout",
+      "canonicalKey": "tears for fears::shout",
       "releaseYear": 1984,
       "rawYear": "Single: 19. November 1984",
       "subGenre": "Synthpop & New Wave",
@@ -4608,18 +4715,18 @@
         "commentRate": 0.00107,
         "engagementRate": 0.0794
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": null,
-      "itunesTrackUrl": null,
+      "coverPath": "/covers/tears-for-fears-shout.webp",
+      "dominantColor": "#080808",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/dc/a2/d8dca290-f445-0f78-f9d9-12104cf4ec3e/mzaf_6118928587616054721.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/shout/1440813508?i=1440813509&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7704002131119836449",
       "artist": "Benny Mardones",
-      "title": "Album: Never Run, Never Hide (1980)",
-      "canonicalKey": "benny mardones::album never run never hide",
+      "title": "Into the Night",
+      "canonicalKey": "benny mardones::into the night",
       "releaseYear": 1980,
       "rawYear": "Single: Juni 1980",
       "subGenre": "Pop & Soundtrack",
@@ -4644,18 +4751,18 @@
         "commentRate": 0.00173,
         "engagementRate": 0.07197
       },
-      "coverPath": "/covers/benny-mardones-album-never-run-never-hide.webp",
-      "dominantColor": "#181818",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/1762507197",
+      "coverPath": "/covers/benny-mardones-into-the-night.webp",
+      "dominantColor": "#080808",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/68/10/fa/6810fad2-355a-abae-8ebb-1c977f52dd38/mzaf_9889113077244661763.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/into-the-night-re-recorded-in-stereo/80028426?i=80028348&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7703634143342497057",
       "artist": "Club Nouveau",
-      "title": "Album: Life, Love & Pain (1986)",
-      "canonicalKey": "club nouveau::album life love & pain",
+      "title": "Jealousy",
+      "canonicalKey": "club nouveau::jealousy",
       "releaseYear": 1986,
       "rawYear": "Single: 1986",
       "subGenre": "Soul, Funk & Boogie",
@@ -4681,18 +4788,18 @@
         "commentRate": 0.00107,
         "engagementRate": 0.06528
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": null,
-      "itunesTrackUrl": null,
+      "coverPath": "/covers/club-nouveau-jealousy.webp",
+      "dominantColor": "#d888a8",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/d5/c2/34d5c22b-0c32-4b8e-14f5-b4dde5360ecf/mzaf_13687488972449456124.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/jealousy/1604620197?i=1604620198&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7703630017409895713",
       "artist": "The S.O.S. Band",
-      "title": "Album: Sands of Time (1986)",
-      "canonicalKey": "s o s band::album sands of time",
+      "title": "The Finest",
+      "canonicalKey": "s o s band::finest",
       "releaseYear": 1986,
       "rawYear": "1986",
       "subGenre": "Soul, Funk & Boogie",
@@ -4717,18 +4824,18 @@
         "commentRate": 0.00257,
         "engagementRate": 0.07282
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": null,
-      "itunesTrackUrl": null,
+      "coverPath": "/covers/s-o-s-band-finest.webp",
+      "dominantColor": "#f8b818",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/43/f0/5b43f0a0-fb29-dc3e-9378-cbf64f239536/mzaf_2500696213068642356.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/the-finest/1473303796?i=1473304364&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7703248614583225632",
       "artist": "Level 42",
-      "title": "Album: Running in the Family (1987)",
-      "canonicalKey": "level 42::album running in the family",
+      "title": "Running in the Family",
+      "canonicalKey": "level 42::running in the family",
       "releaseYear": 1987,
       "rawYear": "Single: 2. Februar 1987",
       "subGenre": "Soul, Funk & Boogie",
@@ -4754,18 +4861,18 @@
         "commentRate": 0.00147,
         "engagementRate": 0.06115
       },
-      "coverPath": "/covers/level-42-album-running-in-the-family.webp",
-      "dominantColor": "#1878f8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/1174676",
+      "coverPath": "/covers/level-42-running-in-the-family.webp",
+      "dominantColor": "#4868a8",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/9f/ae/529fae84-bf86-ce18-4c7a-4308c9c7ea42/mzaf_8189362098989049348.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/running-in-the-family-single-version/1440912952?i=1440913388&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7703150453093043489",
       "artist": "Lionel Richie",
-      "title": "Album: Can’t Slow Down (1983)",
-      "canonicalKey": "lionel richie::album can t slow down",
+      "title": "Hello",
+      "canonicalKey": "lionel richie::hello",
       "releaseYear": 1984,
       "rawYear": "Single: Februar 1984",
       "subGenre": "Soul, Funk & Boogie",
@@ -4791,10 +4898,10 @@
         "commentRate": 0.00149,
         "engagementRate": 0.0896
       },
-      "coverPath": "/covers/lionel-richie-album-can-t-slow-down.webp",
-      "dominantColor": "#9898b8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/920058",
+      "coverPath": "/covers/lionel-richie-hello.webp",
+      "dominantColor": "#f8f8f8",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/e9/89/24e9899b-69d1-59bb-5fa0-04c494b58bcc/mzaf_17959798193800958059.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/hello/1440781318?i=1440783181&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
@@ -4838,8 +4945,8 @@
     {
       "videoId": "7702947604430179616",
       "artist": "OMD",
-      "title": "Album: Crush (1985)",
-      "canonicalKey": "omd::album crush",
+      "title": "Secret",
+      "canonicalKey": "omd::secret",
       "releaseYear": 1985,
       "rawYear": "Single: 8. Juli 1985",
       "subGenre": "Synthpop & New Wave",
@@ -4865,18 +4972,18 @@
         "commentRate": 0.00291,
         "engagementRate": 0.08734
       },
-      "coverPath": "/covers/omd-album-crush.webp",
-      "dominantColor": "#f8c8c8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/4149948222",
+      "coverPath": "/covers/omd-secret.webp",
+      "dominantColor": "#080808",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/b5/6d/b0b56da3-8f8e-6c3c-83e2-95eb97a79f5e/mzaf_6335616590859058575.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/secret/714551637?i=714551958&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7702907932144618785",
       "artist": "Midnight Star",
-      "title": "Album: Headlines (1986)",
-      "canonicalKey": "midnight star::album headlines",
+      "title": "Midas Touch",
+      "canonicalKey": "midnight star::midas touch",
       "releaseYear": 1986,
       "rawYear": "Single: August 1986",
       "subGenre": "Soul, Funk & Boogie",
@@ -4902,18 +5009,18 @@
         "commentRate": 0.00142,
         "engagementRate": 0.0575
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/26/ac/f926ac20-6147-f609-ae90-21d66f01722c/mzaf_3252063938972505151.plus.aac.p.m4a",
-      "itunesTrackUrl": null,
+      "coverPath": "/covers/midnight-star-midas-touch.webp",
+      "dominantColor": "#080808",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/b7/bf/9db7bfea-a02d-b0d1-860f-f9a7a33e9cb1/mzaf_14996539714599049710.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/midas-touch/1447260001?i=1447260139&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7702861898953329953",
       "artist": "Ray Parker Jr.",
-      "title": "Album: Ghostbusters – Original Soundtrack",
-      "canonicalKey": "ray parker jr::album ghostbusters original soundtrack",
+      "title": "Ghostbusters",
+      "canonicalKey": "ray parker jr::ghostbusters",
       "releaseYear": 1984,
       "rawYear": "1984",
       "subGenre": "Soul, Funk & Boogie",
@@ -4939,18 +5046,18 @@
         "commentRate": 0.00215,
         "engagementRate": 0.0485
       },
-      "coverPath": "/covers/ray-parker-jr-album-ghostbusters-original-soundtrack.webp",
+      "coverPath": "/covers/ray-parker-jr-ghostbusters.webp",
       "dominantColor": "#080808",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/969252",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/8b/e3/638be3a1-2f5e-5cff-9b58-085e3b793cbd/mzaf_10733010531783613784.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/ghostbusters/1484413132?i=1484413134&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7702859424582454561",
       "artist": "Tina Turner",
-      "title": "Album: Private Dancer (1984)",
-      "canonicalKey": "tina turner::album private dancer",
+      "title": "Private Dancer",
+      "canonicalKey": "tina turner::private dancer",
       "releaseYear": 1984,
       "rawYear": "Single: Herbst 1984",
       "subGenre": "Soul, Funk & Boogie",
@@ -4976,18 +5083,18 @@
         "commentRate": 0.00223,
         "engagementRate": 0.05343
       },
-      "coverPath": "/covers/tina-turner-album-private-dancer.webp",
+      "coverPath": "/covers/tina-turner-private-dancer.webp",
       "dominantColor": "#b8a898",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/3120269",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/46/ae/bb46ae9b-2e94-43d1-07a4-ac8352eec57b/mzaf_10569109697356746028.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/private-dancer/697409321?i=697409665&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7702583193232280864",
       "artist": "Steve Winwood",
-      "title": "Album: Back in the High Life (1986)",
-      "canonicalKey": "steve winwood::album back in the high life",
+      "title": "Higher Love",
+      "canonicalKey": "steve winwood::higher love",
       "releaseYear": 1986,
       "rawYear": "Single: Juni 1986",
       "subGenre": "Soul, Funk & Boogie",
@@ -5013,18 +5120,18 @@
         "commentRate": 0.00098,
         "engagementRate": 0.05864
       },
-      "coverPath": "/covers/steve-winwood-album-back-in-the-high-life.webp",
-      "dominantColor": "#380818",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/617572962",
+      "coverPath": "/covers/steve-winwood-higher-love.webp",
+      "dominantColor": "#081818",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/20/06/4d2006d3-26cd-8df8-c4f4-d3bc8579e6b4/mzaf_16036544897563695664.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/higher-love-2010-remaster/1444194948?i=1444195834&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7702579884375248161",
       "artist": "Scotch",
-      "title": "Album: Evolution (1985)",
-      "canonicalKey": "scotch::album evolution",
+      "title": "Take Me Up",
+      "canonicalKey": "scotch::take me up",
       "releaseYear": 1984,
       "rawYear": "1984/85",
       "subGenre": "Italo Disco",
@@ -5050,18 +5157,18 @@
         "commentRate": 0.00245,
         "engagementRate": 0.0783
       },
-      "coverPath": "/covers/scotch-album-evolution.webp",
-      "dominantColor": "#f8f8f8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/1547797612",
-      "rematchGroupId": "rematch_scotch_album_evolution",
+      "coverPath": "/covers/scotch-take-me-up.webp",
+      "dominantColor": "#080808",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/bb/39/7cbb3973-cf95-94ba-f663-a52ee26e3a35/mzaf_8498160495493810001.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/take-me-up/1596829150?i=1596831885&uo=4",
+      "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7702577652720291105",
       "artist": "Mel & Kim",
-      "title": "Album: F.L.M. (1987)",
-      "canonicalKey": "mel & kim::album f l m",
+      "title": "Respectable",
+      "canonicalKey": "mel & kim::respectable",
       "releaseYear": 1987,
       "rawYear": "Single: Februar 1987",
       "subGenre": "Pop & Soundtrack",
@@ -5086,18 +5193,18 @@
         "commentRate": 0.00279,
         "engagementRate": 0.0632
       },
-      "coverPath": "/covers/mel-kim-album-f-l-m.webp",
+      "coverPath": "/covers/mel-kim-respectable.webp",
       "dominantColor": "#f8f8f8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/3786240872",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/ba/47/9fba47f0-fdd1-50fa-52d2-b11aab35df91/mzaf_1634643237457922050.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/respectable/1776867453?i=1776867456&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7702161770907045153",
       "artist": "Nu Shooz",
-      "title": "Album: Poolside (1986)",
-      "canonicalKey": "nu shooz::album poolside",
+      "title": "I Cant Wait",
+      "canonicalKey": "nu shooz::i cant wait",
       "releaseYear": 1984,
       "rawYear": "Ursprung: 1984 aufgenommen, 1986 international veröffentlicht",
       "subGenre": "Soul, Funk & Boogie",
@@ -5123,18 +5230,18 @@
         "commentRate": 0.00237,
         "engagementRate": 0.09265
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": null,
-      "itunesTrackUrl": null,
+      "coverPath": "/covers/nu-shooz-i-cant-wait.webp",
+      "dominantColor": "#f89888",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/5f/a7/4a5fa717-3f20-4610-06d0-5ba8415fd819/mzaf_6992060352693971255.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/i-cant-wait/1378973726?i=1378974554&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7702081530650397985",
       "artist": "Daryl Hall & John Oates",
-      "title": "Album: Big Bam Boom (1984)",
-      "canonicalKey": "daryl hall & john oates::album big bam boom",
+      "title": "Out of Touch",
+      "canonicalKey": "daryl hall & john oates::out of touch",
       "releaseYear": 1984,
       "rawYear": "Single: September 1984",
       "subGenre": "Soul, Funk & Boogie",
@@ -5160,18 +5267,18 @@
         "commentRate": 0.0032,
         "engagementRate": 0.07
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": null,
-      "itunesTrackUrl": null,
+      "coverPath": "/covers/daryl-hall-john-oates-out-of-touch.webp",
+      "dominantColor": "#f8f8f8",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/b6/d2/02b6d23a-156e-f2be-5641-82819c7bd9cd/mzaf_13495677814674132652.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/out-of-touch/273750173?i=273750255&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7702024623004699937",
       "artist": "Alphaville",
-      "title": "Album: Forever Young (1984)",
-      "canonicalKey": "alphaville::album forever young",
+      "title": "Sounds Like a Melody",
+      "canonicalKey": "alphaville::sounds like a melody",
       "releaseYear": 1984,
       "rawYear": "Single: 14. Mai 1984",
       "subGenre": "Synthpop & New Wave",
@@ -5196,11 +5303,11 @@
         "commentRate": 0.00174,
         "engagementRate": 0.07274
       },
-      "coverPath": "/covers/alphaville-album-forever-young.webp",
-      "dominantColor": "#f8f8f8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/698274",
-      "rematchGroupId": "rematch_alphaville_album_forever_young",
+      "coverPath": "/covers/alphaville-sounds-like-a-melody.webp",
+      "dominantColor": "#e8e8e8",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/81/ba/8f81ba02-39f7-2cda-e4fc-8ad0581d0ce0/mzaf_6180936207917863069.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/sounds-like-a-melody-remaster/1447700287?i=1447700505&uo=4",
+      "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
@@ -5243,8 +5350,8 @@
     {
       "videoId": "7701801255030590753",
       "artist": "Supertramp",
-      "title": "Album: …Famous Last Words… (1982)",
-      "canonicalKey": "supertramp::album …famous last words…",
+      "title": "Its Raining Again",
+      "canonicalKey": "supertramp::its raining again",
       "releaseYear": 1982,
       "rawYear": "Single: Oktober 1982",
       "subGenre": "Rock & Powerballade",
@@ -5270,18 +5377,18 @@
         "commentRate": 0.0043,
         "engagementRate": 0.0929
       },
-      "coverPath": "/covers/supertramp-album-famous-last-words.webp",
-      "dominantColor": "#d8d8d8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/676594",
-      "rematchGroupId": "rematch_supertramp_album_famous_last_words_",
+      "coverPath": "/covers/supertramp-its-raining-again.webp",
+      "dominantColor": "#f8f8f8",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/bf/af/cdbfafd7-64e2-a774-9025-8e9f03508e30/mzaf_7190559080726194059.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/its-raining-again/1440756022?i=1440756785&uo=4",
+      "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7701750636517412128",
       "artist": "Fancy",
-      "title": "Album: Get Your Kicks (1985)",
-      "canonicalKey": "fancy::album get your kicks",
+      "title": "Slice Me Nice",
+      "canonicalKey": "fancy::slice me nice",
       "releaseYear": 1984,
       "rawYear": "Veröffentlichung: 1984",
       "subGenre": "Italo Disco",
@@ -5307,18 +5414,18 @@
         "commentRate": 0.00287,
         "engagementRate": 0.06749
       },
-      "coverPath": "/covers/fancy-album-get-your-kicks.webp",
-      "dominantColor": "#080808",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/1758502907",
+      "coverPath": "/covers/fancy-slice-me-nice.webp",
+      "dominantColor": "#283878",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/76/de/a476def8-4933-e7fa-b0bb-11860131e7be/mzaf_13759667734489752281.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/slice-me-nice/1445281493?i=1445281502&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7701646705988504865",
       "artist": "Scorpions",
-      "title": "Album: Love at First Sting (1984)",
-      "canonicalKey": "scorpions::album love at first sting",
+      "title": "Rock You Like a Hurricane",
+      "canonicalKey": "scorpions::rock you like a hurricane",
       "releaseYear": 1984,
       "rawYear": "1984",
       "subGenre": "Rock & Powerballade",
@@ -5343,23 +5450,23 @@
         "commentRate": 0.00122,
         "engagementRate": 0.06811
       },
-      "coverPath": "/covers/scorpions-album-love-at-first-sting.webp",
-      "dominantColor": "#080808",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/14299463",
+      "coverPath": "/covers/scorpions-rock-you-like-a-hurricane.webp",
+      "dominantColor": "#080818",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/c6/3e/acc63ea8-82d9-124f-f010-b357dcd577e3/mzaf_5114702583921440006.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/rock-you-like-a-hurricane/1297035207?i=1297035676&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7701479820370251040",
       "artist": "Frankie Goes to Hollywood",
-      "title": "Album: Welcome to the Pleasuredome (1984)",
-      "canonicalKey": "frankie goes to hollywood::album welcome to the pleasuredome",
+      "title": "The Power of Love",
+      "canonicalKey": "frankie goes to hollywood::power of love",
       "releaseYear": 1984,
       "rawYear": "Single: November 1984",
-      "subGenre": "Synthpop & New Wave",
+      "subGenre": "Weihnachten",
       "mood": null,
-      "isChristmas": false,
+      "isChristmas": true,
       "story": "1984 – Frankie Goes to Hollywood\n\n✍️ Songwriting: Holly Johnson, Peter Gill, Mark O’Toole und Brian Nash\n🎚️ Produzent: Trevor Horn\n🎻 Streicherarrangement: Anne Dudley\n\n🏆 Internationale Chartplatzierungen\n\n🇬🇧 Großbritannien: Platz 1\n🇮🇸 Island: Platz 1\n🇨🇭 Schweiz: Platz 2\n🇮🇪 Irland: Platz 2\n🇳🇿 Neuseeland: Platz 2\n🇩🇪 Deutschland: Platz 4\n🇦🇺 Australien: Platz 4\n🇧🇪 Belgien: Platz 6\n🇪🇸 Spanien: Platz 6\n🇦🇹 Österreich: Platz 8\n🇳🇱 Niederlande: Platz 9\n\n1984 gelang Frankie Goes to Hollywood ein außergewöhnlicher Erfolg. Mit „Relax“, „Two Tribes“ und „The Power of Love“ erreichten die ersten drei Singles der Band Platz 1 der britischen Charts.\n\nEin Kunststück, das zuvor seit den Beatles keiner britischen Band mehr gelungen war.\n\nDoch die Geschichte hinter „The Power of Love“ begann lange vor diesem Triumph.\n\nEin Lied aus einer Zeit voller Unsicherheit\n\nHolly Johnson schrieb den Text bereits 1983. Damals war er arbeitslos, hatte sein Kunststipendium aufgegeben und wusste nicht, ob seine musikalische Karriere überhaupt eine Zukunft haben würde.\n\nIn einem Interview erklärte er später, dass er damals die Liebe beschrieb, nach der er sich selbst sehnte.\n\nEr schrieb über all das, was er sich von der Liebe erhoffte, obwohl er sie zu diesem Zeitpunkt in seinem eigenen Leben vermisste.\n\nSeine größte Leidenschaft war damals die Musik.\n\nDas erklärt auch den ungewöhnlichen Text.\n\n„The Power of Love“ handelt nicht von einer bestimmten Liebesbeziehung, sondern von einer beinahe übernatürlichen Kraft, die Menschen beschützen und selbst den Tod überwinden kann.\n\nDie erste Aufnahme entstand auf einem Etagenbett!\n\nGitarrist Brian Nash erinnerte sich daran, dass die Band den Song im Schlafzimmer von Mark O’Toole im Haus seiner Mutter aufnahm.\n\nDie Musiker saßen auf Etagenbetten und verwendeten einen Fostex X15, ein einfaches Vierspur-Kassettengerät.\n\nBereits 1983 wurde der Song während einer John-Peel-Session öffentlich vorgestellt.\n\nFür die spätere Studiofassung übernahm Starproduzent Trevor Horn die Regie.\n\nAnne Dudley schrieb die eindrucksvollen Streicherarrangements. Gemeinsam mit den Keyboards, dem mächtigen Orchesterklang und Holly Johnsons außergewöhnlicher Stimme entstand eine Produktion, die bis heute beeindruckt.\n\nInteressant ist auch, dass die Geschwindigkeit der veröffentlichten Fassung erhöht wurde. Holly Johnson war damit nicht vollständig zufrieden und nahm das Lied 1999 für sein Soloalbum Soulstream erneut auf.\n\nWarum wurde daraus ein Weihnachtslied?\n\nObwohl „The Power of Love“ keinerlei direkte Weihnachtsgeschichte erzählt, ist der Song heute fest mit der Adventszeit verbunden.\n\nDer Grund liegt vor allem im Musikvideo.\n\nDie Regisseure Kevin Godley und Lol Creme entschieden sich für eine Darstellung der Geburt Jesu.\n\nGedreht wurde 1984 in der Wüste außerhalb Jerusalems, in einem verlassenen palästinensischen Flüchtlingslager.\n\nDie Band war während der Dreharbeiten in Amerika auf Tournee. Deshalb wurden die Musiker nachträglich in das Video eingefügt.\n\nHolly Johnson erklärte später ausdrücklich, dass er niemals ein Weihnachtslied schreiben wollte.\n\nDie religiöse Bildsprache war vor allem eine Entscheidung der Plattenfirma und der Videoregisseure.\n\nEin Nummer-eins-Hit mit einer besonderen Wendung\n\nAm 8. Dezember 1984 stand „The Power of Love“ auf Platz 1 der britischen Charts.\n\nDoch bereits eine Woche später wurde der Song von Band Aids „Do They Know It’s Christmas?“ verdrängt.\n\nAusgerechnet ein echtes Weihnachtslied verhinderte damit, dass Frankie Goes to Hollywood auch den Weihnachts-Nummer-eins-Hit des Jahres landeten.\n\nÜber vier Jahrzehnte später gehört „The Power of Love“ dennoch zu den bekanntesten Balladen der 80er.\n\nUnd das Bemerkenswerte daran ist, dass dieser gewaltige Song nicht aus einer glücklichen Liebesgeschichte entstand.\n\nSondern aus der Sehnsucht eines jungen Mannes nach einer Liebe, die er selbst noch suchte. ❤️",
       "openingSentence": "1984 – Frankie Goes to Hollywood ✍️ Songwriting: Holly Johnson, Peter Gill, Mark O’Toole und Brian Nash 🎚️ Produzent: Trevor Horn 🎻 Streicherarrangement: Anne Dudley 🏆 Internationale Chartplatzierungen 🇬🇧 Großbritannien: Platz 1 🇮🇸 Island: Platz 1 🇨🇭 Schweiz: Platz 2 🇮🇪 Irland: Platz 2 🇳🇿 Neuseeland: Platz 2 🇩🇪 Deutschland: Platz 4 🇦🇺 Australien: Platz 4 🇧🇪 Belgien: Platz 6 🇪🇸 Spanien: Platz 6 🇦🇹 Österreich: Platz 8 🇳🇱 Niederlande: Platz 9 1984 gelang Frankie Goes to Hollywood ein außergewöhnlicher Erfolg.",
       "hashtags": [
@@ -5379,18 +5486,18 @@
         "commentRate": 0.00372,
         "engagementRate": 0.08678
       },
-      "coverPath": "/covers/frankie-goes-to-hollywood-album-welcome-to-the-pleasuredome.webp",
-      "dominantColor": "#f8f8f8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/479843762",
-      "rematchGroupId": "rematch_frankie_goes_to_hollywood_album_welcome_to_the_pleasuredome",
+      "coverPath": "/covers/frankie-goes-to-hollywood-power-of-love.webp",
+      "dominantColor": "#b81808",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/82/b8/7382b8c0-f365-9afa-d8bd-4eed1bab475d/mzaf_7330179195552424.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/the-power-of-love/1367992369?i=1367997622&uo=4",
+      "rematchGroupId": "rematch_frankie_goes_to_hollywood_power_of_love",
       "needsEnrichment": false
     },
     {
       "videoId": "7700932549014588705",
       "artist": "Madonna",
-      "title": "Album: True Blue (1986)",
-      "canonicalKey": "madonna::album true blue",
+      "title": "Live to Tell",
+      "canonicalKey": "madonna::live to tell",
       "releaseYear": 1986,
       "rawYear": "Veröffentlichung: 26. März 1986",
       "subGenre": "Pop & Soundtrack",
@@ -5415,18 +5522,18 @@
         "commentRate": 0.00188,
         "engagementRate": 0.07188
       },
-      "coverPath": "/covers/madonna-album-true-blue.webp",
-      "dominantColor": "#d8d8d8",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/678371",
+      "coverPath": "/covers/madonna-live-to-tell.webp",
+      "dominantColor": "#d8c8d8",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/7a/0f/4c7a0f63-564c-bae7-16d1-3b7c4d5ffb43/mzaf_14552228110906930912.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/live-to-tell/80815611?i=80815271&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
     {
       "videoId": "7700888181532544288",
       "artist": "Bourgeois Tagg",
-      "title": "Album: Yoyo (1987)",
-      "canonicalKey": "bourgeois tagg::album yoyo",
+      "title": "I Dont Mind at All",
+      "canonicalKey": "bourgeois tagg::i dont mind at all",
       "releaseYear": 1987,
       "rawYear": "1987",
       "subGenre": "Rock & Powerballade",
@@ -5451,10 +5558,10 @@
         "commentRate": 0.00121,
         "engagementRate": 0.01939
       },
-      "coverPath": "/covers/bourgeois-tagg-album-yoyo.webp",
+      "coverPath": "/covers/bourgeois-tagg-i-dont-mind-at-all.webp",
       "dominantColor": "#282818",
-      "previewUrl": null,
-      "itunesTrackUrl": "https://www.deezer.com/track/1408748492",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/54/9a/28/549a2889-85a9-0d2b-4063-b9812860a65a/mzaf_16232382207808234237.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/i-dont-mind-at-all/1571770024?i=1571770050&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
@@ -5637,7 +5744,7 @@
       "dominantColor": "#686868",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/79543182",
-      "rematchGroupId": null,
+      "rematchGroupId": "rematch_toto_i_ll_be_over_you",
       "needsEnrichment": false
     },
     {
@@ -5928,7 +6035,7 @@
       "dominantColor": "#181818",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/664107",
-      "rematchGroupId": null,
+      "rematchGroupId": "rematch_a_ha_take_on_me",
       "needsEnrichment": false
     },
     {
@@ -6434,10 +6541,10 @@
         "commentRate": 0.00061,
         "engagementRate": 0.02929
       },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": null,
-      "itunesTrackUrl": null,
+      "coverPath": "/covers/randy-crawford-almaz.webp",
+      "dominantColor": "#080818",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/bd/d8/0bbdd877-9420-62df-a186-ab744fa5d67c/mzaf_15940157758550345020.plus.aac.p.m4a",
+      "itunesTrackUrl": "https://music.apple.com/de/album/almaz/1403257908?i=1403258409&uo=4",
       "rematchGroupId": null,
       "needsEnrichment": false
     },
@@ -7660,7 +7767,7 @@
       },
       "coverPath": "/covers/dead-or-alive-you-spin-me-round.webp",
       "dominantColor": "#180808",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/08/51/ea08513b-6012-50c7-3057-568c5215dc47/mzaf_9272321734474335481.plus.aac.p.m4a",
+      "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/7411014",
       "rematchGroupId": null,
       "needsEnrichment": false
@@ -8690,7 +8797,7 @@
       },
       "coverPath": "/covers/yazoo-situation.webp",
       "dominantColor": "#e8e8d8",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/25/fb/fe25fbd6-27ec-99da-83bd-ea3b64d1e572/mzaf_12758929015573071543.plus.aac.p.m4a",
+      "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/3786220162",
       "rematchGroupId": null,
       "needsEnrichment": false
@@ -9159,7 +9266,7 @@
       },
       "coverPath": "/covers/scotch-disco-band.webp",
       "dominantColor": "#f87868",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/98/c9/fa98c97f-902f-2fe2-eaa0-f97a24f0847c/mzaf_12745574797668842369.plus.aac.p.m4a",
+      "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/806291612",
       "rematchGroupId": null,
       "needsEnrichment": false
@@ -9377,7 +9484,7 @@
       },
       "coverPath": "/covers/tone-loc-wild-thing.webp",
       "dominantColor": "#e8e8e8",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/d3/c5/7ed3c54b-d23d-8701-3eb6-009fc2417b88/mzaf_10598855229868415348.plus.aac.p.m4a",
+      "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/84364029",
       "rematchGroupId": null,
       "needsEnrichment": false
@@ -9564,7 +9671,7 @@
       "dominantColor": "#685868",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/4876694",
-      "rematchGroupId": null,
+      "rematchGroupId": "rematch_kano_another_life",
       "needsEnrichment": false
     },
     {
@@ -9786,7 +9893,7 @@
       "dominantColor": "#383838",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/1091041512",
-      "rematchGroupId": null,
+      "rematchGroupId": "rematch_guns_n_roses_sweet_child_o_mine",
       "needsEnrichment": false
     },
     {
@@ -9937,7 +10044,7 @@
       "dominantColor": "#482868",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/558836",
-      "rematchGroupId": null,
+      "rematchGroupId": "rematch_guru_josh_infinity",
       "needsEnrichment": false
     },
     {
@@ -9972,7 +10079,7 @@
       },
       "coverPath": "/covers/silver-pozzoli-around-my-dream.webp",
       "dominantColor": "#080808",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/b8/59/e7b859fe-59b4-30ab-b1cc-0267df848dbc/mzaf_18165232299927660407.plus.aac.p.m4a",
+      "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/95441736",
       "rematchGroupId": null,
       "needsEnrichment": false
@@ -11250,7 +11357,7 @@
       "dominantColor": "#284838",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/3346339",
-      "rematchGroupId": null,
+      "rematchGroupId": "rematch_marillion_lavender",
       "needsEnrichment": false
     },
     {
@@ -11775,7 +11882,7 @@
       },
       "coverPath": "/covers/simply-red-if-you-don-t-know-me-by-now.webp",
       "dominantColor": "#f8f8f8",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/2f/1c/d82f1c76-f729-a2c9-74d0-a4bf81c8e084/mzaf_286275397506249084.plus.aac.p.m4a",
+      "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/75814729",
       "rematchGroupId": null,
       "needsEnrichment": false
@@ -11813,7 +11920,7 @@
       },
       "coverPath": "/covers/fleetwood-mac-little-lies.webp",
       "dominantColor": "#484828",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/27/98/8d279869-e404-afc0-088b-54f859649756/mzaf_12580679900567659327.plus.aac.p.m4a",
+      "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/664456",
       "rematchGroupId": null,
       "needsEnrichment": false
@@ -12482,7 +12589,7 @@
       },
       "coverPath": "/covers/black-wonderful-life.webp",
       "dominantColor": "#080808",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/fd/24/d9fd2460-8499-eb69-82b7-6f483926e8f0/mzaf_15958278788686302931.plus.aac.p.m4a",
+      "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/2535353",
       "rematchGroupId": null,
       "needsEnrichment": false
@@ -12628,7 +12735,7 @@
       "dominantColor": "#082848",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/4092326671",
-      "rematchGroupId": null,
+      "rematchGroupId": "rematch_queen_who_wants_to_live_forever",
       "needsEnrichment": false
     },
     {
@@ -12813,7 +12920,7 @@
       "dominantColor": "#781828",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/4127469",
-      "rematchGroupId": null,
+      "rematchGroupId": "rematch_duran_duran_save_a_prayer",
       "needsEnrichment": false
     },
     {
@@ -14202,7 +14309,7 @@
       },
       "coverPath": "/covers/cyndi-lauper-time-after-time.webp",
       "dominantColor": "#080808",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/f6/d0/fef6d0c9-47d7-767f-9810-acdf95f60f57/mzaf_12960312341256301484.plus.aac.p.m4a",
+      "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/608756",
       "rematchGroupId": null,
       "needsEnrichment": false
@@ -14606,7 +14713,7 @@
       "dominantColor": "#080808",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/830265",
-      "rematchGroupId": null,
+      "rematchGroupId": "rematch_herbie_hancock_rockit",
       "needsEnrichment": false
     },
     {
@@ -16439,7 +16546,7 @@
       "dominantColor": "#d8c8c8",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/977947",
-      "rematchGroupId": null,
+      "rematchGroupId": "rematch_foreigner_waiting_for_a_girl_like_you",
       "needsEnrichment": false
     },
     {
@@ -16769,7 +16876,7 @@
       },
       "coverPath": "/covers/yazoo-nobodys-diary.webp",
       "dominantColor": "#e8e8e8",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/3c/a0/f63ca009-9273-df98-baaa-2fee7dd2d052/mzaf_10845348530439984164.plus.aac.p.m4a",
+      "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/3786220042",
       "rematchGroupId": null,
       "needsEnrichment": false
@@ -16881,7 +16988,7 @@
       "dominantColor": "#080808",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/134036230",
-      "rematchGroupId": null,
+      "rematchGroupId": "rematch_phil_collins_against_all_odds",
       "needsEnrichment": false
     },
     {
@@ -16955,7 +17062,7 @@
       "dominantColor": "#f8f8f8",
       "previewUrl": null,
       "itunesTrackUrl": "https://www.deezer.com/track/14525086",
-      "rematchGroupId": null,
+      "rematchGroupId": "rematch_george_michael_careless_whisper",
       "needsEnrichment": false
     },
     {

@@ -280,6 +280,11 @@ export function parseTikTokPost(raw, fallbackSongLine = null) {
   let title = titleMatch ? titleMatch[1].trim() : '';
   let rawYear = yearMatch ? yearMatch[1].trim() : '';
 
+  // Ignore "📀 Album: ..." lines — those are album names, not the song title
+  if (/^(?:Album|Original-?Album|LP|Soundtrack|Maxi|Originalsingle)\s*:/i.test(title)) {
+    title = '';
+  }
+
   // 2. Fallback: look for "Artist – „Title“" or "Artist - „Title“" in body
   if (!artist || !title) {
     const inlineMatch = text.match(/^([^\n–—-]{2,50}?)\s*[–—-]\s*[„"‚']([^„"“”‚'\n]{2,80})[“"”'’]/m);
