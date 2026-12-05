@@ -31,7 +31,7 @@ export const ExportTab: React.FC<ExportTabProps> = ({ archive }) => {
       await fn();
       setStatusMessage(doneText);
     } catch {
-      setStatusMessage('Export konnte nicht abgeschlossen werden. Bitte erneut versuchen.');
+      setStatusMessage('Hat leider nicht geklappt. Versuche es einfach noch einmal.');
     } finally {
       setBusyTask(null);
       setStorybookProgress(0);
@@ -42,7 +42,7 @@ export const ExportTab: React.FC<ExportTabProps> = ({ archive }) => {
     <div className="space-y-4">
       <header className="pt-1">
         <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-[var(--text-secondary)]">
-          Download-Center · 100 % lokal
+          Direkt auf deinem iPhone
         </p>
         <h1 className="text-[31px] font-bold tracking-[-0.025em] text-[var(--text-primary)] leading-tight mt-0.5">
           Export
@@ -62,10 +62,10 @@ export const ExportTab: React.FC<ExportTabProps> = ({ archive }) => {
       <section className="ios-card p-4 space-y-3.5">
         <div>
           <h2 className="text-[18px] font-bold text-[var(--text-primary)]">
-            9:16 Replay-Share-Cards
+            Bilder zum Teilen
           </h2>
           <p className="text-[13px] text-[var(--text-secondary)] mt-0.5">
-            Hochauflösende Story-Karten (1080×1920 px) für TikTok, Instagram oder WhatsApp
+            Hochformat-Bilder fürs Handy, bereit für TikTok, Instagram oder WhatsApp
           </p>
         </div>
 
@@ -76,20 +76,20 @@ export const ExportTab: React.FC<ExportTabProps> = ({ archive }) => {
             runTask(
               'summary-card',
               () => exportYearSummaryShareCard(archive),
-              'Jahres-Bilanz-Card erstellt.'
+              'Jahresrückblick als Bild gespeichert.'
             )
           }
           className="w-full min-h-[50px] rounded-[14px] bg-[var(--accent-signal)] text-white font-semibold text-[16px] flex items-center justify-center gap-2 active:scale-[0.98] transition-transform disabled:opacity-50"
         >
           <IconExport size={18} />
           <span>
-            {busyTask === 'summary-card' ? 'Erstelle PNG …' : 'Jahres-Bilanz als 9:16 PNG'}
+            {busyTask === 'summary-card' ? 'Wird erstellt …' : 'Jahresrückblick speichern'}
           </span>
         </button>
 
         <div className="pt-1 space-y-2">
           <p className="text-[12px] font-semibold text-[var(--text-secondary)]">
-            Einzel-Song-Card (oder direkt in jedem Liner-Notes-Sheet):
+            Einzelner Song (auch direkt in den Song-Details):
           </p>
           <div className="flex gap-2.5 overflow-x-auto no-scrollbar pb-1">
             {featuredSongs.map((post) => (
@@ -101,7 +101,7 @@ export const ExportTab: React.FC<ExportTabProps> = ({ archive }) => {
                   runTask(
                     `song-${post.videoId}`,
                     () => exportSongShareCard(post),
-                    `Share-Card für „${post.title}“ erstellt.`
+                    `Bild für „${post.title}“ gespeichert.`
                   )
                 }
                 className="shrink-0 w-[94px] text-left active:scale-95 transition-transform disabled:opacity-50"
@@ -135,25 +135,25 @@ export const ExportTab: React.FC<ExportTabProps> = ({ archive }) => {
               borderColor: 'var(--accent-gold-border)',
             }}
           >
-            Druckfähig
+            Zum Drucken
           </span>
           <h2 className="text-[18px] font-bold text-[var(--text-primary)]">
-            „Edition 2026“ Archiv-Poster
+            „Edition 2026“ Poster
           </h2>
           <p className="text-[13px] text-[var(--text-secondary)] mt-0.5">
-            Minimalistisches 10×10-Raster deiner Top-100-Albumcover mit sauberer Typografie
+            Deine 100 Albumcover als klares 10×10-Poster für die Wand
           </p>
         </div>
 
         <SegmentedControl
           compact
-          ariaLabel="Poster-Sortierung wählen"
+          ariaLabel="Sortierung fürs Poster wählen"
           value={posterSort}
           onChange={setPosterSort}
           options={[
-            { value: 'views', label: 'Nach Views' },
-            { value: 'shares', label: 'Nach Shares' },
-            { value: 'chronological', label: 'Chronologisch' },
+            { value: 'views', label: 'Aufrufe' },
+            { value: 'shares', label: 'Geteilt' },
+            { value: 'chronological', label: 'Zeitlich' },
           ]}
         />
 
@@ -165,12 +165,12 @@ export const ExportTab: React.FC<ExportTabProps> = ({ archive }) => {
               runTask(
                 'poster-png',
                 () => exportArchivPoster(archive, posterSort, 'png'),
-                'Edition 2026 Poster (PNG) erstellt.'
+                'Poster (PNG) gespeichert.'
               )
             }
             className="min-h-[48px] rounded-[13px] bg-[var(--bg-card-subtle)] text-[var(--text-primary)] font-semibold text-[15px] disabled:opacity-50"
           >
-            {busyTask === 'poster-png' ? 'Rendere …' : 'Als PNG laden'}
+            {busyTask === 'poster-png' ? 'Wird erstellt …' : 'Als Bild (PNG)'}
           </button>
           <button
             type="button"
@@ -179,25 +179,25 @@ export const ExportTab: React.FC<ExportTabProps> = ({ archive }) => {
               runTask(
                 'poster-pdf',
                 () => exportArchivPoster(archive, posterSort, 'pdf'),
-                'Edition 2026 Poster (PDF) erstellt.'
+                'Poster (PDF) gespeichert.'
               )
             }
             className="min-h-[48px] rounded-[13px] bg-[var(--bg-card-subtle)] text-[var(--text-primary)] font-semibold text-[15px] disabled:opacity-50"
           >
-            {busyTask === 'poster-pdf' ? 'Rendere …' : 'Als PDF laden'}
+            {busyTask === 'poster-pdf' ? 'Wird erstellt …' : 'Als PDF'}
           </button>
         </div>
       </section>
 
-      {/* 3. 80er-Storybook (PDF) */}
+      {/* 3. Dein 80er-Buch (PDF) */}
       <section className="ios-card p-4 space-y-3">
         <div>
           <h2 className="text-[18px] font-bold text-[var(--text-primary)]">
-            80er-Storybook (PDF)
+            Dein 80er-Buch (PDF)
           </h2>
           <p className="text-[13px] text-[var(--text-secondary)] mt-0.5">
-            Alle {formatNumber(archive.summary.totalPosts)} bereinigten Song-Geschichten mit
-            Inhaltsverzeichnis und scannbaren TikTok-QR-Codes
+            Alle {formatNumber(archive.summary.totalPosts)} Geschichten zum Nachlesen, mit
+            Inhaltsverzeichnis und QR-Codes zu jedem Video
           </p>
         </div>
 
@@ -210,7 +210,7 @@ export const ExportTab: React.FC<ExportTabProps> = ({ archive }) => {
               />
             </div>
             <p className="text-[12px] text-[var(--text-secondary)] tabular-nums">
-              Setze Buchseiten & QR-Codes … {storybookProgress} %
+              Buchseiten werden erstellt … {storybookProgress} %
             </p>
           </div>
         )}
@@ -222,24 +222,24 @@ export const ExportTab: React.FC<ExportTabProps> = ({ archive }) => {
             runTask(
               'storybook',
               () => exportStorybookPdf(archive, setStorybookProgress),
-              '80er-Storybook (PDF) erstellt.'
+              '80er-Buch (PDF) gespeichert.'
             )
           }
           className="w-full min-h-[48px] rounded-[13px] bg-[var(--bg-card-subtle)] text-[var(--text-primary)] font-semibold text-[15px] disabled:opacity-50"
         >
-          {busyTask === 'storybook' ? 'Erstelle PDF …' : '80er-Storybook als PDF exportieren'}
+          {busyTask === 'storybook' ? 'Wird erstellt …' : 'Als PDF speichern'}
         </button>
       </section>
 
-      {/* 4. Song-Chronik & Playlist (CSV + TXT) */}
+      {/* 4. Tabelle & Songliste (CSV + TXT) */}
       <section className="ios-card p-4 space-y-3">
         <div>
           <h2 className="text-[18px] font-bold text-[var(--text-primary)]">
-            Song-Chronik & Playlist
+            Tabelle & Songliste
           </h2>
           <p className="text-[13px] text-[var(--text-secondary)] mt-0.5">
-            Vollständige Metriken-Tabelle (CSV) oder reine „Interpret - Titel“-Liste (TXT) für
-            Apple Music / Spotify Import
+            Alle Zahlen als Tabelle für Excel (CSV) oder als einfache Songliste zum Kopieren für
+            Apple Music und Spotify (TXT)
           </p>
         </div>
 
@@ -248,21 +248,21 @@ export const ExportTab: React.FC<ExportTabProps> = ({ archive }) => {
             type="button"
             disabled={Boolean(busyTask)}
             onClick={() =>
-              runTask('csv', () => exportChronikCsv(archive), 'Song-Chronik (CSV) erstellt.')
+              runTask('csv', () => exportChronikCsv(archive), 'Tabelle für Excel (CSV) gespeichert.')
             }
             className="min-h-[48px] rounded-[13px] bg-[var(--bg-card-subtle)] text-[var(--text-primary)] font-semibold text-[15px] disabled:opacity-50"
           >
-            Chronik (CSV)
+            Tabelle (CSV)
           </button>
           <button
             type="button"
             disabled={Boolean(busyTask)}
             onClick={() =>
-              runTask('txt', () => exportPlaylistTxt(archive), 'Playlist-Liste (TXT) erstellt.')
+              runTask('txt', () => exportPlaylistTxt(archive), 'Songliste (TXT) gespeichert.')
             }
             className="min-h-[48px] rounded-[13px] bg-[var(--bg-card-subtle)] text-[var(--text-primary)] font-semibold text-[15px] disabled:opacity-50"
           >
-            Playlist (TXT)
+            Songliste (TXT)
           </button>
         </div>
       </section>

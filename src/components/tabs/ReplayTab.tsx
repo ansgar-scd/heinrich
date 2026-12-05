@@ -131,7 +131,7 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
           className="touch-target px-3.5 rounded-full bg-[var(--bg-card)] border border-[var(--border-hairline)] text-[13px] font-semibold text-[var(--text-primary)] inline-flex items-center gap-1.5 active:scale-95 transition-transform"
         >
           <IconSparkle size={14} className="text-[var(--accent-gold)]" />
-          <span>Replay</span>
+          <span>Rückblick</span>
         </button>
       </header>
 
@@ -144,7 +144,7 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
           </p>
         </div>
         <div className="px-3">
-          <p className="text-[12px] text-[var(--text-secondary)]">Reichweite</p>
+          <p className="text-[12px] text-[var(--text-secondary)]">Aufrufe</p>
           <p className="text-[20px] font-bold tabular-nums text-[var(--text-primary)]">
             {formatCompact(archive.summary.totalViews)}
           </p>
@@ -162,15 +162,15 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
         <div className="flex items-start justify-between gap-2">
           <div>
             <h2 id="sec-decade" className="text-[18px] font-bold text-[var(--text-primary)]">
-              80er-Dekaden-Timeline
+              Deine 80er-Jahre
             </h2>
             <p className="text-[13px] text-[var(--text-secondary)] mt-0.5">
               {selectedYear === 'border'
-                ? `${archive.borderCrosserVideoIds.length} Grenzgänger vor 1980 oder nach 1989`
+                ? `${archive.borderCrosserVideoIds.length} Songs vor 1980 oder nach 1989`
                 : selectedBucket
                 ? `${selectedBucket.year}: ${selectedBucket.count} Songs · ${formatPercent(
                     selectedBucket.avgEngagement
-                  )} Ø Echo`
+                  )} Reaktionen`
                 : 'Tippe auf ein Jahr für alle Cover'}
             </p>
           </div>
@@ -188,25 +188,25 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
                   : 'bg-[var(--bg-card-subtle)] text-[var(--text-secondary)] border-transparent'
               }`}
             >
-              Grenzgänger ({archive.borderCrosserVideoIds.length})
+              Andere Jahre ({archive.borderCrosserVideoIds.length})
             </button>
           )}
         </div>
 
         <SegmentedControl
-          ariaLabel="Timeline-Ansicht wählen"
+          ariaLabel="Ansicht der Jahre wählen"
           value={timelineMode}
           onChange={setTimelineMode}
           options={[
-            { value: 'count', label: 'Deine Auswahl' },
-            { value: 'echo', label: 'Community-Echo' },
+            { value: 'count', label: 'Deine Songs' },
+            { value: 'echo', label: 'Reaktionen' },
           ]}
         />
 
         {/* Apple-Health-Style Interactive Bar Scrubber */}
         <div
           role="group"
-          aria-label="Jahrgänge 1980 bis 1989"
+          aria-label="Jahre 1980 bis 1989"
           className="grid grid-cols-10 gap-1.5 items-end pt-2 h-[142px]"
         >
           {archive.decadeTimeline.map((bucket) => {
@@ -221,7 +221,7 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
                 aria-pressed={isSelected}
                 aria-label={`${bucket.year}: ${bucket.count} Songs, ${formatPercent(
                   bucket.avgEngagement
-                )} Engagement`}
+                )} Reaktionen`}
                 className="h-full flex flex-col items-center justify-end gap-1.5 group focus-visible:outline-none"
               >
                 <span
@@ -263,8 +263,8 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
             <div className="flex items-center justify-between">
               <span className="text-[12px] font-semibold text-[var(--text-secondary)]">
                 {selectedYear === 'border'
-                  ? 'Grenzgänger-Songs'
-                  : `Top-Cover aus ${selectedYear}`}
+                  ? 'Songs vor ’80 & nach ’89'
+                  : `Beliebteste Cover ${selectedYear}`}
               </span>
               <span className="text-[12px] text-[var(--text-secondary)] truncate max-w-[60%]">
                 #1 {selectedYearPosts[0].artist} – {selectedYearPosts[0].title}
@@ -292,7 +292,7 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
                         className="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded-md text-[10px] font-bold text-white"
                         style={{ backgroundColor: 'var(--accent-signal)' }}
                       >
-                        Top
+                        #1
                       </span>
                     )}
                   </div>
@@ -314,31 +314,31 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
         <div className="flex items-start justify-between gap-2">
           <div>
             <h2 id="sec-ranking" className="text-[18px] font-bold text-[var(--text-primary)]">
-              Was-wäre-wenn-Ranking
+              Deine Bestenliste
             </h2>
             <p className="text-[13px] text-[var(--text-secondary)] mt-0.5">
-              Deine Top-Stories aus vier Perspektiven
+              Deine Top-Songs aus vier Blickwinkeln
             </p>
           </div>
         </div>
 
         <SegmentedControl
           compact
-          ariaLabel="Ranking-Perspektive wählen"
+          ariaLabel="Sortierung der Bestenliste wählen"
           value={rankingMode}
           onChange={setRankingMode}
           options={[
-            { value: 'views', label: 'Views' },
-            { value: 'shareRate', label: 'Teiler' },
-            { value: 'saveRate', label: 'Lieblinge' },
-            { value: 'commentRate', label: 'Gespräche' },
+            { value: 'views', label: 'Aufrufe' },
+            { value: 'shareRate', label: 'Geteilt' },
+            { value: 'saveRate', label: 'Gespeichert' },
+            { value: 'commentRate', label: 'Kommentare' },
           ]}
         />
 
         {/* Outlier Filter Toggle */}
         <label className="flex items-center justify-between py-1 cursor-pointer select-none">
           <span className="text-[13px] font-medium text-[var(--text-secondary)]">
-            Mind. 5.000 Views (Ausreißer filtern)
+            Ab 5.000 Aufrufen
           </span>
           <button
             type="button"
@@ -363,12 +363,12 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
             const isPlaying = player.currentTrack?.id === post.videoId && player.isPlaying;
             const metricText =
               rankingMode === 'views'
-                ? `${formatCompact(post.metrics.views)} Views`
+                ? `${formatCompact(post.metrics.views)} Aufrufe`
                 : rankingMode === 'shareRate'
-                ? `${formatPercent(post.metrics.shareRate, 2)} Share-Rate`
+                ? `${formatPercent(post.metrics.shareRate, 2)} geteilt`
                 : rankingMode === 'saveRate'
-                ? `${formatPercent(post.metrics.saveRate, 2)} Save-Rate`
-                : `${formatPercent(post.metrics.commentRate, 2)} Kommentar-Rate`;
+                ? `${formatPercent(post.metrics.saveRate, 2)} gespeichert`
+                : `${formatPercent(post.metrics.commentRate, 2)} kommentiert`;
 
             return (
               <div key={post.videoId} className="py-2.5 flex items-center gap-3">
@@ -405,7 +405,7 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
                   aria-label={
                     isPlaying
                       ? `${post.title} pausieren`
-                      : `30s-Hörprobe von ${post.title} abspielen`
+                      : `Hörprobe von ${post.title} abspielen`
                   }
                   className={`touch-target shrink-0 flex items-center justify-center rounded-full transition-colors ${
                     isPlaying
@@ -427,10 +427,10 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
           <div className="px-1 flex items-baseline justify-between">
             <div>
               <h2 id="sec-rematch" className="text-[18px] font-bold text-[var(--text-primary)]">
-                Rematch-Labor „Zweite Chance“
+                Zweite Chance
               </h2>
               <p className="text-[13px] text-[var(--text-secondary)]">
-                {archive.rematches.length} doppelt erzählte Songs im direkten Hook-Vergleich
+                {archive.rematches.length} Songs, die du zweimal erzählt hast
               </p>
             </div>
           </div>
@@ -443,7 +443,9 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
 
               const mult = rematch.viewsMultiplier;
               const multLabel =
-                mult >= 1 ? `${mult.toFixed(1).replace('.', ',')}× Reichweite` : `${(1 / mult).toFixed(1).replace('.', ',')}× bei #1`;
+                mult >= 1
+                  ? `${mult.toFixed(1).replace('.', ',')}× mehr Aufrufe`
+                  : `${(1 / mult).toFixed(1).replace('.', ',')}× stärker beim 1. Mal`;
 
               return (
                 <article
@@ -482,7 +484,7 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
                   <div className="grid grid-cols-2 gap-2">
                     {[
                       { label: '1. Versuch', post: first },
-                      { label: '2. Chance', post: second },
+                      { label: '2. Versuch', post: second },
                     ].map(({ label, post }) => (
                       <button
                         key={post.videoId}
@@ -518,17 +520,17 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
       <section className="ios-card p-4 space-y-4" aria-labelledby="sec-klangfarben">
         <div>
           <h2 id="sec-klangfarben" className="text-[18px] font-bold text-[var(--text-primary)]">
-            Klangfarben-Matrix
+            Deine Musikrichtungen
           </h2>
           <p className="text-[13px] text-[var(--text-secondary)] mt-0.5">
-            Tippe auf eine Klangfarbe, um direkt im Archiv zu filtern
+            Tippe auf eine Richtung, um sie im Archiv zu öffnen
           </p>
         </div>
 
         {/* Apple-Storage-Style Stacked Proportional Bar */}
         <div
           role="img"
-          aria-label="Verteilung der Sub-Genres im Archiv"
+          aria-label="Verteilung der Musikrichtungen im Archiv"
           className="w-full h-4 rounded-full overflow-hidden flex gap-[2px] bg-[var(--bg-card-subtle)]"
         >
           {archive.genres
@@ -579,7 +581,7 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
             Deine Stammgäste
           </h2>
           <p className="text-[13px] text-[var(--text-secondary)] mt-0.5">
-            {archive.regularArtists.length} Acts mit mindestens 3 eigenen Geschichten
+            {archive.regularArtists.length} Künstler mit mindestens 3 eigenen Geschichten
           </p>
         </div>
 
@@ -614,18 +616,18 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
                     {item.artist}
                   </p>
                   <p className="text-[12px] text-[var(--text-secondary)] tabular-nums">
-                    {item.count} Songs · {formatCompact(item.totalViews)} Views
+                    {item.count} Songs · {formatCompact(item.totalViews)} Aufrufe
                   </p>
                 </button>
 
                 <button
                   type="button"
                   onClick={() => playArtistMix(item.videoIds)}
-                  aria-label={`30s-Mix von ${item.artist} abspielen`}
+                  aria-label={`Kurz-Mix von ${item.artist} abspielen`}
                   className="min-h-[38px] px-3 rounded-full bg-[var(--bg-card-subtle)] text-[var(--text-primary)] text-[12px] font-semibold inline-flex items-center gap-1.5 active:scale-95 transition-transform"
                 >
                   <IconPlay size={13} />
-                  <span>30s-Mix</span>
+                  <span>Kurz-Mix</span>
                 </button>
               </div>
             );
@@ -637,14 +639,14 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
       <section className="ios-card p-4 space-y-4" aria-labelledby="sec-dna">
         <div>
           <h2 id="sec-dna" className="text-[18px] font-bold text-[var(--text-primary)]">
-            Creator-DNA
+            So erzählst du
           </h2>
           <p className="text-[13px] text-[var(--text-secondary)] mt-0.5">
-            24-Stunden-Aktivitätsring (MEZ/MESZ) · Peak um{' '}
+            Deine Uhrzeiten · Am aktivsten um{' '}
             <strong className="text-[var(--text-primary)] tabular-nums">
               {String(archive.creatorDna.peakHour).padStart(2, '0')}:00 Uhr
             </strong>{' '}
-            ({archive.creatorDna.nightOwlPercent} % zwischen 22–06 Uhr)
+            ({archive.creatorDna.nightOwlPercent} % zwischen 22 und 6 Uhr)
           </p>
         </div>
 
@@ -654,7 +656,7 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
             viewBox="0 0 248 248"
             className="w-[220px] h-[220px]"
             role="img"
-            aria-label={`24-Stunden-Aktivitätsring in Berliner Zeit. Spitzenstunde ${archive.creatorDna.peakHour} Uhr, ${archive.creatorDna.nightOwlPercent} Prozent Nachtposts.`}
+            aria-label={`Tagesübersicht deiner Beiträge. Aktivste Stunde ${archive.creatorDna.peakHour} Uhr, ${archive.creatorDna.nightOwlPercent} Prozent nachts.`}
           >
             <circle
               cx="124"
@@ -711,15 +713,15 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
               {archive.creatorDna.nightOwlPercent}%
             </text>
             <text x="124" y="138" textAnchor="middle" fill="var(--text-secondary)" fontSize="11" fontWeight="500">
-              Nachtschicht
+              Nachts
             </text>
           </svg>
         </div>
 
-        {/* Signatur-Formeln */}
+        {/* Deine liebsten Einstiege */}
         <div className="pt-3 border-t border-[var(--border-hairline)] space-y-2.5">
           <h3 className="text-[14px] font-semibold text-[var(--text-primary)]">
-            Signatur-Formeln deiner Stories
+            Deine liebsten Einstiege
           </h3>
           <div className="space-y-2">
             {archive.creatorDna.openingFormulas.slice(0, 5).map((f) => (
@@ -744,7 +746,7 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
           {archive.creatorDna.monthlyStyle.length > 1 && (
             <div className="pt-2">
               <p className="text-[12px] text-[var(--text-secondary)] mb-2">
-                Stil-Wandel: „Manche Songs / Manchmal …“-Anteil pro Monat
+                Wie oft du mit „Manche Songs / Manchmal …“ startest
               </p>
               <div className="grid grid-cols-5 gap-1.5">
                 {archive.creatorDna.monthlyStyle.map((m) => {
@@ -798,7 +800,7 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
               className="touch-target px-2 text-[13px] font-semibold inline-flex items-center gap-0.5"
               style={{ color: 'var(--accent-gold)' }}
             >
-              <span>Alle</span>
+              <span>Alle zeigen</span>
               <IconChevronRight size={15} />
             </button>
           </div>

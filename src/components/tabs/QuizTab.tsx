@@ -128,7 +128,7 @@ export const QuizTab: React.FC<QuizTabProps> = ({ archive, player, onOpenPost })
       <header className="pt-1 flex items-end justify-between gap-2">
         <div>
           <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-[var(--text-secondary)]">
-            Kennst du deine eigene Story?
+            Kennst du deine Texte?
           </p>
           <h1 className="text-[31px] font-bold tracking-[-0.025em] text-[var(--text-primary)] leading-tight mt-0.5">
             Quiz
@@ -136,21 +136,21 @@ export const QuizTab: React.FC<QuizTabProps> = ({ archive, player, onOpenPost })
         </div>
         <div className="text-right pb-1">
           <p className="text-[11px] font-semibold uppercase tracking-[0.04em] text-[var(--accent-gold)]">
-            Rekord
+            Serie
           </p>
           <p className="text-[17px] font-bold tabular-nums text-[var(--text-primary)]">
-            {mode === 'quote' ? `${quoteStreak} · Best ${quoteBest}` : `${duelStreak} · Best ${duelBest}`}
+            {mode === 'quote' ? `${quoteStreak} · Rekord ${quoteBest}` : `${duelStreak} · Rekord ${duelBest}`}
           </p>
         </div>
       </header>
 
       <SegmentedControl
-        ariaLabel="Quiz-Modus wählen"
+        ariaLabel="Spielmodus wählen"
         value={mode}
         onChange={setMode}
         options={[
-          { value: 'quote', label: 'Zitat-Raten' },
-          { value: 'duel', label: 'Community-Duell' },
+          { value: 'quote', label: 'Zitat raten' },
+          { value: 'duel', label: 'Schätz-Duell' },
         ]}
       />
 
@@ -159,7 +159,7 @@ export const QuizTab: React.FC<QuizTabProps> = ({ archive, player, onOpenPost })
           {/* Quote Card */}
           <section className="ios-card p-5 space-y-3">
             <p className="text-[12px] font-semibold uppercase tracking-[0.05em] text-[var(--text-secondary)]">
-              Welcher Song beginnt so?
+              Welcher Song startet so?
             </p>
             <blockquote className="font-editorial italic text-[19px] leading-[1.52] text-[var(--text-primary)] m-0">
               „
@@ -217,8 +217,8 @@ export const QuizTab: React.FC<QuizTabProps> = ({ archive, player, onOpenPost })
             <div className="ios-card p-4 space-y-3 animate-card-reveal">
               <p className="text-[16px] font-bold text-[var(--text-primary)]">
                 {isTargetCorrect
-                  ? 'Volltreffer! Deine eigene Handschrift erkannt.'
-                  : `Fast! Gesucht war ${quoteRound.target.artist} – „${quoteRound.target.title}“.`}
+                  ? 'Richtig. Das war deine eigene Geschichte.'
+                  : `Knapp daneben. Gesucht war ${quoteRound.target.artist} – „${quoteRound.target.title}“.`}
               </p>
 
               <div className="grid grid-cols-2 gap-2">
@@ -232,14 +232,14 @@ export const QuizTab: React.FC<QuizTabProps> = ({ archive, player, onOpenPost })
                   ) : (
                     <IconPlay size={15} />
                   )}
-                  <span>30s-Preview</span>
+                  <span>Hörprobe</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => onOpenPost(quoteRound.target)}
                   className="min-h-[46px] rounded-[12px] bg-[var(--bg-card-subtle)] text-[var(--text-primary)] font-semibold text-[14px] inline-flex items-center justify-center gap-1"
                 >
-                  <span>Volle Story</span>
+                  <span>Zum Song</span>
                   <IconChevronRight size={15} />
                 </button>
               </div>
@@ -260,7 +260,7 @@ export const QuizTab: React.FC<QuizTabProps> = ({ archive, player, onOpenPost })
         <div className="space-y-3.5">
           <div className="ios-card p-4 text-center">
             <p className="text-[13px] font-semibold text-[var(--text-secondary)]">
-              Higher / Lower
+              Was kam besser an?
             </p>
             <h2 className="font-editorial text-[22px] font-semibold text-[var(--text-primary)] mt-0.5">
               {duelRound.metric === 'shares'
@@ -303,12 +303,12 @@ export const QuizTab: React.FC<QuizTabProps> = ({ archive, player, onOpenPost })
                   </p>
                   {revealed ? (
                     <p className="text-[15px] font-bold tabular-nums text-[var(--accent-signal-text)] mt-1">
-                      {formatNumber(post.metrics[duelRound.metric])}{' '}
-                      {duelRound.metric === 'shares' ? 'Shares' : 'Saves'}
+                      {formatNumber(post.metrics[duelRound.metric])}×{' '}
+                      {duelRound.metric === 'shares' ? 'geteilt' : 'gespeichert'}
                     </p>
                   ) : (
                     <p className="text-[12px] font-medium text-[var(--text-secondary)] mt-1">
-                      Tippen zum Wählen
+                      Zum Wählen tippen
                     </p>
                   )}
                 </div>
@@ -320,8 +320,8 @@ export const QuizTab: React.FC<QuizTabProps> = ({ archive, player, onOpenPost })
             <div className="ios-card p-4 space-y-3 animate-card-reveal">
               <p className="text-[16px] font-bold text-[var(--text-primary)]">
                 {duelPickedId === duelWinnerId
-                  ? 'Richtig getippt! Gutes Gespür für deine Community.'
-                  : 'Knapp daneben — die Community überrascht manchmal.'}
+                  ? 'Richtig getippt.'
+                  : 'Knapp daneben. Manchmal kommt es anders als gedacht.'}
               </p>
               <button
                 type="button"

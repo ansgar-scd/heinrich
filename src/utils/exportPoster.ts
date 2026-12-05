@@ -102,12 +102,12 @@ async function renderPosterCanvas(archive: ArchiveData, sort: PosterSort): Promi
     sort === 'views'
       ? 'Top 100 nach Aufrufen'
       : sort === 'shares'
-      ? 'Top 100 nach Shares'
-      : 'Erste 100 Geschichten chronologisch';
+      ? 'Top 100 am häufigsten geteilt'
+      : 'Erste 100 Geschichten in Reihenfolge';
 
   ctx.fillStyle = '#515154';
   ctx.font = 'italic 48px Georgia, serif';
-  ctx.fillText(`Replay ’26 — ${sortLabel}`, startX, footerY + 225);
+  ctx.fillText(`Replay ’26 · ${sortLabel}`, startX, footerY + 225);
 
   // Right-aligned archival metadata
   ctx.textAlign = 'right';

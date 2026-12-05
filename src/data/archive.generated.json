@@ -1247,12 +1247,12 @@
     "nightOwlPercent": 11,
     "openingFormulas": [
       {
-        "label": "Jahreszahl-Einstieg (198x …)",
+        "label": "Start mit Jahreszahl (198x …)",
         "count": 190,
         "percentage": 43.2
       },
       {
-        "label": "Freier Erzähleinstieg",
+        "label": "Freier Einstieg",
         "count": 120,
         "percentage": 27.3
       },
@@ -1282,7 +1282,7 @@
         "percentage": 0.5
       },
       {
-        "label": "Kollektive Erinnerung …",
+        "label": "Gemeinsame Erinnerung",
         "count": 1,
         "percentage": 0.2
       }

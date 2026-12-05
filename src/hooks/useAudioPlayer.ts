@@ -112,7 +112,7 @@ export function useAudioPlayer(): AudioPlayerController {
       if (!audio.src) return;
       setIsPlaying(false);
       setIsLoading(false);
-      setError('Für diesen Titel ist leider keine Hörprobe verfügbar');
+      setError('Keine Hörprobe verfügbar');
     };
 
     audio.addEventListener('timeupdate', onTimeUpdate);
@@ -145,7 +145,7 @@ export function useAudioPlayer(): AudioPlayerController {
         audio.src
       ) {
         if (audio.paused) {
-          audio.play().catch(() => setError('Tippe erneut zum Abspielen'));
+          audio.play().catch(() => setError('Zum Abspielen erneut tippen'));
         } else {
           audio.pause();
         }
@@ -173,7 +173,7 @@ export function useAudioPlayer(): AudioPlayerController {
       return;
     }
     if (audio.paused) {
-      audio.play().catch(() => setError('Tippe erneut zum Abspielen'));
+      audio.play().catch(() => setError('Zum Abspielen erneut tippen'));
     } else {
       audio.pause();
     }

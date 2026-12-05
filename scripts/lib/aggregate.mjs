@@ -38,10 +38,10 @@ function detectOpeningFormula(openingSentence) {
     return 'Dieser Bass / Synth …';
   }
   if (/^Es gibt Songs\b/i.test(s)) return 'Es gibt Songs …';
-  if (/^(?:19[789]\d)\b/.test(s)) return 'Jahreszahl-Einstieg (198x …)';
+  if (/^(?:19[789]\d)\b/.test(s)) return 'Start mit Jahreszahl (198x …)';
   if (/^Du kennst\b/i.test(s)) return 'Du kennst …';
-  if (/^(?:Kaum|Niemand|Fast jeder|Jeder)\b/i.test(s)) return 'Kollektive Erinnerung …';
-  return 'Freier Erzähleinstieg';
+  if (/^(?:Kaum|Niemand|Fast jeder|Jeder)\b/i.test(s)) return 'Gemeinsame Erinnerung';
+  return 'Freier Einstieg';
 }
 
 export function buildAggregations(posts) {

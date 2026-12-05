@@ -12,20 +12,20 @@ function csvEscape(val: string | number | null | undefined): string {
 
 export async function exportChronikCsv(archive: ArchiveData) {
   const headers = [
-    'Datum (MEZ/MESZ)',
+    'Datum',
     'Uhrzeit',
     'Interpret',
     'Titel',
-    'Erscheinungsjahr',
-    'Sub-Genre',
+    'Jahr',
+    'Musikrichtung',
     'Aufrufe',
     'Likes',
-    'Shares',
-    'Saves',
+    'Geteilt',
+    'Gespeichert',
     'Kommentare',
-    'Share-Rate (%)',
-    'Save-Rate (%)',
-    'Kommentar-Rate (%)',
+    'Geteilt (%)',
+    'Gespeichert (%)',
+    'Kommentare (%)',
     'TikTok-Link',
   ];
 
@@ -56,7 +56,7 @@ export async function exportChronikCsv(archive: ArchiveData) {
   // UTF-8 BOM for seamless Excel & Apple Numbers import
   const csv = '\uFEFF' + [headers.join(';'), ...rows].join('\r\n');
   const blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
-  return shareOrDownloadBlob(blob, 'heinrich80er-song-chronik-2026.csv', 'Heinrich 80er — Song-Chronik (CSV)');
+  return shareOrDownloadBlob(blob, 'heinrich80er-tabelle-2026.csv', 'Heinrich 80er — Tabelle (CSV)');
 }
 
 export async function exportPlaylistTxt(archive: ArchiveData) {
@@ -68,5 +68,5 @@ export async function exportPlaylistTxt(archive: ArchiveData) {
     lines.push(`${p.artist} - ${p.title}`);
   }
   const blob = new Blob([lines.join('\r\n')], { type: 'text/plain;charset=utf-8' });
-  return shareOrDownloadBlob(blob, 'heinrich80er-playlist-2026.txt', 'Heinrich 80er — Playlist (TXT)');
+  return shareOrDownloadBlob(blob, 'heinrich80er-songliste-2026.txt', 'Heinrich 80er — Songliste (TXT)');
 }

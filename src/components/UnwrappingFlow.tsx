@@ -89,7 +89,7 @@ export const UnwrappingFlow: React.FC<UnwrappingFlowProps> = ({
             onClick={onComplete}
             className="touch-target px-2 text-[15px] font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
           >
-            {step === 0 ? 'Direkt zur Übersicht' : 'Überspringen'}
+            Überspringen
           </button>
         </div>
 
@@ -107,7 +107,7 @@ export const UnwrappingFlow: React.FC<UnwrappingFlowProps> = ({
               >
                 <img
                   src="/apple-touch-icon.png"
-                  alt="Heinrich 80er App-Logo"
+                  alt="Heinrich 80er Logo"
                   className="w-full h-full rounded-[20px] object-cover"
                 />
               </div>
@@ -131,8 +131,8 @@ export const UnwrappingFlow: React.FC<UnwrappingFlowProps> = ({
               </p>
 
               <p className="text-[16px] text-[var(--text-secondary)] mt-5 leading-[1.5] max-w-[300px]">
-                Dein persönliches 80er-Musik-Archiv, die Highlights deines Jahres und 100 neue
-                Song-Ideen – immer griffbereit auf dem iPhone.
+                Dein 80er-Archiv, dein Jahr auf TikTok und 100 neue Song-Ideen, gesammelt für dein
+                iPhone.
               </p>
             </div>
           )}
@@ -141,34 +141,34 @@ export const UnwrappingFlow: React.FC<UnwrappingFlowProps> = ({
             <div className="space-y-6">
               <div>
                 <p className="text-[13px] font-semibold uppercase tracking-[0.06em] text-[var(--accent-gold)]">
-                  Dein Jahr in Geschichten
+                  Dein Jahr 2026
                 </p>
                 <h2 className="font-editorial text-[32px] font-semibold leading-[1.16] text-[var(--text-primary)] mt-2">
-                  {formatNumber(archive.summary.totalPosts)} Songs, die eine Ära zurückgeholt haben.
+                  {formatNumber(archive.summary.totalPosts)} Songs in einem Jahr.
                 </h2>
               </div>
 
               <div className="ios-card divide-y divide-[var(--border-hairline)]">
                 <div className="p-4 flex items-baseline justify-between">
-                  <span className="text-[15px] text-[var(--text-secondary)]">Veröffentlichte Stories</span>
+                  <span className="text-[15px] text-[var(--text-secondary)]">Erzählte Songs</span>
                   <span className="text-[22px] font-bold tabular-nums text-[var(--text-primary)]">
                     {formatNumber(archive.summary.totalPosts)}
                   </span>
                 </div>
                 <div className="p-4 flex items-baseline justify-between">
-                  <span className="text-[15px] text-[var(--text-secondary)]">Aktive Tage am Mikro</span>
+                  <span className="text-[15px] text-[var(--text-secondary)]">Aktive Tage</span>
                   <span className="text-[22px] font-bold tabular-nums text-[var(--text-primary)]">
                     {formatNumber(archive.summary.activeDays)}
                   </span>
                 </div>
                 <div className="p-4 flex items-baseline justify-between">
-                  <span className="text-[15px] text-[var(--text-secondary)]">Gesamtreichweite</span>
+                  <span className="text-[15px] text-[var(--text-secondary)]">Aufrufe insgesamt</span>
                   <span className="text-[22px] font-bold tabular-nums text-[var(--text-primary)]">
                     {formatCompact(archive.summary.totalViews)}
                   </span>
                 </div>
                 <div className="p-4 flex items-baseline justify-between">
-                  <span className="text-[15px] text-[var(--text-secondary)]">Geteilte & gespeicherte Momente</span>
+                  <span className="text-[15px] text-[var(--text-secondary)]">Geteilt & gespeichert</span>
                   <span className="text-[22px] font-bold tabular-nums text-[var(--text-primary)]">
                     {formatNumber(archive.summary.totalShares + archive.summary.totalSaves)}
                   </span>
@@ -181,42 +181,42 @@ export const UnwrappingFlow: React.FC<UnwrappingFlowProps> = ({
             <div className="space-y-6">
               <div>
                 <p className="text-[13px] font-semibold uppercase tracking-[0.06em] text-[var(--accent-gold)]">
-                  Dein stärkster 80er-Jahrgang
+                  Dein stärkstes Jahr
                 </p>
                 <h2 className="font-editorial text-[32px] font-semibold leading-[1.16] text-[var(--text-primary)] mt-2">
-                  Deine Wahl trifft auf das Echo der Community.
+                  Was du oft gewählt hast und was am besten ankam.
                 </h2>
               </div>
 
               <div className="grid grid-cols-2 gap-3">
                 <div className="ios-card p-4">
                   <p className="text-[12px] font-semibold text-[var(--text-secondary)]">
-                    Deine Wahl
+                    Am häufigsten gewählt
                   </p>
                   <p className="text-[36px] font-bold tabular-nums tracking-tight text-[var(--text-primary)] mt-2">
                     {archive.replayHighlights.topYearByCount?.year}
                   </p>
                   <p className="text-[14px] text-[var(--text-secondary)] mt-1 tabular-nums">
-                    {archive.replayHighlights.topYearByCount?.count} Songs erzählt
+                    {archive.replayHighlights.topYearByCount?.count} Songs
                   </p>
                 </div>
 
                 <div className="ios-card p-4">
                   <p className="text-[12px] font-semibold text-[var(--accent-signal-text)]">
-                    Community-Echo
+                    Am beliebtesten
                   </p>
                   <p className="text-[36px] font-bold tabular-nums tracking-tight text-[var(--text-primary)] mt-2">
                     {archive.replayHighlights.topYearByEcho?.year}
                   </p>
                   <p className="text-[14px] text-[var(--text-secondary)] mt-1 tabular-nums">
-                    {formatPercent(archive.replayHighlights.topYearByEcho?.avgEngagement || 0)} Ø Echo
+                    {formatPercent(archive.replayHighlights.topYearByEcho?.avgEngagement || 0)} Reaktionen
                   </p>
                 </div>
               </div>
 
               <p className="text-[15px] text-[var(--text-secondary)] leading-[1.5]">
-                In der 80er-Dekaden-Timeline im Replay-Tab kannst du jedes einzelne Jahr von 1980
-                bis 1989 antippen und alle zugehörigen Cover entdecken.
+                Im Rückblick kannst du jedes Jahr von 1980 bis 1989 antippen und dir alle Cover
+                ansehen.
               </p>
             </div>
           )}
@@ -225,7 +225,7 @@ export const UnwrappingFlow: React.FC<UnwrappingFlowProps> = ({
             <div className="space-y-5">
               <div>
                 <p className="text-[13px] font-semibold uppercase tracking-[0.06em] text-[var(--accent-gold)]">
-                  Meistgeteilter Gänsehaut-Moment
+                  Am häufigsten geteilt
                 </p>
                 <h2 className="font-editorial text-[28px] font-semibold leading-[1.18] text-[var(--text-primary)] mt-1.5">
                   {topShared.artist} – {topShared.title}
@@ -250,7 +250,7 @@ export const UnwrappingFlow: React.FC<UnwrappingFlowProps> = ({
                     </p>
                     <p className="text-[13px] font-semibold text-[var(--accent-signal-text)] tabular-nums mt-1">
                       {formatNumber(topShared.metrics.shares)}× geteilt ·{' '}
-                      {formatCompact(topShared.metrics.views)} Views
+                      {formatCompact(topShared.metrics.views)} Aufrufe
                     </p>
                   </div>
                 </div>
@@ -265,7 +265,7 @@ export const UnwrappingFlow: React.FC<UnwrappingFlowProps> = ({
                   className="w-full min-h-[46px] rounded-[13px] bg-[var(--bg-card-subtle)] text-[var(--text-primary)] font-semibold text-[15px] flex items-center justify-center gap-2 active:scale-[0.98] transition-transform"
                 >
                   {isPlayingTop ? <IconPause size={17} /> : <IconPlay size={17} />}
-                  <span>{isPlayingTop ? 'Hörprobe pausieren' : '30s-Hörprobe abspielen'}</span>
+                  <span>{isPlayingTop ? 'Pausieren' : 'Hörprobe abspielen'}</span>
                 </button>
               </div>
             </div>
@@ -280,7 +280,7 @@ export const UnwrappingFlow: React.FC<UnwrappingFlowProps> = ({
               onClick={() => setStep(1)}
               className="w-full min-h-[54px] rounded-[16px] bg-[var(--accent-signal)] text-white font-semibold text-[17px] flex items-center justify-center gap-2 active:scale-[0.98] transition-transform"
             >
-              <span>Archiv öffnen</span>
+              <span>Öffnen</span>
               <IconChevronRight size={18} />
             </button>
           ) : step < 3 ? (
@@ -298,7 +298,7 @@ export const UnwrappingFlow: React.FC<UnwrappingFlowProps> = ({
               onClick={onComplete}
               className="w-full min-h-[54px] rounded-[16px] bg-[var(--accent-signal)] text-white font-semibold text-[17px] flex items-center justify-center gap-2 active:scale-[0.98] transition-transform"
             >
-              <span>Zum Replay-Dashboard</span>
+              <span>Zum Rückblick</span>
               <IconChevronRight size={18} />
             </button>
           )}

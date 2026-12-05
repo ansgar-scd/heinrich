@@ -248,7 +248,7 @@ export async function exportYearSummaryShareCard(archive: ArchiveData) {
   ctx.fillText('Heinrich 80er', W / 2, 310);
   ctx.fillStyle = '#FA2D48';
   ctx.font = 'italic 54px Georgia, serif';
-  ctx.fillText('Replay ’26 — Jahres-Bilanz', W / 2, 386);
+  ctx.fillText('Replay ’26 · Jahresrückblick', W / 2, 386);
 
   // 3x3 mosaic of top 9 album covers
   const top9 = [...archive.posts]
@@ -280,11 +280,11 @@ export async function exportYearSummaryShareCard(archive: ArchiveData) {
 
   // Summary metrics 2x2 cards
   const cards = [
-    { label: 'Song-Geschichten', value: formatNumber(archive.summary.totalPosts) },
-    { label: 'Gesamtreichweite', value: formatCompact(archive.summary.totalViews) },
+    { label: 'Erzählte Songs', value: formatNumber(archive.summary.totalPosts) },
+    { label: 'Aufrufe insgesamt', value: formatCompact(archive.summary.totalViews) },
     { label: 'Aktive Tage', value: formatNumber(archive.summary.activeDays) },
     {
-      label: 'Stärkster Jahrgang',
+      label: 'Stärkstes Jahr',
       value: `${archive.replayHighlights.topYearByCount?.year || 1984} (${archive.replayHighlights.topYearByCount?.count || 0})`,
     },
   ];
@@ -321,7 +321,7 @@ export async function exportYearSummaryShareCard(archive: ArchiveData) {
   ctx.fillStyle = '#A1A1A6';
   ctx.font = '500 30px -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif';
   ctx.fillText(
-    `Ø Share-Rate ${formatPercent(archive.medians.shareRate, 2)}  ·  ${formatNumber(archive.summary.totalShares)} Shares  ·  ${formatNumber(archive.summary.totalSaves)} Saves`,
+    `${formatPercent(archive.medians.shareRate, 2)} geteilt  ·  ${formatNumber(archive.summary.totalShares)}× geteilt  ·  ${formatNumber(archive.summary.totalSaves)}× gespeichert`,
     W / 2,
     1730
   );

@@ -31,7 +31,7 @@ export const FloatingMiniPlayer: React.FC<FloatingMiniPlayerProps> = ({
   return (
     <div
       role="region"
-      aria-label="Hörprobe Mini-Player"
+      aria-label="Mini-Player"
       className="fixed left-1/2 -translate-x-1/2 w-full max-w-[430px] z-40 px-3 animate-card-reveal"
       style={{ bottom: 'calc(var(--safe-bottom) + 78px)' }}
     >
@@ -41,7 +41,7 @@ export const FloatingMiniPlayer: React.FC<FloatingMiniPlayerProps> = ({
             <button
               type="button"
               onClick={onOpenDetails}
-              aria-label={`Liner Notes für ${currentTrack.artist} – ${currentTrack.title} öffnen`}
+              aria-label={`Song-Details zu ${currentTrack.artist} – ${currentTrack.title} öffnen`}
               className="min-w-0 flex-1 flex items-center gap-2.5 text-left rounded-[12px] active:opacity-75 transition-opacity"
             >
               <AlbumCover
@@ -59,8 +59,8 @@ export const FloatingMiniPlayer: React.FC<FloatingMiniPlayerProps> = ({
                   {error
                     ? error
                     : isLoading
-                    ? `${currentTrack.artist} · Lade Hörprobe …`
-                    : `${currentTrack.artist} · Liner Notes öffnen`}
+                    ? `${currentTrack.artist} · Lädt …`
+                    : `${currentTrack.artist} · Zum Song`}
                 </p>
               </div>
             </button>
@@ -81,8 +81,8 @@ export const FloatingMiniPlayer: React.FC<FloatingMiniPlayerProps> = ({
                   {error
                     ? error
                     : isLoading
-                    ? `${currentTrack.artist} · Lade Hörprobe …`
-                    : `${currentTrack.artist} · 30s-Hörprobe`}
+                    ? `${currentTrack.artist} · Lädt …`
+                    : `${currentTrack.artist} · Hörprobe`}
                 </p>
               </div>
             </div>
@@ -92,7 +92,7 @@ export const FloatingMiniPlayer: React.FC<FloatingMiniPlayerProps> = ({
             <button
               type="button"
               onClick={togglePlayPause}
-              aria-label={isPlaying ? 'Hörprobe pausieren' : 'Hörprobe abspielen'}
+              aria-label={isPlaying ? 'Pausieren' : 'Abspielen'}
               className="touch-target flex items-center justify-center rounded-full text-[var(--text-primary)] active:scale-95 transition-transform"
             >
               {isPlaying ? <IconPause size={20} /> : <IconPlay size={20} />}
@@ -101,7 +101,7 @@ export const FloatingMiniPlayer: React.FC<FloatingMiniPlayerProps> = ({
               <button
                 type="button"
                 onClick={nextTrack}
-                aria-label="Nächster Track"
+                aria-label="Nächster Song"
                 className="touch-target flex items-center justify-center rounded-full text-[var(--text-primary)] active:scale-95 transition-transform"
               >
                 <IconNext size={18} />

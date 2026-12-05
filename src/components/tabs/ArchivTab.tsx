@@ -107,7 +107,7 @@ export const ArchivTab: React.FC<ArchivTabProps> = ({
       <header className="flex items-end justify-between gap-2 pt-1">
         <div>
           <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-[var(--text-secondary)]">
-            Vinyl-Archiv
+            Alle Geschichten
           </p>
           <h1 className="text-[31px] font-bold tracking-[-0.025em] text-[var(--text-primary)] leading-tight mt-0.5">
             Archiv
@@ -119,7 +119,7 @@ export const ArchivTab: React.FC<ArchivTabProps> = ({
           <button
             type="button"
             onClick={() => setViewMode((m) => (m === 'grid' ? 'list' : 'grid'))}
-            aria-label={viewMode === 'grid' ? 'Zur Listenansicht wechseln' : 'Zur Cover-Wall wechseln'}
+            aria-label={viewMode === 'grid' ? 'Als Liste anzeigen' : 'Als Cover-Raster anzeigen'}
             className="touch-target flex items-center justify-center rounded-full bg-[var(--bg-card)] border border-[var(--border-hairline)] text-[var(--text-primary)] active:scale-95 transition-transform"
           >
             {viewMode === 'grid' ? <IconList size={18} /> : <IconGrid size={18} />}
@@ -128,7 +128,7 @@ export const ArchivTab: React.FC<ArchivTabProps> = ({
           <button
             type="button"
             onClick={() => setFilterSheetOpen(true)}
-            aria-label="Filter und Sortierung öffnen"
+            aria-label="Filtern und sortieren"
             className={`touch-target relative flex items-center justify-center rounded-full border active:scale-95 transition-transform ${
               activeFilterCount > 0
                 ? 'bg-[var(--accent-signal-soft)] border-[var(--accent-signal)]/40 text-[var(--accent-signal-text)]'
@@ -155,8 +155,8 @@ export const ArchivTab: React.FC<ArchivTabProps> = ({
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Interpret, Song, Jahr oder Story (z. B. „Vampir“) …"
-          aria-label="Im gesamten 80er-Archiv suchen"
+          placeholder="Interpret, Song, Jahr oder Stichwort …"
+          aria-label="Im Archiv suchen"
           className="w-full min-h-[46px] pl-10 pr-10 rounded-[14px] bg-[var(--bg-card)] border border-[var(--border-hairline)] text-[16px] text-[var(--text-primary)] placeholder:text-[var(--text-tertiary)] focus:border-[var(--accent-signal)] outline-none"
         />
         {query && (
@@ -214,10 +214,10 @@ export const ArchivTab: React.FC<ArchivTabProps> = ({
       {filteredPosts.length === 0 ? (
         <div className="ios-card p-8 text-center space-y-3">
           <p className="text-[17px] font-semibold text-[var(--text-primary)]">
-            Keine passende Story gefunden
+            Nichts gefunden
           </p>
           <p className="text-[14px] text-[var(--text-secondary)]">
-            Passe deinen Suchbegriff an oder setze die aktiven Filter zurück.
+            Suche nach einem anderen Begriff oder setze die Filter zurück.
           </p>
           <button
             type="button"
@@ -227,7 +227,7 @@ export const ArchivTab: React.FC<ArchivTabProps> = ({
             }}
             className="min-h-[44px] px-5 rounded-[12px] bg-[var(--accent-signal)] text-white text-[15px] font-semibold"
           >
-            Alle Stories zeigen
+            Alle zeigen
           </button>
         </div>
       ) : viewMode === 'grid' ? (
@@ -298,14 +298,14 @@ export const ArchivTab: React.FC<ArchivTabProps> = ({
                     {post.artist} {post.releaseYear ? `· ${post.releaseYear}` : ''}
                   </p>
                   <p className="text-[11px] text-[var(--text-secondary)] tabular-nums mt-0.5">
-                    {formatBerlinDate(post.publishedAt)} · {formatCompact(post.metrics.views)} Views ·{' '}
-                    {formatPercent(post.metrics.shareRate, 1)} Shares
+                    {formatBerlinDate(post.publishedAt)} · {formatCompact(post.metrics.views)} Aufrufe ·{' '}
+                    {formatPercent(post.metrics.shareRate, 1)} geteilt
                   </p>
                 </div>
                 <button
                   type="button"
                   onClick={(e) => playPost(e, post)}
-                  aria-label={isPlaying ? 'Pausieren' : `${post.title} anhören`}
+                  aria-label={isPlaying ? 'Pausieren' : `${post.title} abspielen`}
                   className={`touch-target shrink-0 flex items-center justify-center rounded-full ${
                     isPlaying
                       ? 'bg-[var(--accent-signal)] text-white'
@@ -324,7 +324,7 @@ export const ArchivTab: React.FC<ArchivTabProps> = ({
       <BottomSheet
         open={filterSheetOpen}
         onClose={() => setFilterSheetOpen(false)}
-        title="Filter & Sortierung"
+        title="Filtern & Sortieren"
         subtitle={`${filteredPosts.length} passende Geschichten`}
       >
         <div className="space-y-5 pb-2">
@@ -337,9 +337,9 @@ export const ArchivTab: React.FC<ArchivTabProps> = ({
               {(
                 [
                   ['date_desc', 'Neueste zuerst'],
-                  ['views_desc', 'Meiste Views'],
-                  ['share_rate', 'Höchste Share-Rate'],
-                  ['save_rate', 'Höchste Save-Rate'],
+                  ['views_desc', 'Meiste Aufrufe'],
+                  ['share_rate', 'Am häufigsten geteilt'],
+                  ['save_rate', 'Am häufigsten gespeichert'],
                 ] as [SortKey, string][]
               ).map(([key, label]) => (
                 <button
@@ -361,7 +361,7 @@ export const ArchivTab: React.FC<ArchivTabProps> = ({
           {/* Sub-Genre */}
           <div className="space-y-2">
             <h3 className="text-[13px] font-semibold uppercase tracking-[0.05em] text-[var(--text-secondary)]">
-              Klangfarbe (Sub-Genre)
+              Musikrichtung
             </h3>
             <div className="flex flex-wrap gap-2">
               <button
@@ -373,7 +373,7 @@ export const ArchivTab: React.FC<ArchivTabProps> = ({
                     : 'bg-[var(--bg-card)] text-[var(--text-primary)] border-[var(--border-hairline)]'
                 }`}
               >
-                Alle Genres
+                Alle Richtungen
               </button>
               {archive.genres
                 .filter((g) => g.count > 0)

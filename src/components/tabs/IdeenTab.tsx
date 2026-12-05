@@ -104,7 +104,7 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
     const text = await file.text();
     const res = importJson(text);
     setImportFeedback(
-      res.ok ? `${res.count} abgehakte Songs übernommen.` : 'Datei konnte nicht gelesen werden.'
+      res.ok ? `${res.count} abgehakte Songs übernommen.` : 'Die Datei konnte nicht geladen werden.'
     );
     e.target.value = '';
   };
@@ -116,7 +116,7 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
         <div className="flex items-end justify-between gap-2">
           <div>
             <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-[var(--text-secondary)]">
-              100 Song-Empfehlungen
+              100 Song-Vorschläge
             </p>
             <h1 className="text-[31px] font-bold tracking-[-0.025em] text-[var(--text-primary)] leading-tight mt-0.5">
               Ideen
@@ -141,7 +141,7 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
             className="w-full min-h-[48px] rounded-[13px] bg-[var(--accent-signal)] text-white font-semibold text-[16px] flex items-center justify-center gap-2 active:scale-[0.98] transition-transform"
           >
             <IconDice size={19} />
-            <span>Nächste Song-Idee würfeln</span>
+            <span>Song auswürfeln</span>
           </button>
         </div>
       </header>
@@ -179,7 +179,7 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
             ['all', 'Alle'],
             ['open', 'Offen'],
             ['checked', 'Abgehakt'],
-            ['posted', 'Bereits gepostet'],
+            ['posted', 'Schon gepostet'],
           ] as [StatusFilter, string][]
         ).map(([key, label]) => (
           <button
@@ -200,7 +200,7 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
       {/* Sort Bar */}
       <div className="flex items-center justify-between gap-2 text-[13px]">
         <span className="text-[var(--text-secondary)] tabular-nums">
-          {filteredItems.length} Titel
+          {filteredItems.length} Songs
         </span>
         <div className="flex items-center gap-1">
           {(
@@ -234,12 +234,12 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
       {filteredItems.length === 0 ? (
         <div className="ios-card p-6 text-center space-y-2">
           <p className="text-[16px] font-semibold text-[var(--text-primary)]">
-            Keine Songs in dieser Ansicht
+            Hier ist noch nichts
           </p>
           <p className="text-[14px] text-[var(--text-secondary)]">
             {filter === 'posted'
-              ? 'Sobald du einen Song dieser Liste auf TikTok veröffentlichst, wird er beim wöchentlichen Sync automatisch hier markiert.'
-              : 'Wähle einen anderen Filter oder setze die Suche zurück.'}
+              ? 'Sobald du einen Song dieser Liste auf TikTok teilst, wird er automatisch hier markiert.'
+              : 'Wähle einen anderen Filter oder leere die Suche.'}
           </p>
         </div>
       ) : (
@@ -256,7 +256,7 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
                   type="button"
                   role="checkbox"
                   aria-checked={checked}
-                  aria-label={`${item.artist} – ${item.title} als erledigt markieren`}
+                  aria-label={`${item.artist} – ${item.title} abhaken`}
                   onClick={() => toggle(item.id)}
                   className="touch-target shrink-0 flex items-center justify-center"
                 >
@@ -313,7 +313,7 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
                           borderColor: 'var(--accent-gold-border)',
                         }}
                       >
-                        <span>Bereits gepostet</span>
+                        <span>Schon gepostet</span>
                         <IconChevronRight size={11} />
                       </button>
                     )}
@@ -323,7 +323,7 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
                 <button
                   type="button"
                   onClick={() => playRec(item)}
-                  aria-label={isPlaying ? 'Pausieren' : `${item.title} reinhören`}
+                  aria-label={isPlaying ? 'Pausieren' : `${item.title} abspielen`}
                   className={`touch-target shrink-0 flex items-center justify-center rounded-full ${
                     isPlaying
                       ? 'bg-[var(--accent-signal)] text-white'
@@ -342,10 +342,10 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
       <footer className="ios-card p-3.5 flex items-center justify-between gap-2">
         <div className="min-w-0">
           <p className="text-[13px] font-semibold text-[var(--text-primary)]">
-            Checklisten-Stand sichern
+            Fortschritt sichern
           </p>
           <p className="text-[12px] text-[var(--text-secondary)]">
-            {importFeedback || 'Als JSON sichern oder auf neuem iPhone laden'}
+            {importFeedback || 'Als Datei speichern oder auf einem anderen Gerät laden'}
           </p>
         </div>
         <div className="flex items-center gap-1.5 shrink-0">
@@ -377,7 +377,7 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
       <BottomSheet
         open={Boolean(rolledItem)}
         onClose={() => setRolledItem(null)}
-        title="Deine nächste Song-Idee"
+        title="Dein nächster Song"
         subtitle={rolledItem?.subGenre}
       >
         {rolledItem && (
@@ -410,12 +410,12 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
               {player.currentTrack?.id === rolledItem.id && player.isPlaying ? (
                 <>
                   <IconPause size={18} />
-                  <span>Hörprobe pausieren</span>
+                  <span>Pausieren</span>
                 </>
               ) : (
                 <>
                   <IconPlay size={18} />
-                  <span>30s-Hörprobe abspielen</span>
+                  <span>Hörprobe abspielen</span>
                 </>
               )}
             </button>

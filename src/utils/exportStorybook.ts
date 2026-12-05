@@ -35,20 +35,20 @@ export async function exportStorybookPdf(
   doc.setFont('times', 'italic');
   doc.setFontSize(20);
   doc.setTextColor(250, 45, 72);
-  doc.text('Das 80er-Storybook — Replay ’26', pageW / 2, 128, { align: 'center' });
+  doc.text('Das 80er-Buch · Replay ’26', pageW / 2, 128, { align: 'center' });
 
   doc.setTextColor(161, 161, 166);
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(12);
   doc.text(
-    `${formatNumber(archive.summary.totalPosts)} Song-Geschichten · ${formatCompact(archive.summary.totalViews)} Aufrufe · @heinrich80er`,
+    `${formatNumber(archive.summary.totalPosts)} Geschichten · ${formatCompact(archive.summary.totalViews)} Aufrufe · @heinrich80er`,
     pageW / 2,
     154,
     { align: 'center' }
   );
 
   doc.setFontSize(10);
-  doc.text('Alle Geschichten chronologisch gesammelt mit TikTok-QR-Codes.', pageW / 2, 252, {
+  doc.text('Alle Geschichten in zeitlicher Reihenfolge, mit QR-Codes zu TikTok.', pageW / 2, 252, {
     align: 'center',
   });
 
@@ -119,7 +119,7 @@ export async function exportStorybookPdf(
     doc.setFontSize(8.5);
     doc.setTextColor(140, 109, 31);
     doc.text(
-      `${p.releaseYear || '80er'} · ${p.subGenre} · ${formatBerlinDate(p.publishedAt)} · ${formatNumber(p.metrics.views)} Views`,
+      `${p.releaseYear || '80er'} · ${p.subGenre} · ${formatBerlinDate(p.publishedAt)} · ${formatNumber(p.metrics.views)} Aufrufe`,
       margin,
       y + 5.2
     );
@@ -157,6 +157,6 @@ export async function exportStorybookPdf(
   return shareOrDownloadBlob(
     blob,
     'heinrich80er-storybook-2026.pdf',
-    'Heinrich 80er — 80er-Storybook (PDF)'
+    'Heinrich 80er — Das 80er-Buch (PDF)'
   );
 }

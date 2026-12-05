@@ -1,7 +1,7 @@
 {
-  "name": "Heinrich 80er — Replay ’26",
-  "short_name": "Replay ’26",
-  "description": "Persönliches 80er-Musik-Archiv, Replay-Erlebnis und Ideen-Board für @heinrich80er.",
+  "name": "Heinrich 80er — Replay",
+  "short_name": "Heinrich Replay",
+  "description": "Persönliches 80er-Musik-Archiv, Rückblick und 100 Song-Ideen für @heinrich80er.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0B0B0D",

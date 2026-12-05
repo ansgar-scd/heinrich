@@ -23,12 +23,12 @@ interface LinerNotesSheetProps {
 }
 
 function compareToMedian(value: number, median: number): string {
-  if (!median || median <= 0) return 'Im Schnitt';
+  if (!median || median <= 0) return 'Wie üblich';
   const ratio = value / median;
-  if (ratio >= 2.0) return `${ratio.toFixed(1).replace('.', ',')}× über Median`;
-  if (ratio >= 1.15) return `+${Math.round((ratio - 1) * 100)} % über Median`;
-  if (ratio >= 0.85) return 'Im Account-Median';
-  return 'Solide Basis';
+  if (ratio >= 2.0) return `${ratio.toFixed(1).replace('.', ',')}× mehr als üblich`;
+  if (ratio >= 1.15) return `+${Math.round((ratio - 1) * 100)} % mehr als üblich`;
+  if (ratio >= 0.85) return 'Im üblichen Bereich';
+  return 'Etwas ruhiger';
 }
 
 export const LinerNotesSheet: React.FC<LinerNotesSheetProps> = ({
@@ -81,7 +81,7 @@ export const LinerNotesSheet: React.FC<LinerNotesSheetProps> = ({
     <BottomSheet
       open={Boolean(post)}
       onClose={onClose}
-      title="Liner Notes"
+      title="Song-Details"
       subtitle={`${post.releaseYear || '80er'} · ${formatBerlinDateTime(post.publishedAt)}`}
     >
       <div className="space-y-5 pb-4">
@@ -139,7 +139,7 @@ export const LinerNotesSheet: React.FC<LinerNotesSheetProps> = ({
           className="w-full min-h-[50px] rounded-[14px] bg-[var(--accent-signal)] text-white font-semibold text-[16px] flex items-center justify-center gap-2 active:scale-[0.98] transition-transform"
         >
           {isPlayingThis ? <IconPause size={18} /> : <IconPlay size={18} />}
-          <span>{isPlayingThis ? 'Hörprobe pausieren' : '30s-Hörprobe abspielen'}</span>
+          <span>{isPlayingThis ? 'Pausieren' : 'Hörprobe abspielen'}</span>
         </button>
 
         {/* Editorial Story Card */}
@@ -155,19 +155,19 @@ export const LinerNotesSheet: React.FC<LinerNotesSheetProps> = ({
                 </p>
               ))
             ) : (
-              <p className="m-0 text-[var(--text-secondary)]">Keine Story hinterlegt.</p>
+              <p className="m-0 text-[var(--text-secondary)]">Zu diesem Song liegt kein Text vor.</p>
             )}
           </div>
         </article>
 
         {/* Performance vs Account Median */}
-        <section className="ios-card p-4 space-y-3" aria-label="Resonanz im Vergleich zum Median">
+        <section className="ios-card p-4 space-y-3" aria-label="Vergleich mit deinen anderen Videos">
           <div className="flex items-baseline justify-between">
             <h4 className="text-[14px] font-semibold text-[var(--text-primary)]">
-              Community-Echo
+              So kam der Song an
             </h4>
             <span className="text-[12px] text-[var(--text-secondary)] tabular-nums">
-              Median: {formatCompact(archive.medians.views)} Views
+              Üblich: {formatCompact(archive.medians.views)} Aufrufe
             </span>
           </div>
 
@@ -183,23 +183,23 @@ export const LinerNotesSheet: React.FC<LinerNotesSheetProps> = ({
             </div>
 
             <div className="rounded-[12px] bg-[var(--bg-card-subtle)] p-3">
-              <p className="text-[12px] text-[var(--text-secondary)]">Share-Rate</p>
+              <p className="text-[12px] text-[var(--text-secondary)]">Geteilt</p>
               <p className="text-[19px] font-bold tabular-nums text-[var(--text-primary)] mt-0.5">
                 {formatPercent(post.metrics.shareRate, 2)}
               </p>
               <p className="text-[11px] font-medium text-[var(--text-secondary)] mt-0.5 tabular-nums">
-                {formatNumber(post.metrics.shares)} Shares ·{' '}
+                {formatNumber(post.metrics.shares)}× geteilt ·{' '}
                 {compareToMedian(post.metrics.shareRate, archive.medians.shareRate)}
               </p>
             </div>
 
             <div className="rounded-[12px] bg-[var(--bg-card-subtle)] p-3">
-              <p className="text-[12px] text-[var(--text-secondary)]">Save-Rate</p>
+              <p className="text-[12px] text-[var(--text-secondary)]">Gespeichert</p>
               <p className="text-[19px] font-bold tabular-nums text-[var(--text-primary)] mt-0.5">
                 {formatPercent(post.metrics.saveRate, 2)}
               </p>
               <p className="text-[11px] font-medium text-[var(--text-secondary)] mt-0.5 tabular-nums">
-                {formatNumber(post.metrics.saves)} Saves ·{' '}
+                {formatNumber(post.metrics.saves)}× gespeichert ·{' '}
                 {compareToMedian(post.metrics.saveRate, archive.medians.saveRate)}
               </p>
             </div>
@@ -220,7 +220,7 @@ export const LinerNotesSheet: React.FC<LinerNotesSheetProps> = ({
         {rematchSiblings.length > 0 && (
           <section className="ios-card p-4 space-y-2.5">
             <p className="text-[13px] font-semibold text-[var(--accent-gold)]">
-              Zweite Chance (Rematch im Archiv)
+              Weitere Version im Archiv
             </p>
             {rematchSiblings.map((sib) => {
               const target = postsById.get(sib.videoId) || sib;
@@ -236,7 +236,7 @@ export const LinerNotesSheet: React.FC<LinerNotesSheetProps> = ({
                       Version vom {formatBerlinDateTime(sib.publishedAt)}
                     </p>
                     <p className="text-[12px] text-[var(--text-secondary)] tabular-nums">
-                      {formatNumber(sib.metrics.views)} Views · {formatNumber(sib.metrics.shares)} Shares
+                      {formatNumber(sib.metrics.views)} Aufrufe · {formatNumber(sib.metrics.shares)}× geteilt
                     </p>
                   </div>
                   <IconChevronRight size={17} className="text-[var(--text-secondary)]" />
@@ -265,7 +265,7 @@ export const LinerNotesSheet: React.FC<LinerNotesSheetProps> = ({
             className="min-h-[48px] px-3 rounded-[14px] bg-[var(--bg-card)] border border-[var(--border-hairline)] text-[var(--text-primary)] font-semibold text-[14px] flex items-center justify-center gap-1.5 active:scale-[0.98] transition-transform disabled:opacity-50"
           >
             <IconExport size={16} />
-            <span>{exporting ? 'Erstelle …' : 'Als Share-Card'}</span>
+            <span>{exporting ? 'Wird erstellt …' : 'Bild teilen'}</span>
           </button>
         </div>
       </div>
