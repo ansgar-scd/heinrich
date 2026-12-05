@@ -59,6 +59,11 @@ export const App: React.FC = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const currentArchivePost = useMemo(() => {
+    if (!player.currentTrack) return null;
+    return postsById.get(player.currentTrack.id) || null;
+  }, [player.currentTrack, postsById]);
+
   const bottomPadding = player.currentTrack
     ? 'calc(var(--safe-bottom) + 162px)'
     : 'calc(var(--safe-bottom) + 96px)';
@@ -121,7 +126,13 @@ export const App: React.FC = () => {
       />
 
       {/* Functional Layer: Floating Mini-Player + Floating Bottom Tab Bar */}
-      <FloatingMiniPlayer player={player} />
+      <FloatingMiniPlayer
+        player={player}
+        canOpenDetails={Boolean(currentArchivePost)}
+        onOpenDetails={() => {
+          if (currentArchivePost) setSelectedPost(currentArchivePost);
+        }}
+      />
       <BottomTabBar activeTab={activeTab} onSelect={handleTabSelect} />
 
       {/* Interactive Liner Notes Bottom Sheet */}

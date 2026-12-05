@@ -63,7 +63,7 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
 
   const rankedPosts = useMemo(() => {
     const base = minViewsFilter
-      ? archive.posts.filter((p) => p.metrics.views >= 1000)
+      ? archive.posts.filter((p) => p.metrics.views >= 5000)
       : archive.posts;
     const sorted = [...base].sort((a, b) => {
       if (rankingMode === 'views') return b.metrics.views - a.metrics.views;
@@ -331,7 +331,7 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
         {/* Outlier Filter Toggle */}
         <label className="flex items-center justify-between py-1 cursor-pointer select-none">
           <span className="text-[13px] font-medium text-[var(--text-secondary)]">
-            Mind. 1.000 Views (Ausreißer filtern)
+            Mind. 5.000 Views (Ausreißer filtern)
           </span>
           <button
             type="button"
