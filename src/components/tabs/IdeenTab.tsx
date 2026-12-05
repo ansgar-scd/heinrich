@@ -81,7 +81,6 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
   }, [items, filter, sortMode, query, isChecked, checkedIds, randomSeed]);
 
   const playRec = (item: RecommendationItem) => {
-    if (!item.previewUrl) return;
     player.playTrack({
       id: item.id,
       artist: item.artist,
@@ -321,20 +320,18 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
                   </div>
                 </div>
 
-                {item.previewUrl && (
-                  <button
-                    type="button"
-                    onClick={() => playRec(item)}
-                    aria-label={isPlaying ? 'Pausieren' : `${item.title} reinhören`}
-                    className={`touch-target shrink-0 flex items-center justify-center rounded-full ${
-                      isPlaying
-                        ? 'bg-[var(--accent-signal)] text-white'
-                        : 'bg-[var(--bg-card-subtle)] text-[var(--text-primary)]'
-                    }`}
-                  >
-                    {isPlaying ? <IconPause size={15} /> : <IconPlay size={15} />}
-                  </button>
-                )}
+                <button
+                  type="button"
+                  onClick={() => playRec(item)}
+                  aria-label={isPlaying ? 'Pausieren' : `${item.title} reinhören`}
+                  className={`touch-target shrink-0 flex items-center justify-center rounded-full ${
+                    isPlaying
+                      ? 'bg-[var(--accent-signal)] text-white'
+                      : 'bg-[var(--bg-card-subtle)] text-[var(--text-primary)]'
+                  }`}
+                >
+                  {isPlaying ? <IconPause size={15} /> : <IconPlay size={15} />}
+                </button>
               </div>
             );
           })}
@@ -405,25 +402,23 @@ export const IdeenTab: React.FC<IdeenTabProps> = ({
               </p>
             </div>
 
-            {rolledItem.previewUrl && (
-              <button
-                type="button"
-                onClick={() => playRec(rolledItem)}
-                className="w-full min-h-[50px] rounded-[14px] bg-[var(--accent-signal)] text-white font-semibold text-[16px] flex items-center justify-center gap-2"
-              >
-                {player.currentTrack?.id === rolledItem.id && player.isPlaying ? (
-                  <>
-                    <IconPause size={18} />
-                    <span>Hörprobe pausieren</span>
-                  </>
-                ) : (
-                  <>
-                    <IconPlay size={18} />
-                    <span>30s-Hörprobe abspielen</span>
-                  </>
-                )}
-              </button>
-            )}
+            <button
+              type="button"
+              onClick={() => playRec(rolledItem)}
+              className="w-full min-h-[50px] rounded-[14px] bg-[var(--accent-signal)] text-white font-semibold text-[16px] flex items-center justify-center gap-2"
+            >
+              {player.currentTrack?.id === rolledItem.id && player.isPlaying ? (
+                <>
+                  <IconPause size={18} />
+                  <span>Hörprobe pausieren</span>
+                </>
+              ) : (
+                <>
+                  <IconPlay size={18} />
+                  <span>30s-Hörprobe abspielen</span>
+                </>
+              )}
+            </button>
 
             <div className="w-full grid grid-cols-2 gap-2.5">
               <button

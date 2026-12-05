@@ -150,7 +150,7 @@ export interface PlayableTrack {
   artist: string;
   title: string;
   coverPath: string | null;
-  previewUrl: string;
+  previewUrl?: string | null;
   dominantColor?: string;
 }
 

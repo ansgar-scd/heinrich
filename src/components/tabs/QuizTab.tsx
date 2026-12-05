@@ -105,7 +105,6 @@ export const QuizTab: React.FC<QuizTabProps> = ({ archive, player, onOpenPost })
   };
 
   const playPost = (post: ArchivePost) => {
-    if (!post.previewUrl) return;
     player.playTrack({
       id: post.videoId,
       artist: post.artist,
@@ -223,20 +222,18 @@ export const QuizTab: React.FC<QuizTabProps> = ({ archive, player, onOpenPost })
               </p>
 
               <div className="grid grid-cols-2 gap-2">
-                {quoteRound.target.previewUrl && (
-                  <button
-                    type="button"
-                    onClick={() => playPost(quoteRound.target)}
-                    className="min-h-[46px] rounded-[12px] bg-[var(--bg-card-subtle)] text-[var(--text-primary)] font-semibold text-[14px] inline-flex items-center justify-center gap-1.5"
-                  >
-                    {player.currentTrack?.id === quoteRound.target.videoId && player.isPlaying ? (
-                      <IconPause size={15} />
-                    ) : (
-                      <IconPlay size={15} />
-                    )}
-                    <span>30s-Preview</span>
-                  </button>
-                )}
+                <button
+                  type="button"
+                  onClick={() => playPost(quoteRound.target)}
+                  className="min-h-[46px] rounded-[12px] bg-[var(--bg-card-subtle)] text-[var(--text-primary)] font-semibold text-[14px] inline-flex items-center justify-center gap-1.5"
+                >
+                  {player.currentTrack?.id === quoteRound.target.videoId && player.isPlaying ? (
+                    <IconPause size={15} />
+                  ) : (
+                    <IconPlay size={15} />
+                  )}
+                  <span>30s-Preview</span>
+                </button>
                 <button
                   type="button"
                   onClick={() => onOpenPost(quoteRound.target)}

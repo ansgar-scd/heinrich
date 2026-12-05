@@ -166,7 +166,8 @@ async function searchDeezer(artist, title, normArtist, normTitle) {
     if (!best || bestScore < 15) return null;
     return {
       artworkUrl: best.album?.cover_big || best.album?.cover_xl || best.album?.cover_medium || null,
-      previewUrl: best.preview || null,
+      // Never store expiring Deezer preview URLs (hdnea=exp=...); only permanent Apple iTunes previews are stored
+      previewUrl: null,
       trackUrl: best.link || null,
       releaseYear: null,
     };

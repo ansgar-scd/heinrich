@@ -36,7 +36,7 @@ export const UnwrappingFlow: React.FC<UnwrappingFlowProps> = ({
     player.isPlaying;
 
   const handlePlayTop = () => {
-    if (!topShared?.previewUrl) return;
+    if (!topShared) return;
     player.playTrack({
       id: topShared.videoId,
       artist: topShared.artist,
@@ -265,16 +265,14 @@ export const UnwrappingFlow: React.FC<UnwrappingFlowProps> = ({
                   „{extractQuoteTwoSentences(topShared.story)}“
                 </blockquote>
 
-                {topShared.previewUrl && (
-                  <button
-                    type="button"
-                    onClick={handlePlayTop}
-                    className="w-full min-h-[46px] rounded-[13px] bg-[var(--bg-card-subtle)] text-[var(--text-primary)] font-semibold text-[15px] flex items-center justify-center gap-2 active:scale-[0.98] transition-transform"
-                  >
-                    {isPlayingTop ? <IconPause size={17} /> : <IconPlay size={17} />}
-                    <span>{isPlayingTop ? 'Hörprobe pausieren' : '30s-Hörprobe abspielen'}</span>
-                  </button>
-                )}
+                <button
+                  type="button"
+                  onClick={handlePlayTop}
+                  className="w-full min-h-[46px] rounded-[13px] bg-[var(--bg-card-subtle)] text-[var(--text-primary)] font-semibold text-[15px] flex items-center justify-center gap-2 active:scale-[0.98] transition-transform"
+                >
+                  {isPlayingTop ? <IconPause size={17} /> : <IconPlay size={17} />}
+                  <span>{isPlayingTop ? 'Hörprobe pausieren' : '30s-Hörprobe abspielen'}</span>
+                </button>
               </div>
             </div>
           )}

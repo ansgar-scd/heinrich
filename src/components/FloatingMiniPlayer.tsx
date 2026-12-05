@@ -8,8 +8,17 @@ interface FloatingMiniPlayerProps {
 }
 
 export const FloatingMiniPlayer: React.FC<FloatingMiniPlayerProps> = ({ player }) => {
-  const { currentTrack, isPlaying, progress, queue, error, togglePlayPause, nextTrack, closePlayer } =
-    player;
+  const {
+    currentTrack,
+    isPlaying,
+    isLoading,
+    progress,
+    queue,
+    error,
+    togglePlayPause,
+    nextTrack,
+    closePlayer,
+  } = player;
 
   if (!currentTrack) return null;
 
@@ -34,7 +43,11 @@ export const FloatingMiniPlayer: React.FC<FloatingMiniPlayerProps> = ({ player }
               {currentTrack.title}
             </p>
             <p className="text-[12px] text-[var(--text-secondary)] truncate leading-tight mt-0.5">
-              {error ? error : `${currentTrack.artist} · 30s-Hörprobe`}
+              {error
+                ? error
+                : isLoading
+                ? `${currentTrack.artist} · Lade Hörprobe …`
+                : `${currentTrack.artist} · 30s-Hörprobe`}
             </p>
           </div>
           <div className="flex items-center">

@@ -83,25 +83,22 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
   );
 
   const playPost = (post: ArchivePost, queuePosts?: ArchivePost[]) => {
-    if (!post.previewUrl) return;
     const toTrack = (p: ArchivePost): PlayableTrack => ({
       id: p.videoId,
       artist: p.artist,
       title: p.title,
       coverPath: p.coverPath,
-      previewUrl: p.previewUrl!,
+      previewUrl: p.previewUrl,
       dominantColor: p.dominantColor,
     });
-    const queue = queuePosts
-      ? queuePosts.filter((p) => p.previewUrl).map(toTrack)
-      : undefined;
+    const queue = queuePosts ? queuePosts.map(toTrack) : undefined;
     player.playTrack(toTrack(post), queue);
   };
 
   const playArtistMix = (videoIds: string[]) => {
     const tracks = videoIds
       .map((id) => postsById.get(id))
-      .filter((p): p is ArchivePost => Boolean(p && p.previewUrl));
+      .filter((p): p is ArchivePost => Boolean(p));
     if (tracks.length > 0) {
       playPost(tracks[0], tracks);
     }
@@ -395,24 +392,22 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
                     </p>
                   </div>
                 </button>
-                {post.previewUrl && (
-                  <button
-                    type="button"
-                    onClick={() => playPost(post, rankedPosts)}
-                    aria-label={
-                      isPlaying
-                        ? `${post.title} pausieren`
-                        : `30s-Hörprobe von ${post.title} abspielen`
-                    }
-                    className={`touch-target shrink-0 flex items-center justify-center rounded-full transition-colors ${
-                      isPlaying
-                        ? 'bg-[var(--accent-signal)] text-white'
-                        : 'bg-[var(--bg-card-subtle)] text-[var(--text-primary)]'
-                    }`}
-                  >
-                    {isPlaying ? <IconPause size={16} /> : <IconPlay size={16} />}
-                  </button>
-                )}
+                <button
+                  type="button"
+                  onClick={() => playPost(post, rankedPosts)}
+                  aria-label={
+                    isPlaying
+                      ? `${post.title} pausieren`
+                      : `30s-Hörprobe von ${post.title} abspielen`
+                  }
+                  className={`touch-target shrink-0 flex items-center justify-center rounded-full transition-colors ${
+                    isPlaying
+                      ? 'bg-[var(--accent-signal)] text-white'
+                      : 'bg-[var(--bg-card-subtle)] text-[var(--text-primary)]'
+                  }`}
+                >
+                  {isPlaying ? <IconPause size={16} /> : <IconPlay size={16} />}
+                </button>
               </div>
             );
           })}
@@ -584,7 +579,6 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
         <div className="divide-y divide-[var(--border-hairline)]">
           {archive.regularArtists.slice(0, 10).map((item) => {
             const firstPost = postsById.get(item.videoIds[0]);
-            const hasPlayable = item.videoIds.some((id) => postsById.get(id)?.previewUrl);
             return (
               <div key={item.artist} className="py-2.5 flex items-center gap-3">
                 {/* Small overlapping cover stack */}
@@ -617,17 +611,15 @@ export const ReplayTab: React.FC<ReplayTabProps> = ({
                   </p>
                 </button>
 
-                {hasPlayable && (
-                  <button
-                    type="button"
-                    onClick={() => playArtistMix(item.videoIds)}
-                    aria-label={`30s-Mix von ${item.artist} abspielen`}
-                    className="min-h-[38px] px-3 rounded-full bg-[var(--bg-card-subtle)] text-[var(--text-primary)] text-[12px] font-semibold inline-flex items-center gap-1.5 active:scale-95 transition-transform"
-                  >
-                    <IconPlay size={13} />
-                    <span>30s-Mix</span>
-                  </button>
-                )}
+                <button
+                  type="button"
+                  onClick={() => playArtistMix(item.videoIds)}
+                  aria-label={`30s-Mix von ${item.artist} abspielen`}
+                  className="min-h-[38px] px-3 rounded-full bg-[var(--bg-card-subtle)] text-[var(--text-primary)] text-[12px] font-semibold inline-flex items-center gap-1.5 active:scale-95 transition-transform"
+                >
+                  <IconPlay size={13} />
+                  <span>30s-Mix</span>
+                </button>
               </div>
             );
           })}

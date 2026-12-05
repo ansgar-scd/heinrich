@@ -91,7 +91,6 @@ export const ArchivTab: React.FC<ArchivTabProps> = ({
 
   const playPost = (e: React.MouseEvent, post: ArchivePost) => {
     e.stopPropagation();
-    if (!post.previewUrl) return;
     player.playTrack({
       id: post.videoId,
       artist: post.artist,
@@ -303,20 +302,18 @@ export const ArchivTab: React.FC<ArchivTabProps> = ({
                     {formatPercent(post.metrics.shareRate, 1)} Shares
                   </p>
                 </div>
-                {post.previewUrl && (
-                  <button
-                    type="button"
-                    onClick={(e) => playPost(e, post)}
-                    aria-label={isPlaying ? 'Pausieren' : `${post.title} anhören`}
-                    className={`touch-target shrink-0 flex items-center justify-center rounded-full ${
-                      isPlaying
-                        ? 'bg-[var(--accent-signal)] text-white'
-                        : 'bg-[var(--bg-card-subtle)] text-[var(--text-primary)]'
-                    }`}
-                  >
-                    {isPlaying ? <IconPause size={15} /> : <IconPlay size={15} />}
-                  </button>
-                )}
+                <button
+                  type="button"
+                  onClick={(e) => playPost(e, post)}
+                  aria-label={isPlaying ? 'Pausieren' : `${post.title} anhören`}
+                  className={`touch-target shrink-0 flex items-center justify-center rounded-full ${
+                    isPlaying
+                      ? 'bg-[var(--accent-signal)] text-white'
+                      : 'bg-[var(--bg-card-subtle)] text-[var(--text-primary)]'
+                  }`}
+                >
+                  {isPlaying ? <IconPause size={15} /> : <IconPlay size={15} />}
+                </button>
               </div>
             );
           })}

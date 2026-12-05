@@ -53,7 +53,6 @@ export const LinerNotesSheet: React.FC<LinerNotesSheetProps> = ({
     : [];
 
   const handlePlay = () => {
-    if (!post.previewUrl) return;
     player.playTrack({
       id: post.videoId,
       artist: post.artist,
@@ -134,20 +133,14 @@ export const LinerNotesSheet: React.FC<LinerNotesSheetProps> = ({
         </div>
 
         {/* Audio Preview CTA */}
-        {post.previewUrl ? (
-          <button
-            type="button"
-            onClick={handlePlay}
-            className="w-full min-h-[50px] rounded-[14px] bg-[var(--accent-signal)] text-white font-semibold text-[16px] flex items-center justify-center gap-2 active:scale-[0.98] transition-transform"
-          >
-            {isPlayingThis ? <IconPause size={18} /> : <IconPlay size={18} />}
-            <span>{isPlayingThis ? 'Hörprobe pausieren' : '30s-Hörprobe abspielen'}</span>
-          </button>
-        ) : (
-          <p className="text-center text-[13px] text-[var(--text-secondary)]">
-            Für diesen Titel ist keine 30s-Vorschau verfügbar.
-          </p>
-        )}
+        <button
+          type="button"
+          onClick={handlePlay}
+          className="w-full min-h-[50px] rounded-[14px] bg-[var(--accent-signal)] text-white font-semibold text-[16px] flex items-center justify-center gap-2 active:scale-[0.98] transition-transform"
+        >
+          {isPlayingThis ? <IconPause size={18} /> : <IconPlay size={18} />}
+          <span>{isPlayingThis ? 'Hörprobe pausieren' : '30s-Hörprobe abspielen'}</span>
+        </button>
 
         {/* Editorial Story Card */}
         <article className="ios-card p-5 space-y-3.5">
