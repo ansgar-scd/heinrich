@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-07T13:47:16.787Z",
+  "generatedAt": "2026-12-07T13:46:58.751Z",
   "summary": {
-    "totalPosts": 443,
-    "uniqueSongs": 416,
+    "totalPosts": 441,
+    "uniqueSongs": 415,
     "activeDays": 112,
     "firstPostAt": "2026-08-15T00:48:54.000Z",
     "lastPostAt": "2026-12-05T16:19:22.000Z",
-    "totalViews": 4789834,
-    "totalLikes": 298890,
-    "totalShares": 32688,
-    "totalSaves": 34273,
-    "totalComments": 14490
+    "totalViews": 4787417,
+    "totalLikes": 298776,
+    "totalShares": 32682,
+    "totalSaves": 34249,
+    "totalComments": 14482
   },
   "medians": {
-    "views": 4251,
-    "likes": 239,
+    "views": 4273,
+    "likes": 240,
     "shares": 21,
     "saves": 32,
     "comments": 13,
     "shareRate": 0.00463,
-    "saveRate": 0.00708,
+    "saveRate": 0.00706,
     "commentRate": 0.00283,
-    "engagementRate": 0.07357
+    "engagementRate": 0.07369
   },
   "replayHighlights": {
     "topYearByCount": {
@@ -1100,13 +1100,13 @@
   "genres": [
     {
       "name": "Pop & Soundtrack",
-      "count": 91,
-      "percentage": 21.9
+      "count": 90,
+      "percentage": 21.7
     },
     {
       "name": "Rock & Powerballade",
       "count": 87,
-      "percentage": 20.9
+      "percentage": 21
     },
     {
       "name": "Synthpop & New Wave",
@@ -1212,7 +1212,7 @@
       },
       {
         "hour": 16,
-        "count": 28
+        "count": 27
       },
       {
         "hour": 17,
@@ -1224,7 +1224,7 @@
       },
       {
         "hour": 19,
-        "count": 48
+        "count": 47
       },
       {
         "hour": 20,
@@ -1249,12 +1249,12 @@
       {
         "label": "Start mit Jahreszahl (198x …)",
         "count": 190,
-        "percentage": 42.9
+        "percentage": 43.1
       },
       {
         "label": "Freier Einstieg",
-        "count": 122,
-        "percentage": 27.5
+        "count": 121,
+        "percentage": 27.4
       },
       {
         "label": "Manche Songs …",
@@ -1263,13 +1263,13 @@
       },
       {
         "label": "Manchmal …",
-        "count": 44,
-        "percentage": 9.9
+        "count": 43,
+        "percentage": 9.8
       },
       {
         "label": "Dieser Bass / Synth …",
         "count": 17,
-        "percentage": 3.8
+        "percentage": 3.9
       },
       {
         "label": "Es gibt Songs …",
@@ -1290,9 +1290,9 @@
     "monthlyStyle": [
       {
         "month": "2026-08",
-        "total": 155,
-        "mancheSongs": 87,
-        "freeOrOther": 68
+        "total": 153,
+        "mancheSongs": 86,
+        "freeOrOther": 67
       },
       {
         "month": "2026-09",
@@ -14889,41 +14889,6 @@
       "needsEnrichment": false
     },
     {
-      "videoId": "7675755530778103072",
-      "artist": "Unbekannter Interpret",
-      "title": "Unbekannter Titel",
-      "canonicalKey": "::",
-      "releaseYear": null,
-      "rawYear": null,
-      "subGenre": "Pop & Soundtrack",
-      "mood": null,
-      "isChristmas": false,
-      "story": "Manchmal reichen nur ein paar Töne und plötzlich ist alles wieder da.\n\nDie erste Disco.\nEin Sommerabend.\nDer erste Kuss.\nEin Mensch, den man nie vergessen hat.\n\nWelcher 80er-Song löst genau dieses Gefühl bei dir aus?\n\nSchreib ihn unten in die Kommentare 👇\nVielleicht holen wir ihn als Nächstes gemeinsam zurück.",
-      "openingSentence": "Manchmal reichen nur ein paar Töne und plötzlich ist alles wieder da.",
-      "hashtags": [
-        "genx"
-      ],
-      "publishedAt": "2026-08-19T14:51:45.000Z",
-      "tiktokUrl": "https://www.tiktok.com/@heinrich80er/video/7675755530778103072",
-      "metrics": {
-        "views": 1223,
-        "likes": 48,
-        "shares": 3,
-        "saves": 10,
-        "comments": 7,
-        "shareRate": 0.00245,
-        "saveRate": 0.00818,
-        "commentRate": 0.00572,
-        "engagementRate": 0.0556
-      },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": null,
-      "itunesTrackUrl": null,
-      "rematchGroupId": null,
-      "needsEnrichment": true
-    },
-    {
       "videoId": "7675748751201340705",
       "artist": "Taylor Dayne",
       "title": "Tell It to My Heart",
@@ -15066,41 +15031,6 @@
       "itunesTrackUrl": "https://www.deezer.com/track/11289216",
       "rematchGroupId": null,
       "needsEnrichment": false
-    },
-    {
-      "videoId": "7675432498121198881",
-      "artist": "Unbekannter Interpret",
-      "title": "Unbekannter Titel",
-      "canonicalKey": "::",
-      "releaseYear": null,
-      "rawYear": null,
-      "subGenre": "Soul, Funk & Boogie",
-      "mood": null,
-      "isChristmas": false,
-      "story": "Es war die Zeit der Mixtapes, Walkmans und Plattenläden.\nDer ersten Disco.\nDer ersten großen Liebe.\nNächte, die viel zu kurz waren.\nUnd Songs, die sich irgendwo tief in uns festgesetzt haben.\n\nManchmal reichen heute drei Sekunden Musik und plötzlich ist alles wieder da.\n\nEin Ort.\nEin Gesicht.\nEin Gefühl.\nEin Moment, an den man seit Jahrzehnten nicht mehr gedacht hat.\n\nGenau darum geht es hier.\n\nUm die großen 80er Hits.\nUm Songs, die fast vergessen waren.\nUm New Wave, Soul, Rock, Synthpop, Disco und diese unglaublichen Balladen.\n\nUnd vor allem um unsere Erinnerungen daran.\n\nWenn die 80er auch ein Teil deiner Geschichte sind, dann bist du hier richtig.\n\nFolge mir und lass uns gemeinsam zurückgehen.\nSong für Song. Erinnerung für Erinnerung. ❤️\n\n80s. Loud. Perfect.\nIf you know, you know.",
-      "openingSentence": "Es war die Zeit der Mixtapes, Walkmans und Plattenläden.",
-      "hashtags": [
-        "genx"
-      ],
-      "publishedAt": "2026-08-18T17:58:12.000Z",
-      "tiktokUrl": "https://www.tiktok.com/@heinrich80er/video/7675432498121198881",
-      "metrics": {
-        "views": 1194,
-        "likes": 66,
-        "shares": 3,
-        "saves": 14,
-        "comments": 1,
-        "shareRate": 0.00251,
-        "saveRate": 0.01173,
-        "commentRate": 0.00084,
-        "engagementRate": 0.07035
-      },
-      "coverPath": null,
-      "dominantColor": "#1D1D1F",
-      "previewUrl": null,
-      "itunesTrackUrl": null,
-      "rematchGroupId": null,
-      "needsEnrichment": true
     },
     {
       "videoId": "7675428903690816801",

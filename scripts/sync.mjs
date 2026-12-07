@@ -20,7 +20,7 @@ async function fetchApifyDatasetItems() {
   }
 
   let datasetId = process.env.APIFY_DATASET_ID;
-  const actorId = process.env.APIFY_ACTOR_ID || 'clockworks~tiktok-data-extractor';
+  const actorId = process.env.APIFY_ACTOR_ID || 'clockworks~free-tiktok-scraper';
 
   // If no explicit datasetId from webhook payload, fetch latest succeeded run's defaultDatasetId
   if (!datasetId) {
